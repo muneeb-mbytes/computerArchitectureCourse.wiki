@@ -54,11 +54,17 @@ The return address is typically stored in a special-purpose register called the 
 Different RISC architectures may use different names for this register. 
 To support the return from a procedure, RISC-V use an indirect jump, like the jump-and-link instruction (jalr).
 
-Note:  Before returning, we must restore the old values of the registers by “popping” them from the stack.
+**Note:**
+Before returning, we must restore the old values of the registers by “popping” them from the stack.
+
 Different architecture may use different registers for storing return address. Some of them are:
-ARM Architecture:
+
+**ARM Architecture:**
+
 In ARM, the return address is stored in the link register (lr).
-MIPS Architecture:
+
+**MIPS Architecture:**
+
 In MIPS, the return address is stored in the return address register ($ra).
 
 
