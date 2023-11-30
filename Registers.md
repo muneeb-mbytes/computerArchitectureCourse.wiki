@@ -1,1 +1,1 @@
-Registers in RISC V
+RISC V has 31 General Purpose Registers.
