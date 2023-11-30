@@ -7,4 +7,3 @@
 |5    |[Recursive Method Example](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Jump-Instruction)|
 |6    |[Jump Register Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Jump-Register-Instruction)|
 |7    |[Sorting Using Assembly Language](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Sorting-Using-Assembly-Language)|
-|8    |[Page Numbers & Videos Referred](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-f
