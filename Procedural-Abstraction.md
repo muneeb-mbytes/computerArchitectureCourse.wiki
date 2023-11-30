@@ -310,7 +310,7 @@ Let's take an example:
 ```assembly
 # merge procedure
 
-lw x13, 4(x2)        
+lw x13, 4(sp)        
 L:bge x10, x13, X      
 muli x14, x10, 4     
 add x14, x14, x2     
@@ -322,31 +322,31 @@ sw x16, 0(x15)
 addi x12, x12, 1     
 
 # calling merge(A1, A2, B, n1, n2) 
-addi x10, x2, 0       
-addi x11, x2, 80  
-addi x12, x2, 176  
-lw x24, 160(x2)        
-sw x24, -8(x2)         
-lw x24, 164(x2)        
-sw x24, -4(x2)         
-addi x2, x2, -12       
+addi x10, sp, 0       
+addi x11, sp, 80  
+addi x12, sp, 176  
+lw x24, 160(sp)        
+sw x24, -8(sp)         
+lw x24, 164(sp)        
+sw x24, -4(sp)         
+addi sp, sp, -12       
 jal merge              
 
 # calling sort(A, A1, n1)
-sw x1, 168(x2)         
-lw x24, 172(x2)        
-sw x24, -12(x2)        
-addi x24, x2, 0        
-sw x24, -8(x2)         
-lw x24, 160(x2)        
-sw x24, -4(x2)         
-addi x2, x2, -184      
+sw x1, 168(sp)         
+lw x24, 172(sp)        
+sw x24, -12(sp)        
+addi x24, sp, 0        
+sw x24, -8(sp)         
+lw x24, 160(sp)        
+sw x24, -4(sp)         
+addi sp, sp, -184      
 jal sort               
 
 # return from merge
 
-lw x1, 168(x2)         
-addi x2, x2, 184       
+lw x1, 168(sp)         
+addi sp, sp, 184       
 jr x1                  
 
 
