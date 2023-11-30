@@ -4,4 +4,4 @@
 |2    |[Stack Pointer](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction#stack-pointer-x2)|
 |3    |[Simple Procedure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction#simple-procedure-without-including-nested-or-recursive-procedures)|
 |4    |[Non-leaf Procedure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction#non-leaf-procedure)|
-|5    |[Recursive Method Example]()|
+|5    |[Recursive Method Example](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction#recursive-method-example)|
