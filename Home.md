@@ -1,3 +1,10 @@
 Welcome to the computerArchitectureCourse wiki!
 
-
+|**Sr.no**| **TOPICS**| 
+|:--------|:-----------------------------------------------|
+1|[Lecture 1]() 
+2|[Lecture 2]()|
+3|[Lecture 3]()|
+4|[Lecture 4]()|
+5|[Lecture 5]()|
+6|[Lecture 6]()|
