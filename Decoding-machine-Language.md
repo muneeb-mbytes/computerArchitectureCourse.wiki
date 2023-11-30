@@ -27,6 +27,11 @@ Sometimes it becomes a necessity to convert machine language to the original ass
 
 <p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126642704/2a7f82e4-b290-4a4f-929c-6f8e7db6b74c)"
 
+###
+All instructions have an **opcode** field, and all formats except **U-type** and **UJ-type** use the **funct3** field.
+### 
+**R-type** instructions use the **funct7 field**, and **immediate shifts** (slli, srli, srai) use the **funct6** field.
+
 
 
 
