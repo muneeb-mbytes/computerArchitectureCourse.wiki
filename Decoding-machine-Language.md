@@ -21,7 +21,7 @@ Sometimes it becomes a necessity to convert machine language to the original ass
 * The **funct7** and **funct3** fields are both zero, indicating the instruction is **add**. 
 * The decimal values for the register operands are **5** for the **rs2** field, **15** for **rs1**, and **16** for **rd**.
 * These numbers represent **registers x5, x15, and x16**. 
-* Now we can reveal the assembly instruction: **add x16, x15, x5**
+* Now we can reveal the assembly instruction: **add x16, x15, x5** .
 
 
 
