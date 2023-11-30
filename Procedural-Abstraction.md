@@ -308,11 +308,10 @@ Let's take an example:
 ## RISC-V code:
 
 ```sv
+# merge procedure
 
 lw x13, 4(x2)        
-bge x10, x13, X      
-
-# Rest of the code with adapted instructions and registers
+L:bge x10, x13, X      
 muli x14, x10, 4     
 add x14, x14, x2     
 lw x16, 0(x14)      
@@ -322,7 +321,7 @@ add x15, x15, x2
 sw x16, 0(x15)      
 addi x12, x12, 1     
 
-# Assuming merge(A1, A2, B, n1, n2) is a function that follows the MIPS calling convention
+# calling merge(A1, A2, B, n1, n2) 
 addi x10, x2, 0       
 addi x11, x2, 80  
 addi x12, x2, 176  
@@ -333,7 +332,7 @@ sw x24, -4(x2)
 addi x2, x2, -12       
 jal merge              
 
-# Assuming sort(A, A1, n1) is a function that follows the MIPS calling convention
+# calling sort(A, A1, n1)
 sw x1, 168(x2)         
 lw x24, 172(x2)        
 sw x24, -12(x2)        
@@ -343,6 +342,8 @@ lw x24, 160(x2)
 sw x24, -4(x2)         
 addi x2, x2, -184      
 jal sort               
+
+# return from merge
 
 lw x1, 168(x2)         
 addi x2, x2, 184       
