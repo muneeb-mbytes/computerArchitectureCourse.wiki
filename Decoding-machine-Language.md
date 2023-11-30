@@ -22,6 +22,8 @@ Sometimes it becomes a necessity to convert machine language to the original ass
 * The decimal values for the register operands are **5** for the **rs2** field, **15** for **rs1**, and **16** for **rd**.
 * These numbers represent **registers x5, x15, and x16**. 
 * Now we can reveal the assembly instruction: **add x16, x15, x5** .
+ 
+**RISC-V instruction encoding**
 
 <p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126642704/2a7f82e4-b290-4a4f-929c-6f8e7db6b74c)"
 
