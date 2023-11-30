@@ -257,7 +257,9 @@ Let's take an example:
 ## RISC-V code:
 
 ```sv
-      ld x10, 0($sp)  // loading n value to the register 
+  // x10 has n value
+  // x11 = acc
+  // x12 holds result    
  sum: ble x10, x0, sum_exit // go to sum_exit if n <= 0
  add x11, x11, x10 // add n to acc
  addi x10, x10, -1 // subtract 1 from n
