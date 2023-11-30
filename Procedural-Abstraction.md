@@ -362,9 +362,10 @@ jr x1
 When merge procedure is called activation record is created on the top of the sort activation record. When this call is executed, a new record is created on the top of the stack and the registers are filled with the appropriate values.
 
 **Returning from merge:**
+
 We have to dispose the activation record which is created. At the top there is activation record for merge; at the bottom there is record for sort and registers are containing parameters and temporary data. So, before you could return basically these three statements before returning you must bring the return address into ra(x1) register.
 
-```assembly
+```assembly          MIPS code
 lw x1, 0(x2)         # lw $ra, 0($sp)                             
 addi x2, x2,12       # addi $sp, $sp,12
 jr x1                # jr $ra
