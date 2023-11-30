@@ -3,6 +3,10 @@
 **Encoding** involves assembler which translates assembly language to machine language,by encoding assembly instructions with their binary representation.
 ### 
 **Decoding Machine Language** involves disassembler which translates binary machine language into assembly language-the inverse operation to that of an assembler.
+### 
+Sometimes it becomes a necessity to convert machine language to the original assembly language.
+* lets take an example of a machine instruction which is in hexadecimal format 
+
 
 
 |**funct7**|**rs2**|**rs1**|**funct7**|**rd**|**opcode**|
