@@ -7,4 +7,4 @@ Welcome to the computerArchitectureCourse wiki!
 3|[Instruction Set Architecture 1]()|
 4|[Lecture 4]()|
 5|[Lecture 5 & 6]()|
-6|[Lecture 7](Decoding machine Language)|
+6|[Lecture 7]( )|
