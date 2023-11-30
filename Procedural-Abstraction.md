@@ -307,7 +307,7 @@ Let's take an example:
 ```  
 ## RISC-V code:
 
-```sv
+```assembly
 # merge procedure
 
 lw x13, 4(x2)        
