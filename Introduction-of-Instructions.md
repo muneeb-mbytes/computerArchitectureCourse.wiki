@@ -1,0 +1,38 @@
+# Instruction Set Architecture (ISA)
+* An Instruction Set Architecture (ISA) defines the interface between software and hardware. Software is converted to machine instructions using software (compiler/interpreter). Then the instructions are executed using hardware.
+* A compiler translates high-level source code (e.g., C++, C) to the ISA for a target processor, The processor directly executes ISA instructions
+* In simple words an Instruction Set Architecture (ISA) defines the communication rules between the hardware and software of the computer. The ISA is a design principle and is not stored in a computer’s memory.
+* Some things an ISA defines:
+   1. How binary instructions are formatted
+   2. What instructions are available to be processed on a specific hardware setup
+   3. How computer memory is accessed
+
+## Complex Instruction Set Computers (CISC)
+* CISC (Complex Instruction Set Computer) is an ISA design practice that focuses on multi-step instructions and complex, power-consuming hardware. These designs primarily focus on hardware components and binary instruction complexity.
+* CISC Instructions Attributes:
+   1. Single instructions take more than one CPU cycle to complete
+   2. Instruction length varies based on the instruction type
+   3. Hardware must be designed to accept more complicated instructions
+* A single instruction can do many things, Instructions are often variable-size to minimize RAM usage
+* Example intel X86 
+
+## Reduced Instruction Set Computers (RISC)
+* RISC (Reduced Instruction Set Computer) is an ISA design practice of ISAs that focuses on simple, quickly executed instructions to improve efficiency and reduce power consumption. These designs primarily focus on simple hardware components and reducing binary instruction complexity. Processing components are typically not interchangeable with CISC-designed systems.
+* General RISC Instructions Attributes:
+   1. Single instructions take only one CPU cycle to complete
+   2. Instruction lengths are fixed, regardless of the instruction type
+   3. Reduced complexity of hardware leads to less power consumption at the expense of overall processing times.
+* RISC ISAs usually have fixed-sized instructions and a load/store architecture
+* Example MISP and ARM
+
+## MIPS (Microprocessor without Interlocked Pipelined Stages)
+* MIPS belongs to the family of RISC instruction set architecture
+* It is a 32-bit architecture. Registers are 32-bits wide, All instruction types are 32-bits long.
+* It is a lod/store type architecture. 
+   * Load: Read a value from a memory address into a register
+   * Store: Write a value from a register into a memory location
+   * So, to manipulate memory values, a MIPS program must
+   * Load the memory values into registers
+   * Use register-manipulating instructions on the values
+   * Store those values in memory
+
