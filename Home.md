@@ -4,7 +4,7 @@ Welcome to the computerArchitectureCourse wiki!
 |:--------|:-----------------------------------------------|
 1|[Lecture 1]() 
 2|[Lecture 2]()|
-3|[Lecture 3]()|
+3|[Instruction Set Architecture 1]()|
 4|[Lecture 4]()|
 5|[Lecture 5 & 6]()|
 6|[Lecture 7]()|
