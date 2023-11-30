@@ -47,6 +47,29 @@ jalr x0, 0(x1)
 
 **0(x1)**: This is the offset addressing mode. It means the address to jump to is calculated by adding the value stored in register x1 to the offset of 0. In other words, it's a direct jump to the address contained in x1.
 
+### Return address: 
+In a RISC architecture, the term "return address" is typically associated with subroutine or function calls. When a function is called, the address of the instruction following the function call (i.e., the return address) needs to be stored so that when the function completes, the program knows where to resume execution.
+The return address is typically stored in a special-purpose register called the link register or return address register. In RISC-V we use x1 register for this purpose. Different RISC architectures may use different names for this register. 
+To support the return from a procedure, RISC-V use an indirect jump, like the jump-and-link instruction (jalr).
+ ```assembly
+jalr x0, 0(x1) 
+```
+
+* The jump-and-link register instruction branches to the address stored in register x1.
+* Thus, the calling program, or caller, puts the parameter values in x10–x17 and uses jal x1, X to branch to procedure X (sometimes named the callee). 
+* The callee then performs the calculations, places the results in the same parameter registers, and returns control to the caller using 
+```assembly
+jalr x0, 0(x1)
+```
+
+Note:  Before returning, we must restore the old values of the registers by “popping” them from the stack.
+Different architecture may use different registers for storing return address. Some of them are:
+ARM Architecture:
+In ARM, the return address is stored in the link register (lr).
+MIPS Architecture:
+In MIPS, the return address is stored in the return address register ($ra).
+
+
 ### Caller
 
 The program that initiate a procedure and provides the necessary parameter values.
