@@ -238,3 +238,31 @@ Pass argument as 3
 
 ![WhatsApp Image 2023-11-24 at 10 05 22](https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/132fff6b-e991-4349-b69d-c748cec51b63)
 
+## Iterative implementation of Recursive Procedure:
+
+* Iterative procedures offer performance advantages over recursive ones by eliminating the overhead associated with maintaining call stacks.
+* This shift reduces memory consumption and enhances execution speed, critical for tasks in environments with limited stack space. 
+* However, while iteration boosts performance, it can sometimes sacrifice code readability.
+
+Let's take an example:
+
+```c
+ long long int sum (long long int n, long long int acc) {
+ if (n > 0)
+ return sum(n − 1, acc + n);
+ else
+ return acc;
+       }
+```  
+## RISC-V code:
+
+```sv
+      ld x10, 0($sp)  // loading n value to the register 
+ sum: ble x10, x0, sum_exit // go to sum_exit if n <= 0
+ add x11, x11, x10 // add n to acc
+ addi x10, x10, -1 // subtract 1 from n
+ jal x0, sum // jump to sum
+ sum_exit:
+  addi x12, x11, 0 // return value acc
+  jalr x0, 0(x1) // return to caller
+```  
