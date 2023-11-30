@@ -5,7 +5,8 @@
 **Decoding Machine Language** involves disassembler which translates binary machine language into assembly language-the inverse operation to that of an assembler.
 ### 
 Sometimes it becomes a necessity to convert machine language to the original assembly language.
-* lets take an example of a machine instruction which is in hexadecimal format 
+* Lets take an example of a machine instruction which is in hexadecimal format **hex(00578833)**
+
 
 
 
