@@ -23,6 +23,9 @@ Sometimes it becomes a necessity to convert machine language to the original ass
 * These numbers represent **registers x5, x15, and x16**. 
 * Now we can reveal the assembly instruction: **add x16, x15, x5** .
 
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126642704/51a2b5ec-bdb6-4f82-b8b795f5d27a455f)"width="50%" height="50%">
+
+
 
 
 
