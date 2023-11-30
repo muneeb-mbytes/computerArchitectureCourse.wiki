@@ -1,0 +1,28 @@
+# Move Instructions:
+    * This is Pseudo instruction 
+    * when Pseuso instructions are used, Assembler converts Pseudo instructions into real instructions
+    * Both MIPS and RISC-V supports MOVE instructions
+
+## MIPS move instructions
+ The syntax is `move $<destinition register address> $<source register address>`
+
+ This is converted to real instruction `add $<destination register address> $< first source register address> $<second source register address>`
+
+Here second source register value will be zero
+
+ex: `move $at,$v0`
+
+   The above code is converted to real code instruction as `add $at,$v0,$zero`
+<img width="460" alt="Screenshot 2023-11-23 230417" src="https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126808524/3a5c24e1-01fb-4c96-9a65-4f7d47f6eb61">
+
+
+
+## RISC-V move instructions
+ The syntax is `mv <destinition register address> <source register address>`
+
+This is converted to real instruction `addi <destination register address> 0`
+
+ex: `mv at v0`
+
+ The above code is converted to real code instruction as `addi at v0 0`
+<img width="446" alt="Screenshot 2023-11-23 230444" src="https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126808524/5ddd8753-ec5e-4635-ad35-37e39018458f">
