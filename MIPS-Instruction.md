@@ -1,14 +1,3 @@
-# INTRODUCTION
-
-
-
-
-
-
-
-
-
-
 
 # MIPS Instruction Formats
 * All MIPS instructions are encoded in binary.
