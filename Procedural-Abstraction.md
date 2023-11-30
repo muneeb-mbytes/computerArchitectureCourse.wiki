@@ -55,13 +55,6 @@ To support the return from a procedure, RISC-V use an indirect jump, like the ju
 jalr x0, 0(x1) 
 ```
 
-* The jump-and-link register instruction branches to the address stored in register x1.
-* Thus, the calling program, or caller, puts the parameter values in x10–x17 and uses jal x1, X to branch to procedure X (sometimes named the callee). 
-* The callee then performs the calculations, places the results in the same parameter registers, and returns control to the caller using 
-```assembly
-jalr x0, 0(x1)
-```
-
 Note:  Before returning, we must restore the old values of the registers by “popping” them from the stack.
 Different architecture may use different registers for storing return address. Some of them are:
 ARM Architecture:
