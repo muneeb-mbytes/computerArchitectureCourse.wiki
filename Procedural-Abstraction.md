@@ -204,7 +204,7 @@ Let's take an example:
 • It is a recursive function
 
 ## RISC-V code:
-
+```assembly
     jalr x1, fact         //call the fact and x1 will have the address of the next instruction  
     j Exit
     fact:
@@ -226,7 +226,7 @@ Let's take an example:
          mul x10,x10,x6   //return n * fact(n-1)
          jalr x0,0(x1)    //return
     Exit:
-
+```
 
 Let's consider sp is at 64'h50 
 
@@ -256,7 +256,7 @@ Let's take an example:
 ```  
 ## RISC-V code:
 
-```sv
+```assembly
   // x10 has n value
   // x11 = acc
   // x12 holds result    
