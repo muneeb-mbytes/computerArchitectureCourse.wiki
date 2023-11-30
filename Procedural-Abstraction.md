@@ -308,46 +308,45 @@ Let's take an example:
 ## RISC-V code:
 
 ```sv
-# Assuming $sp corresponds to x2, $t0 to x10, $t2 to x12, $t3 to x13, $t4 to x14, $t5 to x15, $t6 to x16, $t8 to x24
 
-lw x13, 4(x2)         # lw $t3, 4($sp)
-bge x10, x13, X       # bge $t0, $t3, X
+lw x13, 4(x2)        
+bge x10, x13, X      
 
 # Rest of the code with adapted instructions and registers
-muli x14, x10, 4      # muli $t4, $t0, 4
-add x14, x14, x2      # add $t4, $t4, $a0
-lw x16, 0(x14)        # lw $t6, 0($t4)
-addi x10, x10, 1       # addi $t0, $t0, 1
-muli x15, x12, 4      # muli $t5, $t2, 4
-add x15, x15, x2      # add $t5, $t5, $a2
-sw x16, 0(x15)        # sw $t6, 0($t5)
-addi x12, x12, 1       # addi $t2, $t2, 1
+muli x14, x10, 4     
+add x14, x14, x2     
+lw x16, 0(x14)      
+addi x10, x10, 1       
+muli x15, x12, 4     
+add x15, x15, x2      
+sw x16, 0(x15)      
+addi x12, x12, 1     
 
 # Assuming merge(A1, A2, B, n1, n2) is a function that follows the MIPS calling convention
-addi x10, x2, 0        # addi $a0, $sp, 0
-addi x11, x2, 80       # addi $a1, $sp, 80
-addi x12, x2, 176      # addi $a2, $sp, 176
-lw x24, 160(x2)        # lw $t8, 160($sp)
-sw x24, -8(x2)         # sw $t8, -8($sp)
-lw x24, 164(x2)        # lw $t8, 164($sp)
-sw x24, -4(x2)         # sw $t8, -4($sp)
-addi x2, x2, -12       # addi $sp, $sp, -12
-jal merge              # jal merge
+addi x10, x2, 0       
+addi x11, x2, 80  
+addi x12, x2, 176  
+lw x24, 160(x2)        
+sw x24, -8(x2)         
+lw x24, 164(x2)        
+sw x24, -4(x2)         
+addi x2, x2, -12       
+jal merge              
 
 # Assuming sort(A, A1, n1) is a function that follows the MIPS calling convention
-sw x1, 168(x2)         # sw $ra, 168($sp)
-lw x24, 172(x2)        # lw $t8, 172($sp)
-sw x24, -12(x2)        # sw $t8, -12($sp)
-addi x24, x2, 0        # addi $t8, $sp, 0
-sw x24, -8(x2)         # sw $t8, -8($sp)
-lw x24, 160(x2)        # lw $t8, 160($sp)
-sw x24, -4(x2)         # sw $t8, -4($sp)
-addi x2, x2, -184      # addi $sp, $sp, -184
-jal sort               # jal sort
+sw x1, 168(x2)         
+lw x24, 172(x2)        
+sw x24, -12(x2)        
+addi x24, x2, 0        
+sw x24, -8(x2)         
+lw x24, 160(x2)        
+sw x24, -4(x2)         
+addi x2, x2, -184      
+jal sort               
 
-lw x1, 168(x2)         # lw $ra, 168($sp)
-addi x2, x2, 184       # addi $sp, $sp, 184
-jr x1                  # jr $ra
+lw x1, 168(x2)         
+addi x2, x2, 184       
+jr x1                  
 
 
 ```  
