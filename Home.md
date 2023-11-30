@@ -6,5 +6,5 @@ Welcome to the computerArchitectureCourse wiki!
 2|[Lecture 2]()|
 3|[Lecture 3]()|
 4|[Lecture 4]()|
-5|[Lecture 5]()|
-6|[Lecture 6]()|
+5|[Lecture 5 & 6]()|
+6|[Lecture 7]()|
