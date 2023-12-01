@@ -103,7 +103,7 @@ If you had to add 2 numbers, say a and b then the binary equivalent would look s
 This would be tiresome for programmers, 
 
 To solve this problem an Assembler is used. Assembler converts human readable code to computer readable i.e, Machine level language.
-![softwareAbstraction (2)](https://github.com/axyrai/computerArchitecture/assets/107136628/9c51acf1-f37e-4ae3-9e8e-1a05b673bdbb)
+![assembler drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/107136628/8d099d1c-c610-446c-8019-177040b76cbd)
 
 There is a compiler that converts high level language to a low level language.
 To cut the long story short, A high level code is converted to low level code by the compiler, the low level code is converted to machine level code by the assembler
