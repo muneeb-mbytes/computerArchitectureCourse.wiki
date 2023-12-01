@@ -7,4 +7,4 @@ Welcome to the computerArchitectureCourse wiki!
 3|[Lecture 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Instruction-Set-Architecture-1)|
 4|[Lecture 4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)|
 5|[Lecture 5 & 6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6)|
-6|[Lecture 7](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language )| 
+6|[Lecture 7](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/contents )| 
