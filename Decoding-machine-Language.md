@@ -1,6 +1,6 @@
-# Decoding machine Language                                             Computer Organization and Design RISC-V edition
-                                                                        David A. Patterson, University of California, Berkeley
-                                                                        John L. Hennessy, Standford University
+# Decoding machine Language                                       Computer Organization and Design RISC-V edition
+                                                                  David A. Patterson, University of California, Berkeley
+                                                                  John L. Hennessy, Standford University
 
        Page 247-249
 
