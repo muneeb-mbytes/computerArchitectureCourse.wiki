@@ -1,3 +1,5 @@
+referred video 3 and book page number 26-27 320-323
+
 |**Sr.no**| **TOPICS**| 
 |:--------|:-----------------------------------------------|
 1|[Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Introduction-of-Instructions) 
