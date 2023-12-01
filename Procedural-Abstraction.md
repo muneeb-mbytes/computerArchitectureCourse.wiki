@@ -375,7 +375,7 @@ jr x1
 
 ## Activation Record 
 
-Variables that are specific to the process but do not fit in registers, like local arrays or structures, are likewise kept on the stack. The section of the stack that holds the local variables and stored registers of a procedure is called a Procedure Frame or Activation Record.
+Variables that are specific to the procedure but do not fit in registers, like local arrays or structures, are likewise kept on the stack. The section of the stack that holds the local variables and stored registers of a procedure is called a Procedure Frame or Activation Record.
 
 ### Calling merge
 
