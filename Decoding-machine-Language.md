@@ -1,4 +1,10 @@
-# Decoding machine Language
+# Decoding machine Language                                             Computer Organization and Design RISC-V edition
+                                                                        David A. Patterson, University of California, Berkeley
+                                                                        John L. Hennessy, Standford University
+
+       Page 247-249
+
+
 ### 
 **Encoding** involves assembler which translates assembly language to machine language,by encoding assembly instructions with their binary representation.
 ### 
