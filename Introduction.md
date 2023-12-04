@@ -153,13 +153,4 @@ Is a low-level programming language representing the machine code instructions t
 * The state is defined in terms of contents of its memory with permanent data and program and contents of various registers present  in the processor that is the data which is currently under use. For example when we perform any arithmetic operations the operand will come from a register file and the result will go back to the register file.
 * Assembly language provides a more human-readable format for programming compared to machine code, which consists of binary instructions.
 
-## 8 steps in computer architecture 
-* Design for moore’s law
-* Use Abstraction to Simpify design
-* Make common case fast
-* Performance via parallelism
-* Performance via pipelining
-* Performance via prediction
-* Hierarchy of memories
-* Dependency via redundancy
 
