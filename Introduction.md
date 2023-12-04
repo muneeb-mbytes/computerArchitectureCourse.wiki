@@ -63,7 +63,8 @@ The system bus connects the CPU to other major components like memory and I/O de
 Learning about computer architecture helps to understand how computers work at the most basic level. It also helps to understand the fundamental components of a computer system, such as the central processing unit (CPU), memory, input/output devices, and the interconnection between these components.  
 ### 2. Design and Development : 
 
-This knowledge will be helpful to design / build a new version of a computer. 
+This knowledge will be helpful to design / build a new computer or a new version of a computer. The opportunity for designing a new
+processor or new computer is very very rare and you may or may not get it, it is very less likely that you will get that opportunity.
 ### 3. Problem solving : 
 
 Understanding computer architecture helps in solving complex technical problems, as well as improving the performance and reliability of computer systems. 
