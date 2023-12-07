@@ -40,6 +40,16 @@ consider a word fallible which means "able to make mistake", here fallible can c
    * Store those values in memory
 
 
+## RISC-V Architecture:
+
+* RISC-V is a Reduced Instruction Set Computing (RISC) architecture, emphasizing simplicity and efficiency in instruction design.
+* RISC-V has a variable-width instruction set, allowing instructions of different lengths. This flexibility simplifies instruction decoding.
+32/64/128-bit 
+* RISC-V supports 32, 64, and 128-bit data widths. The width determines the size of registers and memory addresses, offering scalability for various applications.
+* RISC-V features a set of general-purpose registers. The number and size of registers are defined by the standard, providing consistency across implementations.
+* Similar to MIPS, RISC-V follows a load/store architecture. To manipulate memory, values are loaded into registers, operated on, and then stored back in memory.
+* RISC-V maintains simplicity in its instruction set, with a reduced number of instructions compared to complex architectures like x86.
+* RISC-V is an open standard, meaning that anyone can implement processors based on the architecture without paying licensing fees.
 
 ## x86 architecture:
 
