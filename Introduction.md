@@ -55,12 +55,12 @@ control unit: Contol all the activities of computer.
 ### memory unit:
 Memory unit is used to store and retrieve data.There are different types of memory, including RAM (Random Access Memory) for temporary data storage and ROM (Read-Only Memory) for permanent data storage.
 The memory has categorized into two types
-### volatile memory
+### Volatile memory
 volatile memory is the type of memory in which data is lost as it is powered-off.
 Contents of Volatile memory are stored temporarily. It is faster than non-volatile memory.
 Random Access Memory is an example of volatile memory.
 
-### Non-Volatile Memory
+### Non-volatile memory
  It is the type of memory in which data or information is not lost within the memory even power is shut-down. ROM (Read Only Memory) is an example of non-volatile memory. Non-volatile memory has a huge impact on a system’s storage capacity. 
 
 
@@ -84,8 +84,8 @@ This defines the set of instructions that a CPU can execute. It serves as an int
 ### Pipelining
 Pipelining enhances system performance through basic hardware design changes, enabling parallel execution at the hardware level. While it doesn't decrease the execution time of individual instructions, it reduces the overall program execution time by processing multiple instructions simultaneously in an overlapped manner within distinct timing states. Pipelining improves the speed of a machine. Pipeline improves performance by increasing instruction throughput, without decreasing the execution time of each instruction.
 
+![Screenshot 2023-12-07 191901](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/71c9470f-9352-480e-aa7a-febf5c2b8e6c)
 
-<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/d8a9fa9b-7183-4d68-983e-f78fdf78b908">
 
 The CPU hardware consists of multiple functional units called pipeline stages, each dedicated to an independent task. The number of stages varies between processors, and it determines the simultaneous execution capability of the CPU. The number of instructions simultaneously executed equals the number of stages in the pipeline. Each stage corresponds to one machine cycle, and the cycle length is determined by the slowest stage's time. The control unit manages all stages using control signals, and each stage has a buffer register holding data. The CPU clock synchronizes the stages, and at each clock cycle, each stage takes input from its buffer-in register.
 
