@@ -1,0 +1,26 @@
+ * [Home](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki)
+ * [01. Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Introduction)
+  
+* [02. History of Computers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/History-of-Computers) 
+  
+* [03. Instruction Set Architecture 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Instruction-Set-Architecture-1)
+   * [Introduction of Instructions](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Introduction-of-Instructions)
+  * [MIPS Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MIPS-Instruction)
+  * [RISCV Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISCV)
+
+* [04. Instruction Set Architecture 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)
+
+   * [Sum of Array](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Sum-of-Array)
+   * [MOVE Instructions](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MOVE-Instructions)
+   * [Branch Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Branch-Instruction)
+   * [POINTER VS INDEX](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/POINTER-VS-INDEX)
+   * [Jump Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Jump-Instruction)
+   * [Jump Register Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Jump-Register-Instruction)
+   * [Sorting Using Assembly Language](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Sorting-Using-Assembly-Language)
+   * [Page Numbers & Videos Referred for Lecture 4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Lecture-4)
+
+
+ * [05. Instruction Set Architecture 2 & Recursive programs ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6)
+   * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
+   * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
+
