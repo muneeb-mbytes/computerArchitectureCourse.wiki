@@ -78,7 +78,7 @@ The ALU processes the data, and the processed data is sent back to the memory un
 This defines the set of instructions that a CPU can execute. It serves as an interface between the hardware and the software, allowing software developers to write programs without needing to understand the underlying hardware details.
 
 
-<img width="400" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b19262b2-bc2e-44f6-b9b2-6eac954a8c43">
+<img width="500" alt="7" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b19262b2-bc2e-44f6-b9b2-6eac954a8c43">
 
 
 ### Pipelining
