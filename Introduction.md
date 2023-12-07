@@ -64,16 +64,16 @@ Learning about computer architecture helps to understand how computers work at t
 ### 2. Design and Development : 
 
 This knowledge will be helpful to design / build a new computer or a new version of a computer. The opportunity for designing a new
-processor or new computer is very very rare and you may or may not get it, it is very less likely that you will get that opportunity.
+processor or new computer is very very rare and you may or may not get it, it is very less likely that you will get that opportunity. Studying computer architecture helps to understand the trade-offs and decisions that go into designing efficient and effective computer systems.
 ### 3. Problem solving : 
 
-Understanding computer architecture helps in solving complex technical problems, as well as improving the performance and reliability of computer systems. 
+Understanding computer architecture helps in solving complex technical problems, as well as improving the performance and reliability of computer systems. In the development process, issues and bugs may arise. Problem-solving skills will helps to identify the root cause of problems, debug hardware-related issues, and implement effective solutions.
 ### 4. Advancements in technology : 
 
-You can become aware of new advancements in technology and understand how they can be used to improve the performance and capabilities of computer systems. 
+You can become aware of new advancements in technology and understand how they can be used to improve the performance and capabilities of computer systems. Advances in memory technologies, such as the development of new types of RAM (Random Access Memory) and non-volatile memory, influence the design of memory hierarchies in computer systems. Learning about technological advancements opens up opportunities for research and innovation in computer architecture. This involvement in research contributes to personal and professional growth.
 ### 5. Career opportunities : 
 
-Having a strong foundation in computer architecture is valuable in skill in many fields, including software development, system programming and hardware design. 
+Having a strong foundation in computer architecture is a valuable skill in many fields,offering opportunities for both hardware and software-focused roles including software development, system programming and hardware design. 
 
 # Why RISC‐V?
 
