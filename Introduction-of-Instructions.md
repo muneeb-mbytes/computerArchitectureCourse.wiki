@@ -41,3 +41,11 @@ consider a word fallible which means "able to make mistake", here fallible can c
 
 
 
+## x86 architecture:
+
+* x86 is a complex instruction set computing (CISC) architecture, offering a wide range of instructions that can perform complex operations.
+* It started as a 16-bit architecture and evolved into 32-bit and 64-bit modes. Registers and memory addresses can be 16, 32, or 64 bits wide, depending on the mode.
+* x86 has general-purpose registers that store data and addresses. The number and size of registers depend on the operating mode.
+* Unlike MIPS, x86 isn't strictly load/store. It supports various memory-to-memory and register-to-register operations, reducing the need for explicit load and store instructions.
+* x86 instructions can vary in length from 1 to 15 bytes, unlike the fixed-length 32-bit instructions in MIPS.
+* x86 maintains backward compatibility, allowing modern processors to run software developed for older x86 processors.
