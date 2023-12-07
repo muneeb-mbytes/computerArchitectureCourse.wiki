@@ -3,7 +3,11 @@
 ### 5 Generations of computers : 
 
 
-<p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/f6b791fe-df16-4a81-9207-562cc4e9b004" width=75% height=75%>
+![Screenshot from 2023-12-07 19-55-27](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c2618ec4-cfe9-4d38-b55b-f817e52fbb51)
+
+
+![Screenshot from 2023-12-07 19-43-16](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7eedc522-b55a-4390-85c7-efdc3f280ae3)
+
 
 Let's explore the fundamental shifts in computing across five generations, spanning from the era of vacuum tubes to the integration of artificial intelligence
 
