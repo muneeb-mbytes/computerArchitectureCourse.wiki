@@ -78,13 +78,13 @@ The ALU processes the data, and the processed data is sent back to the memory un
 This defines the set of instructions that a CPU can execute. It serves as an interface between the hardware and the software, allowing software developers to write programs without needing to understand the underlying hardware details.
 
 
-<img width="500" alt="7" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b19262b2-bc2e-44f6-b9b2-6eac954a8c43">
+<img width="400" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b19262b2-bc2e-44f6-b9b2-6eac954a8c43">
 
 
 ### Pipelining
 Pipelining enhances system performance through basic hardware design changes, enabling parallel execution at the hardware level. While it doesn't decrease the execution time of individual instructions, it reduces the overall program execution time by processing multiple instructions simultaneously in an overlapped manner within distinct timing states. Pipelining improves the speed of a machine. Pipeline improves performance by increasing instruction throughput, without decreasing the execution time of each instruction.
 
-![Screenshot 2023-12-07 191901](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/71c9470f-9352-480e-aa7a-febf5c2b8e6c)
+<img width="400" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/71c9470f-9352-480e-aa7a-febf5c2b8e6c">
 
 
 The CPU hardware consists of multiple functional units called pipeline stages, each dedicated to an independent task. The number of stages varies between processors, and it determines the simultaneous execution capability of the CPU. The number of instructions simultaneously executed equals the number of stages in the pipeline. Each stage corresponds to one machine cycle, and the cycle length is determined by the slowest stage's time. The control unit manages all stages using control signals, and each stage has a buffer register holding data. The CPU clock synchronizes the stages, and at each clock cycle, each stage takes input from its buffer-in register.
