@@ -165,13 +165,12 @@ In contrast, today's computers can perform billions (or even trillions) of opera
 <p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/ac8a48d2-e918-40bb-a9cc-3108c68829c1)" width="40%" height="40%">
 * 
  
-|Sr.No|Clock Rate| **Range of Memory Sizes| **Approximate Price|
-|:--------|:-----------------------------------------------|:----------------------|:----------------------|
+|**Sr.No**|**IBM Model**| **Clock Rate**| **Range of Memory Sizes**|**Approximate Price**|
+|:--------|:-----------------------------------------------|:----------------------|:----------------------|:----------------------|
 1|IBM Model 40|1.6 MHz|32 KB–256 KB|$225,000|
 2|IBM Model 50|2.0 MHz|128 KB–256 KB| $550,000|
 3|IBM Model 65|5.0 MHz|256 KB–1 MB|$1,200,000|
 4|IBM Model 75|5.1 MHz|256 KB–1 MB|$1,900,000|
-
 
 * Disadvantage IBM's size sometimes leads to slow decision-making, it faces stiff competition, and its high-end solutions can be costly for smaller businesses.
 
