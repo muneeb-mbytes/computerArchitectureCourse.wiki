@@ -20,6 +20,25 @@ Key components of computer architecture include:
 
 ###  Input/Output (I/O) devices
 These devices allow the computer to communicate with the external world. Examples include keyboards, mice, monitors, printers, and networking devices.
+### Input devices
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/d508799f-4689-4855-a094-6f6791780e0d"> 
+
+
+Mouse
+
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/5b287494-6625-4336-ace6-15f8b1c6c953">
+
+
+Keyboard 
+###  Output devices
+
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b5ed8780-dc0d-40cc-b400-e940c4ee83a3">
+
+Monitor
+
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/8735bd91-b5f9-40a5-bcff-0c5e7c0e0817">
+
+Printer
 
 ### central processing unit (CPU)
 
@@ -33,10 +52,22 @@ The central processing unit (CPU) is the brain of a computer, and its primary fu
 
 control unit: Contol all the activities of computer.
 
-memory unit: memory unit is used to store and retrieve data.There are different types of memory, including RAM (Random Access Memory) for temporary data storage and ROM (Read-Only Memory) for permanent data storage.
+### memory unit:
+Memory unit is used to store and retrieve data.There are different types of memory, including RAM (Random Access Memory) for temporary data storage and ROM (Read-Only Memory) for permanent data storage.
+The memory has categorized into two types
+### volatile memory
+volatile memory is the type of memory in which data is lost as it is powered-off.
+Contents of Volatile memory are stored temporarily. It is faster than non-volatile memory.
+Random Access Memory is an example of volatile memory.
+
+### Non-Volatile Memory
+ It is the type of memory in which data or information is not lost within the memory even power is shut-down. ROM (Read Only Memory) is an example of non-volatile memory. Non-volatile memory has a huge impact on a system’s storage capacity. 
+
+
  
 
-ALU :The ALU is responsible for the actual execution of instructions.
+### ALU :
+The ALU is responsible for the actual execution of instructions.
 
 
 Data is entered through input devices, such as a keyboard, and is controlled by the control unit. The control unit sends this data to memory for temporary storage in RAM. The temporarily stored data is then directed to the ALU for processing through the control unit.
@@ -45,14 +76,31 @@ The ALU processes the data, and the processed data is sent back to the memory un
 
 ### Instruction Set 
 This defines the set of instructions that a CPU can execute. It serves as an interface between the hardware and the software, allowing software developers to write programs without needing to understand the underlying hardware details.
-### Storage devices
-These devices store data for the long term. Example hard disk ,drives.
+
+
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/b19262b2-bc2e-44f6-b9b2-6eac954a8c43">
+
+
 ### Pipelining
-Techniques like parallel processing and instruction pipelining are used to enhance the performance of a computer system by executing multiple instructions simultaneously or overlapping the execution of multiple instructions.
+Pipelining enhances system performance through basic hardware design changes, enabling parallel execution at the hardware level. While it doesn't decrease the execution time of individual instructions, it reduces the overall program execution time by processing multiple instructions simultaneously in an overlapped manner within distinct timing states. Pipelining improves the speed of a machine. Pipeline improves performance by increasing instruction throughput, without decreasing the execution time of each instruction.
+
+
+<img width="362" alt="11" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/d8a9fa9b-7183-4d68-983e-f78fdf78b908">
+
+The CPU hardware consists of multiple functional units called pipeline stages, each dedicated to an independent task. The number of stages varies between processors, and it determines the simultaneous execution capability of the CPU. The number of instructions simultaneously executed equals the number of stages in the pipeline. Each stage corresponds to one machine cycle, and the cycle length is determined by the slowest stage's time. The control unit manages all stages using control signals, and each stage has a buffer register holding data. The CPU clock synchronizes the stages, and at each clock cycle, each stage takes input from its buffer-in register.
+
 ### Cache Memory
-High-speed memory used to store frequently accessed data to reduce the time it takes for the CPU to access that data.
+Cache memory lies on the path between the CPU and the main memory. It facilitates the transfer of data between the processor and the main memory at the speed which matches to the speed of the processor. The most important use of cache memory is that it is used to reduce the average time to access data from the main memory.
+
 ### System Bus
-The system bus connects the CPU to other major components like memory and I/O devices, facilitating data transfer.
+The system bus connects the CPU to other major components like memory and I/O devices, facilitating data transfer. system bus is a set of wires. The elements of the computer are linked to the buses. It can transfer data from one element to another, the source element outputs data onto the bus. The destination element then inputs this information from the bus. As the complexity of a computer system improves, it becomes more effective  at using buses instead of a direct connection between each pair of devices.
+The system has three buses.
+
+1)address bus-address bus used to access the suitable memory location.
+
+2)control bus-control bus is a collection of individual control signals. These signals indicate whether data is to be read into or written out of the CPU.
+
+3)data bus-Data is shared via the data bus.
 
 # Why learn Computer Architecture?
 
