@@ -30,23 +30,24 @@ consider a word fallible which means "able to make mistake", here fallible can c
 
 Lets take an example of multiplication operation with two methods.
 
-*Method 1:* 
+**Method 1:**
 multiplicand = 2
 multiplier = 5
 
 (*multiplicand* is the number or quantity we are multiplying, and *multiplier* is the number we multiply by)
 
-multiplicand  X multiplier = Product 
+*multiplicand*  X *multiplier* = *Product*
+ 
 2 X 5 = 10
 
-*Method 2:* 
+**Method 2:**
 By repeated addition of multiplicand by number of times of multiplier.
 
 2 + 2 + 2 + 2 + 2 = 10
 
-Method 1 is a complex single instruction, whereas Method 2 is a simple addition multiple times. 
-If CISC uses one complex instruction to perform an operation then RISC uses multiple simple instructions to perform the same operation.
-The possibility of making mistakes is high in RISC when compared with CISC.   
+**Method 1** is a complex single instruction, whereas **Method 2** is a simple addition multiple times. 
+If CISC uses one complex instruction to perform an operation but RISC uses multiple simple instructions to perform the same operation.
+The possibility of making mistakes is high in RISC when compared to CISC.   
 
 
 ## MIPS (Microprocessor without Interlocked Pipelined Stages)
