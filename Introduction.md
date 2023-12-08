@@ -123,18 +123,7 @@ You can become aware of new advancements in technology and understand how they c
 
 Having a strong foundation in computer architecture is a valuable skill in many fields,offering opportunities for both hardware and software-focused roles including software development, system programming and hardware design. 
 
-# Why RISC‐V?
 
-## The rise and fall of MIPS Instruction Set Architecture
-Since its debut in 1985, the MIPS instruction has been a very popular instruction set both from an academic and an industrial point of view and has been featured in billions of devices across the globe. The simplicity of the [MIPS instruction set](https://inst.eecs.berkeley.edu/~cs61c/resources/MIPS_Green_Sheet.pdf) in comparison to [ARM’s](https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Learn%20the%20Architecture/Armv8-A%20Instruction%20Set%20Architecture.pdf?revision=818c7869-3849-4e5d-bde2-710e69defb57) is what makes it easier to understand and hence serves as an excellent introductory instruction set.
-
-Unfortunately however, modern day sees MIPS being used mostly in embedded devices where the instruction set is nearly invisible, making it hard to download and run MIPS programs.
-
-
-## The New Kid on the Block: RISC-V
-Luckily, in 2014, an open-source instruction set architecture(ISA), [RISC-V](https://github.com/riscv) was developed. Since the ISA is open-source, RISC-V [simulators](https://riscv.vercel.app/), [compilers](https://github.com/riscv-collab/riscv-gnu-toolchain), [debuggers](https://github.com/probe-rs/probe-rs), and more are readily available online. There’s also a growing demand for RISC-V design by companies like AMD, Google, Hewlett Packard Enterprise, IBM, Microsoft, NVIDIA, Oracle, and Qualcomm. These members and more have become part of the [RISC-V foundation](https://riscv.org/members/).
-
-Due to the ever growing relevance, ease of access and growing popularity in RISC-V based computer architecture, readers will be able to understand the impact of changes in architectural implementation on performance, die size and power consumption.
 
 # Abstraction
 
