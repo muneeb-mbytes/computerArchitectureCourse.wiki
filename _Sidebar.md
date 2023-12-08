@@ -20,7 +20,7 @@
    * [Page Numbers & Videos Referred for Lecture 4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Lecture-4)
 
 
- * [05. Instruction Set Architecture 2 & Recursive programs ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6)
+ * [05. Instruction Set Architecture 3 & Recursive programs ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6)
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
