@@ -25,5 +25,6 @@ x0 is used as target register when the result is to discarded or if 0 is require
 
 There is a Program Counter (PC) that holds the address of the current instruction. The PC cannot directly be written or read using load/store instructions.
 
-**Register usage conventiones**
+**Register usage conventions**
+
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/6eb988a7-405e-4cc2-81a5-5fc357f1b582)
