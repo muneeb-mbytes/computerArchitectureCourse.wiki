@@ -1,3 +1,14 @@
+RISC characteristics:
+Less no.of addressing modes (either 1 or 2)
+Register addressing
+Memory addressing (load and store instructions)
+Fixed length instructions which helps in scheduling while pipelining
+Large no.of registers
+Itanium processor uses 128 registers
+Register to register operations
+Some processors use register to memory operations also
+In RISC instructions are simple so that they can be implemented directly with help of hardware
+
 ### RISC V has 31 General Purpose Registers named from x1 to x31.
 
 
