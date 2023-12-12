@@ -1,14 +1,16 @@
-RISC characteristics:
-Less no.of addressing modes (either 1 or 2)
-Register addressing
-Memory addressing (load and store instructions)
-Fixed length instructions which helps in scheduling while pipelining
-Large no.of registers
-Itanium processor uses 128 registers
-Register to register operations
-Some processors use register to memory operations also
-In RISC instructions are simple so that they can be implemented directly with help of hardware
+**RISC characteristics:**
 
+* Less no.of addressing modes (either 1 or 2)
+* Register addressing
+* Memory addressing (load and store instructions)
+* Fixed length instructions which helps in scheduling while pipelining
+* Large no.of registers
+* Itanium processor uses 128 registers
+* Register to register operations
+* Some processors use register to memory operations also
+* In RISC instructions are simple so that they can be implemented directly with help of hardware
+
+RISC-V has address space of 2^32 bytes for all memory accesses. Address space is circular,so that the byte at address 2^(32−1) is adjacent to the byte at address zero. Memory is byte-addressable.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/32d62953-f13e-4630-bdfd-2fb945660851)
 
