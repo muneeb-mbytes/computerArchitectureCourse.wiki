@@ -12,7 +12,7 @@ In RISC instructions are simple so that they can be implemented directly with he
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/32d62953-f13e-4630-bdfd-2fb945660851)
 
-### RISC V has 31 General Purpose Registers named from x1 to x31.
+
 
 
 ### Each register is 32 bit wide.
@@ -20,6 +20,8 @@ In RISC instructions are simple so that they can be implemented directly with he
 
 ### Register x0 is hardwired to 0.
 x0 is used as target register when the result is to discarded or if 0 is required as the source.
+
+ x1-x31 are general purpose registers.The 32bit integers they hold are interpreted,depending on the instruction that access the registers. (Examples:Boolean values,two’scomplement signed binary integer so run signed binary integers,stack pointer or return address).
 
 
 ### There is a Program Counter (PC) that holds the address of the current instruction.
