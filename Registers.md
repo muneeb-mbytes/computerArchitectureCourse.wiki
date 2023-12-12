@@ -9,6 +9,9 @@ Register to register operations
 Some processors use register to memory operations also
 In RISC instructions are simple so that they can be implemented directly with help of hardware
 
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/32d62953-f13e-4630-bdfd-2fb945660851)
+
 ### RISC V has 31 General Purpose Registers named from x1 to x31.
 
 
