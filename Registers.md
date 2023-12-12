@@ -25,6 +25,8 @@ x0 is used as target register when the result is to discarded or if 0 is require
 
  x1-x31 are general purpose registers.The 32bit integers they hold are interpreted,depending on the instruction that access the registers. (Examples:Boolean values,two’scomplement signed binary integer so run signed binary integers,stack pointer or return address).
 
+RISC-V does not define a specific subroutine return address link register, but it does suggest that the standard software calling convention should use register x1 to store the return address on a call.
+
 There is a Program Counter (PC) that holds the address of the current instruction. The PC cannot directly be written or read using load/store instructions.
 
 **Register usage conventions**
