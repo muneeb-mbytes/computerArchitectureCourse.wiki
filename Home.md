@@ -8,3 +8,6 @@ Welcome to the computerArchitectureCourse wiki!
 | 4 | [Instruction Set Architecture 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4) | [Lecture 4](https://youtu.be/EpzhCP0r11U?si=qqMF3_uEFXR-RLq8) |26,27,167,169,179,320,321,322 & 323 |
 | 5 | [Instruction Set Architecture 3 & Recursive Programs](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6) | [Lecture 5](https://youtu.be/R726I9_xuvI?si=YJQAa4dI-tfCczqz) & [Lecture 6](https://youtu.be/YRgOPvXhrHE?si=4IrPQj5XLlOlr9v1) |lecture 5: 218-226, lecture: 227-228, 231 |
 | 6 | [Architecture Space](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7) | [Lecture 7](https://youtu.be/Um0v5t8jjcQ?si=a4kY_Dx-lGdr-n3D) | |
+
+| **Sr.no** | **TOPICS** | **Videos Referred** | **Page Numbers Referred** |
+|:---------:|:-----------|:--------------------:|:--------------------------:|
