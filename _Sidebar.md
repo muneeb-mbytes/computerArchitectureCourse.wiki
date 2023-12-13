@@ -24,4 +24,4 @@
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
-* SV Additional Concepts
+* [SV Additional Concepts]
