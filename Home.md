@@ -10,5 +10,6 @@ Welcome to the computerArchitectureCourse wiki!
 | 6 | [Architecture Space](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7) | [Lecture 7](https://youtu.be/Um0v5t8jjcQ?si=a4kY_Dx-lGdr-n3D) | |
 
 Additional SV concepts
+
 | **Sr.no** | **TOPICS** |
 |:---------:|:-----------|
