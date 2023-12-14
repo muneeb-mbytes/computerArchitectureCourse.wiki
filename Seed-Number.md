@@ -21,7 +21,7 @@ module ran_seed;
 integer d;
 bit [5:0] e;
 initial begin   
-  repeat(5)begin
+  repeat(3)begin
     d = $random(25); // assign seed value 
     e = $urandom(5); // assign seed value 
     $display(" $random(seed) - assign some seed value, it will display 32 bit ");
