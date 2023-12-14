@@ -27,4 +27,6 @@ Struct creation = class with new()
     employee_s = '{123,25,23};
     $display("size is %d",$bits(employee_s));
     end
-    endmodule ```
+    endmodule  
+
+Here if we display the $bits of struct then it will display as 56 because “salary” is 16 bits, id is 8 bits, abc is 32 bits. So the sum is 16+8+32=56. 
