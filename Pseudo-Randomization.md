@@ -39,10 +39,38 @@ The $urandom_range() function returns an unsigned integer within a specified ran
 It is also called a Scope-Randomize Function. Scope randomize gives you the ability to randomize variables that are not members of a Class and even multiple variables can be randomized at the same time.
 
 ```C
-module pseudorandomization;
-
+module pseudorandomization();
 integer a; // integer is a signed data type 
-
 logic [2:0] b;// logic is unsigned data type
+byte c;  //byte is a unsigned data type 
+bit [4:0] d  ;// bit is an unsigned data type
+  
+initial begin 
+  
+  
+a = $random();
+b = $urandom();
+c= $urandom_range(4,2); 
+std::randomize (d);
 
+$display ("a=$random()      // Return 32 bit signed random variable");
+$display("Random Value of a  =  %0d",a);
+$display("--------------------------------------------------------------------");
+
+$display("b = $urandom()   // Return 32 bit unsigned random value .");
+$display("Random Value of b = %0d",b);
+$display("--------------------------------------------------------------------");
+
+$display ("c = $random_range(4,2)   // Return the unsigned random number"); 
+ $display("                          by giving the range to the variable");
+$display("Random value of c = %0d",c);
+$display("--------------------------------------------------------------------");
+  
+$display ("d = std::randomize (d) // Return 5 bit unsigned random number"); 
+$display("Random value of d = %0d",d);
+$display("--------------------------------------------------------------------");
+                                  
+end 
+                                     
+endmodule:pseudorandomization
 ```
