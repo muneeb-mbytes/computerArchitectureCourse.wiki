@@ -19,3 +19,20 @@ between one number and the next
 | Approach | Extract randomness from physical phenomena and introduce in computer | Algorithm of mathematical formula later translated into relatively bits of programming code |
 | Efficiency | Slow response in generating numbers | Fast response in generating numbers |
 | Determinism | Sequence of numbers cannot be reproduced |  Sequence of numbers can be reproduced |
+
+### Types of Pseudorandomization
+###1. $urandom( )
+
+The system function $urandom provides a mechanism for generating pseudorandom numbers. The function returns a new 32-bit random number each time it is called. The number shall be unsigned.
+
+2. $random( )
+
+The system function $random provides a mechanism for generating pseudorandom numbers. $random() is same as $urandom() but it generates signed numbers.
+
+3. $urandom_range( )
+
+The $urandom_range() function returns an unsigned integer within a specified range.
+
+4. std::randomize()
+
+It is also called a Scope-Randomize Function. Scope randomize gives you the ability to randomize variables that are not members of a Class and even multiple variables can be randomized at the same time.
