@@ -13,6 +13,7 @@ Struct creation = class with new()
 ``
 
 **3.** Classes can be inherited but structures cannot.
+
 **4.** The struct size is the sum of all the elements in struct.
 
  
@@ -28,4 +29,9 @@ Struct creation = class with new()
     $display("size is %d",$bits(employee_s));
     end
     endmodule 
- 
+  ```
+
+
+Here if we display the $bits of struct then it will display as 56 because “salary” is 16 bits, id is 8 bits, abc is 32 bits. So the sum is 16+8+32=56.  
+
+**5.** The struct size is the sum of all the elements in struct.
