@@ -17,3 +17,5 @@ between one number and the next
 | **Property** | **Random** | **Pseudorandom** | 
 |:---------:|:-----------|:--------------------:|
 | Approach | Extract randomness from physical phenomena and introduce in computer | Algorithm of mathematical formula later translated into relatively bits of programming code |
+| Efficiency | Slow response in generating numbers | Fast response in generating numbers |
+| Determinism | Sequence of numbers cannot be reproduced |  Sequence of numbers can be reproduced |
