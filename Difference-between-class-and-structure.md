@@ -14,3 +14,17 @@ Struct creation = class with new()
 
 3. Classes can be inherited but structures cannot.
 4. The struct size is the sum of all the elements in struct.
+
+ 
+   ```systemverilog
+   struct{
+   bit[15:0] salary;
+    byte id;
+    int abc;
+    }employee_s;
+    module struct1;
+    initial begin 
+    employee_s = '{123,25,23};
+    $display("size is %d",$bits(employee_s));
+    end
+    endmodule ```
