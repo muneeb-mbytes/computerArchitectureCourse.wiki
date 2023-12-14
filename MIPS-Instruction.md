@@ -49,6 +49,39 @@ ra | 31 | Return Address
 
 
 
+* __Zero Register ($0):__
+Zero register always contains the value 0. It is used for operations that should yield a constant 0 result. Assigning a value to $0 has no effect.
+
+* __Assembler Temporary Register ($1 - at):__
+Reserved for the assembler. It is typically used as a temporary register during the assembly process and does not have a specific purpose during program execution.
+
+* __Result Registers ($2 - $3 - v0, v1):__
+These registers are used to store the results of function calls. Functions return values in v0, and v1 is sometimes used for larger return values.
+
+* __Argument Registers ($4 - $7 - a0, a1, a2, a3):__
+it is used to pass arguments to functions. The calling function places values in these registers, and the called function can access them as parameters.
+
+* __Temporary Registers ($8 - $15, $24 - $25 - t0 to t9):__
+These registers are temporary and can be freely used by a function. They are not preserved across function calls.
+
+* __Saved Registers ($16 - $23 - s0 to s7):__
+Must be saved and restored by functions if they use them. They retain their values across function calls.
+
+* __Kernel Registers ($26 - $27 - k0, k1):__
+Reserved for use by the operating system kernel. Typically used for exception handling.
+
+* __Global Data Pointer ($28 - gp):__
+Points to the global data area. It is commonly used to access global variables.
+
+* __Stack Pointer ($29 - sp):__
+Points to the top of the stack. It is crucial for managing the function call stack and local variables.
+
+* __Frame Pointer ($30 - fp):__
+it is often used as a reference point within the stack frame. It assists in accessing local variables and parameters.
+
+* __Return Address ($31 - ra):__
+Stores the return address of a function. It is used by the jal (jump and link) instruction to store the address to return to after a function call.
+
 
 ## 1. I-format 
 * I-format (Immediate-format) instructions in MIPS architecture are primarily designed for operations that involve immediate values (constants) and 
