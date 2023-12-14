@@ -83,7 +83,7 @@ The possibility of making mistakes is high in RISC when compared to CISC.
 * x86 maintains backward compatibility, allowing modern processors to run software developed for older x86 processors.
 
 
-## Motorola 68000
+## Motorola 68000:
 
 * The Motorola 68000, commonly known as the "68000" or "68k," is a 16/32-bit microprocessor that belongs to the family of Complex Instruction Set Computing (CISC) architectures.It was developed and first released by Motorola in the late 1970s, and it gained popularity as a powerful and versatile microprocessor used in various computing systems.
 * The 68000 has a rich and extensive instruction set that includes a variety of addressing modes and instructions for performing arithmetic, 
