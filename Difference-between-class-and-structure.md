@@ -34,4 +34,10 @@ Struct creation = class with new()
 
 Here if we display the $bits of struct then it will display as 56 because “salary” is 16 bits, id is 8 bits, abc is 32 bits. So the sum is 16+8+32=56.  
 
+**Output:**
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/05ca1019-3c9b-4ffc-923c-71d2e6b63070)
+
+
+
 **5.** Structures have contiguous memory allocation and classes have random memory allocation.
