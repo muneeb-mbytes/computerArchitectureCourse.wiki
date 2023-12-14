@@ -1,3 +1,4 @@
+
 ### What is Pseudo-random number?
 
 A pseudorandom sequence of numbers seems random, even though it's created by a predictable and repeatable process.
@@ -71,3 +72,5 @@ end
 endmodule:pseudorandomization
 
 ```
+### Output
+![Screenshot 2023-12-14 103404](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126802143/81a4ebe2-6083-4064-838c-aeda6b3559df)
