@@ -37,3 +37,12 @@ The $urandom_range() function returns an unsigned integer within a specified ran
 **4.std::randomize()**
 
 It is also called a Scope-Randomize Function. Scope randomize gives you the ability to randomize variables that are not members of a Class and even multiple variables can be randomized at the same time.
+
+```C
+module pseudorandomization;
+
+integer a; // integer is a signed data type 
+
+logic [2:0] b;// logic is unsigned data type
+
+```
