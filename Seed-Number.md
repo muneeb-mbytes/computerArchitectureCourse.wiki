@@ -39,5 +39,8 @@ initial begin
 end                                   
 endmodule
 ```
+### Output:
+
+![Screenshot 2023-12-14 112353](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126802143/9881371d-89d8-4a55-b21a-c6d9cf63754f)
 
 
