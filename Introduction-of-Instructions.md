@@ -85,15 +85,15 @@ The possibility of making mistakes is high in RISC when compared to CISC.
 
 ## Motorola 68000
 
-*The Motorola 68000, commonly known as the "68000" or "68k," is a 16/32-bit microprocessor that belongs to the family of Complex Instruction Set Computing (CISC) architectures.It was developed and first released by Motorola in the late 1970s, and it gained popularity as a powerful and versatile microprocessor used in various computing systems.
-*The 68000 has a rich and extensive instruction set that includes a variety of addressing modes and instructions for performing arithmetic, 
+* The Motorola 68000, commonly known as the "68000" or "68k," is a 16/32-bit microprocessor that belongs to the family of Complex Instruction Set Computing (CISC) architectures.It was developed and first released by Motorola in the late 1970s, and it gained popularity as a powerful and versatile microprocessor used in various computing systems.
+* The 68000 has a rich and extensive instruction set that includes a variety of addressing modes and instructions for performing arithmetic, 
 logical, and control operations.The instructions are relatively complex compared to the simpler instructions found in RISC architectures.
-*The 68000 is designed to handle multiple data types, including 8-bit, 16-bit, and 32-bit integers. It supports both signed and unsigned arithmetic operations.
-*The 68000 architecture includes a set of general-purpose registers, including data registers and address registers. 
+* The 68000 is designed to handle multiple data types, including 8-bit, 16-bit, and 32-bit integers. It supports both signed and unsigned arithmetic operations.
+* The 68000 architecture includes a set of general-purpose registers, including data registers and address registers. 
 These registers are used for data manipulation and addressing calculations.
-*The 68000 has a sophisticated memory management system that supports virtual memory and allows the processor to address large amounts of memory.
-*The 68000 typically uses a 16-bit external data bus and a 24-bit external address bus, providing access to a large address space. Later versions,
+* The 68000 has a sophisticated memory management system that supports virtual memory and allows the processor to address large amounts of memory.
+* The 68000 typically uses a 16-bit external data bus and a 24-bit external address bus, providing access to a large address space. Later versions,
  such as the 68020, expanded the data bus to 32 bits.
-*The Motorola 68000 found widespread use in various applications, including personal computers, workstations, embedded systems, and arcade machines.It was the processor used in early Apple Macintosh computers and several generations of Atari and Commodore computers.
-*Despite being an older architecture, the Motorola 68000 still holds a place in computing history, and its design influenced subsequent generations of processors. Some embedded systems and legacy applications may still use 68000-based processors.
-*The 68000 architecture evolved with successors such as the 68010, 68020, 68030, and so on, each introducing enhancements and improvements.
+* The Motorola 68000 found widespread use in various applications, including personal computers, workstations, embedded systems, and arcade machines.It was the processor used in early Apple Macintosh computers and several generations of Atari and Commodore computers.
+* Despite being an older architecture, the Motorola 68000 still holds a place in computing history, and its design influenced subsequent generations of processors. Some embedded systems and legacy applications may still use 68000-based processors.
+* The 68000 architecture evolved with successors such as the 68010, 68020, 68030, and so on, each introducing enhancements and improvements.
