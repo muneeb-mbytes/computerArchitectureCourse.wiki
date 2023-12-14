@@ -8,6 +8,7 @@
 **import:**
 * Adding pre-defined compiled files hence no need of compiling.
 * It tells the compiler to go and search the file that is already compiled and get information from that.
+* Doesn't copy but rather makes the existing package declarations visible in the current file.
 
     **Syntax: import pkg::*;**
 
