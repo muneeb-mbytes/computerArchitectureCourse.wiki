@@ -7,7 +7,7 @@
 >             001000  10011010100000000000000100
 >             -6bit-  -----------26bit----------
 
-* All instructions have an opcode (or op) that specifies the operation (first 6 bits).
+* All instructions have an operation code (or opcode) that specifies the operation (first 6 bits).
 * There are three instruction categories: 
   1. I-format 
   2. J-format
