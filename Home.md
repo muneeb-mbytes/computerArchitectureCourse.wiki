@@ -18,4 +18,4 @@ Welcome to the computerArchitectureCourse wiki!
 | 2 | [Difference between class and Structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
 | 3 | [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
 | 4 | [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
-| 5 | [Constant Values in Hardware]()
+| 5 | [Constant Values in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
