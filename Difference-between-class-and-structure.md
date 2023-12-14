@@ -38,6 +38,26 @@ Here if we display the $bits of struct then it will display as 56 because “sal
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/05ca1019-3c9b-4ffc-923c-71d2e6b63070)
 
+**for class:**
 
+```systemverilog
+class exam;
+    int a=10;
+   bit[3:0]b=4'b0001;
+   byte c=25;
+endclass
+
+exam ex;
+
+module clss;
+  initial begin
+    ex=new();
+    $display("class size is %0d",$bits(ex));
+  end
+endmodule
+```
+
+**Output:**
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/a446790c-1eb9-486e-8ec4-f6296022b662)
 
 **5.** Structures have contiguous memory allocation and classes have random memory allocation.
