@@ -4,7 +4,8 @@
 * They are 32 bits long.
 
   Example:
->             001000 10011010100000000000000100
+>             001000  10011010100000000000000100
+>             -6bit-  -----------26bit----------
 
 * All instructions have an opcode (or op) that specifies the operation (first 6 bits).
 * There are three instruction categories: 
