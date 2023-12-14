@@ -102,6 +102,9 @@ The system has three buses.
 
 3)data bus-Data is shared via the data bus.
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/107136628/f06e7c6a-c4d2-4891-9c04-29f45b1e04b2)
+
+
 # Why learn Computer Architecture?
 
 ## Studying Computer Architecture provides a number of benefits, includes  : 
