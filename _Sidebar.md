@@ -24,6 +24,13 @@
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
+ * [06. Architecture Space ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7)
+   * [Registers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Registers)
+   * [RISC V Addressing](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC-V-Addressing)
+   * [MIPS vs RISC](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MIPS-vs-RISC)
+   * [Decoding](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language)
+   * [Operatios in RISC V](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
+
 * [SV Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
   * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
