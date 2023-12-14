@@ -83,6 +83,18 @@ it is often used as a reference point within the stack frame. It assists in acce
 * __Return Address ($31 - ra):__
 Stores the return address of a function. It is used by the jal (jump and link) instruction to store the address to return to after a function call.
 
+**Why MIPS has 32 registers?**
+
+So first of all, the instruction length in MIPS is 32 bits. (64-bit version is also there). In many MIPS instructions, you have to supply three registers, say two sources and one destination. 
+
+**For example: r4=r2+r4**
+
+The MIPS architecture allows 5 bits to specify each of the registers, so 32 is the maximum value possible (2^5=32), so there is no point in giving more registers that you can't access.
+If 32 registers require 5 bits means it takes 15 bits of the 32-bit MIPS instruction (if there are 3 registers). If MIPS allows to choose 6 bit for a register, then we can use up to 64 different registers. But to represent those extra bits we need some space which will result in reducing the space for other constants or opcodes in instruction.
+
+Another reason is the access time. The larger you make a memory the slower it is to access data from it.
+
+
 **Why MIPS instructions are 32-bit wide?**
 
 The 32-bit width of each register in MIPS serves several purposes:
