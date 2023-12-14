@@ -38,6 +38,7 @@ The $urandom_range() function returns an unsigned integer within a specified ran
 
 It is also called a Scope-Randomize Function. Scope randomize gives you the ability to randomize variables that are not members of a Class and even multiple variables can be randomized at the same time.
 
+### Example:
 ```C
 module pseudorandomization();
 integer a; // integer is a signed data type 
