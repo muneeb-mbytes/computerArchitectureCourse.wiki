@@ -24,7 +24,8 @@
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
-* [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
-* [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
-* [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
-* [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
+*[SV Aditional Concepts]()
+  * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
+  * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
+  * [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
+  * [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
