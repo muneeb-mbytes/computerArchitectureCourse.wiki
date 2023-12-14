@@ -13,3 +13,6 @@ A random number is a value selected by chance from a particular distribution. Th
 between one number and the next
 
 ### Difference between random and pseudorandom number?
+
+| **Property** | **Random** | **Pseudorandom** | 
+|:---------:|:-----------|:--------------------:|
