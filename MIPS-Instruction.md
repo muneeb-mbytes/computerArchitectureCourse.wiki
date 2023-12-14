@@ -86,13 +86,21 @@ Stores the return address of a function. It is used by the jal (jump and link) i
 **Why MIPS instructions are 32-bit wide?**
 
 The 32-bit width of each register in MIPS serves several purposes:
+
 **1. Speed of operation:**
+
 The desire for speed is a significant factor in the choice of 32 registers, as smaller registers were faster and easier to access at the time when MIPS was developed
+
 **2. Instruction Length:**
+
 The 32-bit register size aligns with the MIPS instruction length. MIPS instructions are typically 32 bits wide, and the architecture allows 5 bits to specify each register. Therefore, 32 is the maximum number that can be represented with five bits, limiting the number of registers that can be accessed in a single instruction
+
 **3. Efficient Data Access:** 
+
 The 32-bit register size allows for efficient and fast access to registers, contributing to the overall performance and efficiency of the processor
+
 **4. Compatibility and Design Simplicity:** 
+
 The 32-bit register size has remained a consistent feature across different versions of the MIPS architecture, contributing to compatibility and design simplicity
 
 In summary, the 32-bit width of each register in MIPS is a result of historical considerations, alignment with instruction length, and the need for efficient data access and design simplicity.
