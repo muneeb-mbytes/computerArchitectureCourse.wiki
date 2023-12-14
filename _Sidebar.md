@@ -25,4 +25,4 @@
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
 * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
-* [](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
+* [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
