@@ -41,27 +41,24 @@ It is also called a Scope-Randomize Function. Scope randomize gives you the abil
 ```C
 module pseudorandomization();
 integer a; // integer is a signed data type 
-logic [2:0] b;// logic is unsigned data type
-byte c;  //byte is a unsigned data type 
-bit [4:0] d  ;// bit is an unsigned data type
-  
+logic [2:0] b;// logic is a unsigned data type
+byte c;  //byte is a signed data type 
+bit [4:0] d  ;// bit is an unsigned data type  
 initial begin 
-  
-  
 a = $random();
 b = $urandom();
 c= $urandom_range(4,2); 
 std::randomize (d);
 
-$display ("a=$random()      // Return 32 bit signed random variable");
+$display ("a=$random() - Returns 32 bit signed random variable");
 $display("Random Value of a  =  %0d",a);
 $display("--------------------------------------------------------------------");
 
-$display("b = $urandom()   // Return 32 bit unsigned random value .");
+$display("b = $urandom() - Returns unsigned random value .");
 $display("Random Value of b = %0d",b);
 $display("--------------------------------------------------------------------");
 
-$display ("c = $random_range(4,2)   // Return the unsigned random number"); 
+$display ("c = $random_range(4,2) Returns the signed random number"); 
  $display("                          by giving the range to the variable");
 $display("Random value of c = %0d",c);
 $display("--------------------------------------------------------------------");
