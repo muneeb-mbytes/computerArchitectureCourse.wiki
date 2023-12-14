@@ -29,3 +29,4 @@
   * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
   * [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
   * [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
+  * [Constant in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
