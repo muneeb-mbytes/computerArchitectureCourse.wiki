@@ -1,9 +1,9 @@
 **`include:**
 
 * Includes all the mentioned files.
-* It copies the file and pastes it.
-
-     **Syntax: `include "file.name"**
+* When you `include a file, it is basically saying that take the contents of that file and paste it at the location of the include statement. 
+     
+    **Syntax: `include "file.name"**
 
 **import:**
 * Adding pre-defined compiled files hence no need of compiling.
