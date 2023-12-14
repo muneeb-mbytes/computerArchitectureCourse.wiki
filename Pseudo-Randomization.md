@@ -58,16 +58,15 @@ $display("b = $urandom() - Returns unsigned random value .");
 $display("Random Value of b = %0d",b);
 $display("--------------------------------------------------------------------");
 
-$display ("c = $random_range(4,2) Returns the signed random number"); 
- $display("                          by giving the range to the variable");
+$display ("c = $random_range(4,2) Returns the random number between 4 and 2"); 
 $display("Random value of c = %0d",c);
 $display("--------------------------------------------------------------------");
   
 $display ("d = std::randomize (d) // Return 5 bit unsigned random number"); 
 $display("Random value of d = %0d",d);
 $display("--------------------------------------------------------------------");
-                                  
 end 
                                      
 endmodule:pseudorandomization
+
 ```
