@@ -3,7 +3,7 @@ Welcome to the computerArchitectureCourse wiki!
 | **Sr.no** | **TOPICS** | **Videos Referred** | **Page Numbers Referred** |
 |:---------:|:-----------|:--------------------:|:--------------------------:|
 | 1 | [History of Computers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/History-of-Computers) | [Lecture 2](https://youtu.be/4TzMyXmzL8M?si=G_JSvnX9aauNLTU7) | |
-| 2 | [Introduction to Computer Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Introduction) | [Lecture 1](https://youtu.be/TS2odp6rQHU?si=KS_XPNz3DUO4nnr5) | |
+| 2 | [Introduction to Computer Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Introduction) | [Lecture 1](https://youtu.be/TS2odp6rQHU?si=KS_XPNz3DUO4nnr5) | 39 |
 | 3 | [Instruction Set Architecture 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Instruction-Set-Architecture-1) | [Lecture 3](https://youtu.be/HbsuwpJgKao?si=xIKRSCFhw0Seh2m0) | 26-27, 320-323 |
 | 4 | [Instruction Set Architecture 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4) | [Lecture 4](https://youtu.be/EpzhCP0r11U?si=qqMF3_uEFXR-RLq8) |26,27,167,169,179,320,321,322 & 323 |
 | 5 | [Instruction Set Architecture 3 & Recursive Programs](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6) | [Lecture 5](https://youtu.be/R726I9_xuvI?si=YJQAa4dI-tfCczqz) & [Lecture 6](https://youtu.be/YRgOPvXhrHE?si=4IrPQj5XLlOlr9v1) |lecture 5: 218-226, lecture: 227-228, 231 |
