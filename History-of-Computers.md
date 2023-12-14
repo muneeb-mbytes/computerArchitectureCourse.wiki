@@ -6,7 +6,7 @@
 ![Screenshot from 2023-12-07 19-55-27](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c2618ec4-cfe9-4d38-b55b-f817e52fbb51)
 
 
-![Screenshot from 2023-12-07 19-43-16](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7eedc522-b55a-4390-85c7-efdc3f280ae3)
+![Screenshot from 2023-12-14 11-56-57](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/6b6b5264-129b-458a-8b40-815377e050f3)
 
 
 Let's explore the fundamental shifts in computing across five generations, spanning from the era of vacuum tubes to the integration of artificial intelligence
