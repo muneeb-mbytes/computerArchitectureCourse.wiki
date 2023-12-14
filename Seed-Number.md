@@ -18,24 +18,24 @@
 ```C
 
 module ran_seed;
-bit [5:0] e;
 integer d;
+bit [5:0] e;
 initial begin   
   repeat(5)begin
-    d = $random(25); // assign some seed value 
+    d = $random(25); // assign seed value 
     e = $urandom(5); // assign seed value 
-$display(" $random(seed);     // assign some seed value, it will display 32 bit ");
-$display ("                         signed random value for the given seed value ");
-    $display ("d = $random(25);  // Seed value =25");
-$display ("Random value of d = %0d",d );
-$display ("---------------------------------------------------------------------------");
+    $display(" $random(seed) - assign some seed value, it will display 32 bit ");
+    $display ("signed random value for the given seed value ");
+    $display ("d = $random(25) - Seed value =25");
+    $display ("Random value of d = %0d",d );
+    $display ("---------------------------------------------------------------------------");
 
-$display ("$urandom(seed);  // assign the seed value , it will display 32 bit ");
-$display ("                    unsigned random value for the given seed value ");
-    $display ("e = $urandom(5);  // Seed value = 5;");
-$display ("Random value of e = %0d", e);
-$display ("-----------------------------------------------------------------------------");    
-end 
+    $display ("$urandom(seed) - assign the seed value ");
+    $display ("unsigned random value for the given seed value ");
+    $display ("e = $urandom(5) - Seed value = 5;");
+    $display ("Random value of e = %0d", e);
+    $display ("-----------------------------------------------------------------------------");    
+  end 
 end                                   
 endmodule
 ```
