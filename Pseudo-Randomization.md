@@ -11,3 +11,5 @@ on a specific distribution. These numbers are not secure because they depend on 
 
 A random number is a value selected by chance from a particular distribution. These numbers should ideally be independent, meaning there's no connection 
 between one number and the next
+
+### Difference between random and pseudorandom number?
