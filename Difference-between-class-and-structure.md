@@ -58,6 +58,7 @@ endmodule
 ```
 
 **Output:**
+
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/a446790c-1eb9-486e-8ec4-f6296022b662)
 
 **5.** Structures have contiguous memory allocation and classes have random memory allocation.
