@@ -152,7 +152,7 @@ For pushing values to stack we need to follow below steps:
 
 In the above diagram we have considered an example where sp register has value preset to 64'h28 and thus it points to corresponding memory address 64'h28.
 
-<p align="center"> <img src="https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/0d04e3ab-99b8-401a-97d1-e4a10a0ffe1a" width = "60%" height = "60%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/43d083f4-da9b-4c10-bbcb-6bca56d7a051" width = "60%" height = "60%">
 
 
 In the above diagram we have allocate 3 doubleword room stack by subtarcting 24. Thus now sp points to 64'h10 and the values from x5, x6 and x20 are pushed to 64'h10, 64'h18 and 64'h20.
