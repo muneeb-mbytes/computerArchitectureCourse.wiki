@@ -144,8 +144,8 @@ The I-format instructions in MIPS consist of the following components:
 ### 1. adding the contents of register with constant value and put it in the temporary register
 addi $t2, $s3, 4
 
+![i format](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/cebdac3c-78ef-464e-858f-9594138ea816)
 
-![i format](https://github.com/Shreyast27/Computer-architecture/assets/126143349/8e954579-a513-4020-9ad0-19b810edb32c)
 
 ### 2. loading the contents of the data from memory to temporary register
 
