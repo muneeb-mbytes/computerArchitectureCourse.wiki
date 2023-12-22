@@ -163,7 +163,8 @@ sw $t0, 4($s1)
 
 ![store1 (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/c4993c81-92f8-4fdd-9fc7-9ddec3e08138)
 
-![store (2)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/289386ff-1e26-4ce6-bdbd-30cdcbee6354)
+![axistore](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/40c8b667-e893-4464-94bc-2d85661928ee)
+
 
 
 
