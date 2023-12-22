@@ -153,7 +153,9 @@ lw $t0, 4($s2)
 
 ![load1 (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/003dfb98-6a3e-443a-9760-e7a8b0ac23bc)
 
-![load](https://github.com/Shreyast27/Computer-architecture/assets/126143349/f9d8a2b3-a1ce-45ea-8d25-50c851056f07)
+![axi loadNEW](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/302063e1-42de-41a8-a578-7052ebc55721)
+
+
 
 ### 3. storing the data from temporary register to a memory
 
