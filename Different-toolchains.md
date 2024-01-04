@@ -47,6 +47,16 @@ The GNU Toolchain for the Arm Architecture produced by Arm (referred to as “Ar
        git://gcc.gnu.org/git/gcc.git                                                                                                                       
 
 
+### MIPS Toolchains:
+
+1. IMG Bare Metal Toolchain
+2. IMG GNU/Linux Toolchain
+3. MTI Bare Metal Toolchain
+4. MTI GNU/Linux Toolchain
+
+**Link for installation**
+
+       https://codescape.mips.com/components/toolchain/2017.10-05/downloads.html
 
 
 
