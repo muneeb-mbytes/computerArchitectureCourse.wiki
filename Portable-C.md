@@ -9,7 +9,7 @@ Generally the conversion of source code to machine understandable code takes pla
 
 ![portable c](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/e0308068-07cd-44e0-a251-2b6217b0f808)
 
-The source cannot be run by machines because machines can understand only machine language (in terms of 0’s and 1’s).
+The source code cannot be run by machines because machines can understand only machine language (in terms of 0’s and 1’s).
 We require an intermediate step which converts high level language to an object code using compiler.
 This is called as assembly code with .obj extension.
 Suppose if we directly convert source code to binary code it would be machine specific. Therefore, the portability is achieved due to intermediate object file.
