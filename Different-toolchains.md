@@ -6,7 +6,7 @@ The RISC-V GNU Compiler Toolchain is a set of tools that allow developers to com
 
 **Github link for Installation**
 
-    $ git clone https://github.com/riscv/riscv-gnu-toolchain
+    https://github.com/riscv/riscv-gnu-toolchain
 
 Warning: git clone takes around 6.65 GB of disk and download size
 
@@ -16,7 +16,7 @@ Warning: git clone takes around 6.65 GB of disk and download size
 
 **Github link for Installation**
 
-    $ git clone --recursive https://github.com/andestech/riscv-llvm-toolchain.git
+    https://github.com/andestech/riscv-llvm-toolchain.git
 
 ## 3) Spike:
 
@@ -24,7 +24,7 @@ Warning: git clone takes around 6.65 GB of disk and download size
 
 **Github link for Installation**
 
-    $ git clone https://github.com/riscv-software-src/riscv-isa-sim.git
+    https://github.com/riscv-software-src/riscv-isa-sim.git
 
 ## 4) Buildroot for RISC-V:
  
@@ -33,7 +33,7 @@ Buildroot can be configured to build a complete embedded Linux system, including
 
 **Github link for Installation**
 
-    $ git clone https://github.com/bootlin/buildroot-toolchains.git
+    https://github.com/bootlin/buildroot-toolchains.git
 
 
 
