@@ -166,7 +166,7 @@ sw $t0, 4($s1)
 ![axistore](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/40c8b667-e893-4464-94bc-2d85661928ee)
 
 
-
+refer this link for load and store operations happening in axi protocol :  https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/AXI-interface-between-register-files-and-memory
 
 
 
