@@ -11,7 +11,7 @@
   * [Portable C](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Portable-C) 
 * [04. Instruction Set Architecture 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)
 
-   * [Sum of Array](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Sum-of-Array)
+   * [Sum of Array](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/sum-of-arrays)
    * [MOVE Instructions](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MOVE-Instructions)
    * [Branch Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Branch-Instruction)
    * [POINTER VS INDEX](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/POINTER-VS-INDEX)
