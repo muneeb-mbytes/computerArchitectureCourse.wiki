@@ -1,7 +1,7 @@
 
 |SL No |Contents |
 |------|---------|
-|1|[Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/HTTP-vs-SSH/_edit#introduction)|
+|1|[Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/HTTP-vs-SSH#introduction)|
 |2|[Steps to generate an SSH key pair](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/HTTP-vs-SSH/_edit#steps-to-generate-an-ssh-key-pair)|
 |3|[Converting HTTPS link to an SSH link](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Converting-HTTPS-link-to-an-SSH-link)|
 
