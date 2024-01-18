@@ -6,5 +6,6 @@ Dynamic power in circuits refers to the power consumption that occurs due to the
 
 Static power, also known as leakage power, is the power consumed by a circuit even when it is in a static or quiescent state, with no switching activity.
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/a565167a-4b92-4545-8da9-2e3778469300)
 
 
