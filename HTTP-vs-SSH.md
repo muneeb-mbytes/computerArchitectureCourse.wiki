@@ -20,7 +20,7 @@
 
 For more information: [All about links](http://web.simmons.edu/~grovesd/comm244/notes/week2/links#:~:text=Protocol%3A%20The%20first%20part%20of,web%20site%20within%20a%20domain.)
 
-**SSH:**
+**SSH:** Stands for Secure Shell. Provides encryption for data in transit and also includes authentication for both the client and the server. Used for secure remote access to servers (SSH login)
 
 
 ## SSH Keys in GitHub
