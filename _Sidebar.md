@@ -38,4 +38,5 @@
   * [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
   * [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
   * [Constant in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
+  * [HTTP vs SSH](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
   * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
