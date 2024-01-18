@@ -20,4 +20,4 @@ Welcome to the computerArchitectureCourse wiki!
 | 4 | [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
 | 5 | [Constant Values in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
 | 6 | [HTTP vs SSH](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
-| 7 | [Power Down Techniques]
+| 7 | [Power Down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
