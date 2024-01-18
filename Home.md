@@ -19,4 +19,4 @@ Welcome to the computerArchitectureCourse wiki!
 | 3 | [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
 | 4 | [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
 | 5 | [Constant Values in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
-| 6 | [http](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
+| 6 | [HTTP vs SSH](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
