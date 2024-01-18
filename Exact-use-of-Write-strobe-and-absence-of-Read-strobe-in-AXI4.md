@@ -15,8 +15,8 @@
    *  Therefore, to reduce this power consumption, write strobes are introduced.
 ![with strobe](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/7e1dca73-c21e-4408-9dca-268999022ff5)
 
-   * he above figure illustrates the presence of previous data (considered as the 1st data transfer) and new data (considered as the 2nd data transfer) on the 32-bit data bus.
-   * When the master sends the data(new data), it will check the bus for the nearest data(from previous data) and make the byte lane's write strobe data valid. By using this approach, energy consumption is reduced.
+   * The above figure illustrates the presence of previous data (considered as the 1st data transfer) and new data (considered as the 2nd data transfer) on the 32-bit data bus.
+   * When the master sends the new data, it checks the bus for the nearest data (from the previous data) and validates the write strobe data of the byte lane. This approach reduces energy consumption.
 
 # Why Read strobe is not present in AXI4
 
