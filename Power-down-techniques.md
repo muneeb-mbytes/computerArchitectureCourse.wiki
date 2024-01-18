@@ -1,0 +1,3 @@
+Dyamic power
+Static power
+
