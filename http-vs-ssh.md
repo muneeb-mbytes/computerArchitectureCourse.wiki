@@ -1,3 +1,31 @@
+
+
+## SSH Keys in GitHub
+
+### Need for SSH Keys
+
+You'll frequently need to authenticate yourself to GitHub using your username and password while interacting with a GitHub repository. An SSH key is a backup identity that you can use instead of constantly entering your password and username.
+
+SSH keys are saved in pairs: a private key that is kept on your computer alone and a public key that is shared with services like GitHub. As long as the keys match, you get in.
+
+Nobody will be able to reverse engineer your private key from the public one thanks to the cryptography used in SSH keys.
+
+
+### Steps to generate an SSH key pair
+
+Step1: Navigate to GitHub settings
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/782a1e94-f40f-4aa8-b766-fbe69d5da8c2)
+
+Step2: Click on SSH and GPG keys
+
+![image (1)](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/0b772110-4620-4eae-b8fb-9d1b3ae5d4a6)
+
+Step3: Click New SSH key, it will open a window asking key title and the key
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/f90a997c-b752-4977-ac0c-b7a99850e8d7)
+
+
 ![Screenshot from 2024-01-16 12-37-43](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/8849080b-e8a6-415e-84f0-22e12c1debfe)
 
 
