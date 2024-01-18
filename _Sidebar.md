@@ -32,9 +32,10 @@
    * [Decoding](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language)
    * [Operatios in RISC V](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
 
-* [SV Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
+* [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
   * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
   * [Pseudo Randomization](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pseudo-Randomization)
   * [Seed Number](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Seed-Number)
   * [Constant in Hardware](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Constant-Value-in-Hardware)
+  * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
