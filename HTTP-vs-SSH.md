@@ -6,7 +6,21 @@
 |3|[Converting HTTPS link to an SSH link](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Converting-HTTPS-link-to-an-SSH-link)|
 
 
+
 ## Introduction 
+
+### Difference between HTTP, HTTPS and SSH links
+
+**HTTP:** Stands for Hypertext Transfer Protocol. That isn't safe. Since information delivered over HTTP is sent in plain text, hackers can intercept and alter it.
+
+
+**HTTPS:** Stands for Hypertext Transfer Protocol Secure. All communications between the user's browser and the website are encrypted if a URL loads using the HTTPS protocol.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/0e889f11-47d3-488e-9bd3-9399b02862dd)
+
+For more information: [All about links](http://web.simmons.edu/~grovesd/comm244/notes/week2/links#:~:text=Protocol%3A%20The%20first%20part%20of,web%20site%20within%20a%20domain.)
+
+**SSH:**
 
 
 ## SSH Keys in GitHub
