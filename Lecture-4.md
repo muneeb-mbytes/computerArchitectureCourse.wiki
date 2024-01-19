@@ -2,7 +2,6 @@
 
 |SL No|Contents|
 |-----|--------|
-
 |1    |[Move Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MOVE-Instructions)|
 |2    |[Sum of array elements](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/sum-of-arrays) |
 |3    |[Branch Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Branch-Instruction)|
