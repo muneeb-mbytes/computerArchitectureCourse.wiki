@@ -2,8 +2,9 @@
 
 |SL No|Contents|
 |-----|--------|
-|1    |[Sum of array elements](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/sum-of-arrays) |
-|2    |[Move Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MOVE-Instructions)|
+
+|1    |[Move Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MOVE-Instructions)|
+|2    |[Sum of array elements](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/sum-of-arrays) |
 |3    |[Branch Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Branch-Instruction)|
 |4    |[Pointer vs Index](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/POINTER-VS-INDEX)|
 |5    |[Jump Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Jump-Instruction)|
