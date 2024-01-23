@@ -132,7 +132,21 @@ The I-format instructions in MIPS consist of the following components:
 1. Opcode (Operation Code): Specifies the operation to be performed.
 2. Source Register (rs): Indicates the source register for the operation.
 3. Destination Register (rt): Specifies the destination register for storing results.
-4. Immediate Value (16 bits): Represents the immediate value or constant used in the operation.
+
+4. **Immediate Value (16 bits):** 
+* Represents the immediate value or constant used in the operation.
+* In MIPS assembly language, the immediate value in an I-format instruction is a 16-bit signed value, which means it can represent integers in the 
+  range from -32768 to 32767. 
+* This is because one bit is used for the sign, leaving 15 bits for the actual value.
+
+    <img width="550" alt="Screenshot 2024-01-11 115456" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/c4678282-04bf-4c1d-ab0c-140d68d58108">
+
+
+
+
+
+
+
 
 ### Advantages : 
 
