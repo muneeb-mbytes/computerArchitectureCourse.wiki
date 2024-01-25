@@ -291,6 +291,35 @@ jump register | jr $1 | go to address stored in $1
 jump and link | jal 1000 | $ra=PC+4; go to address 1000
 
 ## 7.system calls
+
+### what is sytemcall?
+
+* A system call is a mechanism that allows user-level processes to request services from the operating system.
+* It's a way for a program to ask the operating system to do something on its behalf.
+* For example, if a program wants to end and close itself, it might use a system call to tell the operating system, "Hey, I'm done, you can clean up and close things down."
+
+### why system calls?
+
+1. **Resource Management:** The operating system is responsible for managing system resources like memory, files, and devices. System calls allow user programs to request and release these resources in an organized and controlled manner.
+2. **Abstraction:** System calls provide a high-level abstraction for user programs. Instead of dealing directly with hardware details, programs can make requests through system calls, and the operating system handles the low-level complexities.
+3. **Efficient System Utilization:** System calls play a role in efficient system utilization by allowing the operating system to control and optimize the allocation of resources, such as CPU time and memory.
+
+### How to use SYSCALL system services
+
+Step 1. Enter the service number into register $v0.
+
+Step 2: Load any argument values into $a0, $a1, $a2, or $f12, as specified.
+
+Step 3: Issue the SYSCALL command.
+
+Step 4: Retrieve any return values from the result registers as indicated.
+
+### Example  display the value stored in $t0 on the console
+
+    li  $v0, 1           # service 1 is print integer
+    add $a0, $t0, $zero  # load desired value into argument register $a0, using pseudo-op
+    syscall
+
 Instruction | Meaning | Example 
 -- | -- | --
 print_int | Print integer number (32 bit) | $a0 = integer to be printed
