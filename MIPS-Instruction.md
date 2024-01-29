@@ -206,12 +206,15 @@ Example: jump to target address 1000
          J 1000
 
 
-In order to represent the given address in j format, following steps are required:
-1. Represent the given address in hex format (8 bits in hex).
-2. Drop the first hex digit.
-3. Convert it into binary.
-4. Drop the last 2 binary digits.
+![j format](https://github.com/Shreyast27/Computer-architecture/assets/109361156/23bdb7f3-1654-40ec-99b9-0de0bb713c32)
+
+**In order to represent the given address in j format, following steps are required:**
+**1.** Represent the given address in hex format (8 bits in hex).
+**2.** Drop the first hex digit.
+**3.** Convert it into binary.
+**4.** Drop the last 2 binary digits.
 (or convert it into binary drop the first 4 bits and last 2 bits).
+
 In this example we have the address as 1000. 
 1000 in hex is 0000_03E8. 
 Drop 0 from msb then it becomes 00003E8
@@ -220,7 +223,7 @@ Dropping the last 2 bits => 00000000000000000011111010 = 250 in decimal (26 bits
 
 Another method is simply dividing the given address by 4 since the address should be divisible by 4.
 Therefore 1000/4=250.
-![j format](https://github.com/Shreyast27/Computer-architecture/assets/109361156/23bdb7f3-1654-40ec-99b9-0de0bb713c32)
+
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/25e74c71-02e4-4a14-af04-83627a5dfa6b)
 
