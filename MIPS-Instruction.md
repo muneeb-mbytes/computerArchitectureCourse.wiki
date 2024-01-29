@@ -207,6 +207,9 @@ Example: jump to target address 1000
 
 ![j format](https://github.com/Shreyast27/Computer-architecture/assets/109361156/23bdb7f3-1654-40ec-99b9-0de0bb713c32)
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/25e74c71-02e4-4a14-af04-83627a5dfa6b)
+
+
 
 
 
