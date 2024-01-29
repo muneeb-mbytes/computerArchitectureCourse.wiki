@@ -209,6 +209,7 @@ Example: jump to target address 1000
 ![j format](https://github.com/Shreyast27/Computer-architecture/assets/109361156/23bdb7f3-1654-40ec-99b9-0de0bb713c32)
 
 **In order to represent the given address in j format, following steps are required:**
+
 **1.** Represent the given address in hex format (8 bits in hex).
 **2.** Drop the first hex digit.
 **3.** Convert it into binary.
