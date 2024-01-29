@@ -340,3 +340,28 @@ print_char | Print character | $a0 = character to be  printed
 read_char | Read character from user | -
 exit2 | Stops program from running and returns an integer | $a0 = result (integer number)
 
+### pseudo instructions 
+
+Pseudo instructions also known as pseudo-ops or assembler directives, are not actual machine instructions but rather instructions used by the assembler or compiler to generate machine code. These instructions are specific to the assembly language or compiler being used and do not have a direct equivalent in the machine's instruction set. Pseudo instructions are typically used to provide directives to the assembler, define data, or perform other tasks during the assembly process.
+
+**Here are some common pseudo instructions in MIPS along with examples:**
+
+1) li (Load Immediate): Assigns an immediate value to a register
+
+    li $t0, 42    # $t0 = 42
+
+2) la (Load Address): Loads the address of a label or variable into a register.
+
+    la $a0, array  # $a0 = address of 'array'
+
+3) move: Copies the value from one register to another.
+
+    move $t1, $t0  # $t1 = $t0
+
+4) mul (Multiply): Multiply two registers.
+
+    mul $s0, $s1, $s2  # $s0 = $s1 * $s2
+
+5) div (Divide): Divide two registers.
+
+    div $s1, $s2       # $s1 / $s2
