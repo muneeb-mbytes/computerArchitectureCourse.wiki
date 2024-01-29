@@ -286,6 +286,7 @@ branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100
 
 Conditional branch instructions uses I-format.
 In general the branch instructions are given as:
+
 **Opcode, $rs, $rt, immediate value**
 
 ![Untitled Diagram-Page-3 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/15239794-cace-488a-8a1c-c14f4e2c5c06)
