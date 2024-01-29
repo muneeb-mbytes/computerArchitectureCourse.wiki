@@ -211,9 +211,13 @@ Example: jump to target address 1000
 **In order to represent the given address in j format, following steps are required:**
 
 **1.** Represent the given address in hex format (8 bits in hex).
+
 **2.** Drop the first hex digit.
+
 **3.** Convert it into binary.
+
 **4.** Drop the last 2 binary digits.
+
 (or convert it into binary drop the first 4 bits and last 2 bits).
 
 In this example we have the address as 1000. 
