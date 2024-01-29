@@ -284,6 +284,14 @@ branch on greater than or equal | bge $1,$2,100 | if($1>=$2) go to PC+4+100
 branch on less than | blt $1,$2,100 | if($1<$2) go to PC+4+100
 branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100
 
+Conditional branch instructions uses I-format.
+In general the branch instructions are given as:
+**Opcode, $rs, $rt, immediate value**
+
+![Untitled Diagram-Page-3 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/15239794-cace-488a-8a1c-c14f4e2c5c06)
+
+The immediate value (which is 100 in above example) is allocated with sign extended 16 bits. 
+
 ## 5.Comparision 
 Instruction |Example | Meaning
 -- | -- | --
