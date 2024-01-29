@@ -361,13 +361,6 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 
     move $t1, $t0  # $t1 = $t0
 
-4) mul (Multiply): Multiply two registers.
-
-    mul $s0, $s1, $s2  # $s0 = $s1 * $s2
-
-5) div (Divide): Divide two registers.
-
-    div $s1, $s2       # $s1 / $s2
 
 ## Translating Pseudo instructions to actual Instruction
 
