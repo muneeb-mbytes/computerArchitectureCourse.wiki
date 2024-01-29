@@ -207,6 +207,10 @@ Example: jump to target address 1000
 
 ![j format](https://github.com/Shreyast27/Computer-architecture/assets/109361156/23bdb7f3-1654-40ec-99b9-0de0bb713c32)
 
+<img width="550" alt="Screenshot 2024-01-11 115456" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/801b991e-a086-4ed3-8736-caf976f82e26>
+
+
+
 ## 3. R-format 
 
 * R-format instructions in MIPS are used when all the data values used by the instruction are located in registers. They are identified by an opcode of 0, and are differentiated by their function values.
