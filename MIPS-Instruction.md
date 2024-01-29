@@ -368,3 +368,10 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 5) div (Divide): Divide two registers.
 
     div $s1, $s2       # $s1 / $s2
+
+## Translating Pseudo instructions to actual Instruction
+
+| Pseudoinstruction | Translation              |
+|-------------------|--------------------------|
+| `mov $rt, $rs`    | `addi $rt, $rs, 0`       |
+
