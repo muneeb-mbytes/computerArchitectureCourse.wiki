@@ -366,10 +366,10 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000
 3. **Efficient System Utilization:** System calls play a role in efficient system utilization by allowing the operating system to control and optimize the allocation of resources, such as CPU time and memory.
 
 
-      ![sys](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/092c9db0-f62d-490a-b027-2e89f3da2dfa)
+     <!-- ![sys](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/092c9db0-f62d-490a-b027-2e89f3da2dfa)-->
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/7b91d52b-43b1-4b1c-8878-e59a39a06831)
 
- <!--<img width="300" alt="Blue Step by Step Social Media Checklist Infographic" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/334e5ee0-934f-4ca1-b730-ff0aa69597c9">-->
 
 <!--### How to use SYSCALL system services
 
