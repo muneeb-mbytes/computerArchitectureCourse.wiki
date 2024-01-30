@@ -229,7 +229,10 @@ Dropping the last 2 bits => 00000000000000000011111010 = 250 in decimal (26 bits
 Another method is simply dividing the given address by 4 since the address should be divisible by 4.
 Therefore 1000/4=250.
 
-So in general the target address(which is mentioned after jump instruction) is the PC+4+26 bits of the immediate value.
+**To form the full 32-bit jump target:**
+* append the end with two 0 bits which will result in 28-bit address(since instruction addresses must be 32-bit aligned).
+* add the first four bits of the PC in the beginning.
+
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/25e74c71-02e4-4a14-af04-83627a5dfa6b)
 
