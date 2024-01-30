@@ -365,7 +365,13 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000
 2. **Abstraction:** System calls provide a high-level abstraction for user programs. Instead of dealing directly with hardware details, programs can make requests through system calls, and the operating system handles the low-level complexities.
 3. **Efficient System Utilization:** System calls play a role in efficient system utilization by allowing the operating system to control and optimize the allocation of resources, such as CPU time and memory.
 
-### How to use SYSCALL system services
+
+      ![sys](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/092c9db0-f62d-490a-b027-2e89f3da2dfa)
+
+
+ <!--<img width="300" alt="Blue Step by Step Social Media Checklist Infographic" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/334e5ee0-934f-4ca1-b730-ff0aa69597c9">-->
+
+<!--### How to use SYSCALL system services
 
 Step 1. Enter the service number into register $v0.
 
@@ -373,7 +379,7 @@ Step 2: Load any argument values into $a0, $a1, $a2, or $f12, as specified.
 
 Step 3: Issue the SYSCALL command.
 
-Step 4: Retrieve any return values from the result registers as indicated.
+Step 4: Retrieve any return values from the result registers as indicated.-->
 
 ### Example  display the value stored in $t0 on the console
 
