@@ -233,6 +233,7 @@ Therefore 1000/4=250.
 * append the end with two 0 bits which will result in 28-bit address(since instruction addresses must be 32-bit aligned).
 * add the first four bits of the PC in the beginning.
 
+Therefore the target address is PC + 26 bits + 00(two zeros at end).
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/25e74c71-02e4-4a14-af04-83627a5dfa6b)
 
