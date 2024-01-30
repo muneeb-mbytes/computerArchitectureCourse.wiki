@@ -275,6 +275,24 @@ subtract unsigned | subu $1,$2,$3 | $1=$2-$3
 Multiply | mult $2,$3 | $hi,$low=$2*$3 
 Divide | div $2,$3 | $hi,$low=$2/$3 
 
+In MIPS assembly language, there is a multiplication instruction for signed integers, mult, and
+for unsigned integers multu. Since multiplication takes two 32 bit numbers and returns a 64 bit
+number, special treatment must be given to the result. The 64 bit product is located in a “product”
+register. You access the contents of this register using two separate instructions.
+
+    mult $s0, $s1 # Multiply the numbers stored in these registers.
+    # This yields a 64 bit number, which is stored in two
+    # 32 bits parts: "hi" and "lo"
+    mfhi $t0 # loads the upper 32 bits from the product register
+    mflo $t1 # loads the lower 32 bits from the product register
+
+<!--You can only read from the product register. You cannot manipulate it directly. The
+product register is shown as two 32 bit registers, HI and LO. If the HI register has all 0’s, then the
+product that is computed can be represented by 32 bits (what’s in the LO register).  -->
+
+
+
+
 ## 2.Logical Instructions
 Instruction |  Example| Meaning  
 -- | -- | -- 
