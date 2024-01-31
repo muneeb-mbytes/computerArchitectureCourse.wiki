@@ -312,7 +312,7 @@ product that is computed can be represented by 32 bits (what’s in the LO regis
 |--------------------------|--------------------|------------------------|-----------------------------------------------------------|
 | load word (lw)           | `lw $1, 100($2)`   | $1 = Memory[$2 + 100]  | Loads a 32-bit word from memory at the address $2 + 100 into register $1|
 | store word (sw)          | `sw $1, 100($2)`   | Memory[$2 + 100] = $1  | Stores the value in register $1 into memory at the address $2 + 100|
-| load upper immediate (lui)| `lui $1, 100`      | $1 = 100 * 2^16       | it is used to load a 16-bit immediate value into the upper 16 bits of a 32-bit registerThe immediate value is 100. The immediate value is left-shifted by 16 bits (multiplied by 2^16), The result is stored in register $1, with the lower 16 bits set to zero |
+| load upper immediate (lui)| `lui $1, 100`      | $1 = 100 * 2^16       | it is used to load a 16-bit immediate value into the upper 16 bits of a 32-bit register, immediate value is 100. The immediate value is left-shifted by 16 bits (multiplied by 2^16), The result is stored in register $1, with the lower 16 bits set to zero |
 | load address (la)        | `la $1, label`     | $1 = Address of label  | Loads the address of the specified label into register $1    |
 | load immediate (li)      | `li $1, 100`       | $1 = 100              | Loads the immediate value (100) into register $1          |
 | move (move)              | `move $1, $2`      | $1 = $2               | Moves the value from register $2 into register $1            |
@@ -404,7 +404,7 @@ exit2 | Stops program from running and returns an integer | $a0 = result (intege
 
 ### pseudo instructions 
 
-Pseudo instructions also known as pseudo-ops or assembler directives, are not actual machine instructions but rather instructions used by the assembler or compiler to generate machine code. These instructions are specific to the assembly language or compiler being used and do not have a direct equivalent in the machine's instruction set. Pseudo instructions are typically used to provide directives to the assembler, define data, or perform other tasks during the assembly process.
+Pseudo instructions also known as pseudo-ops or assembler directives, are not actual machine instructions but rather instructions used by the assembler or compiler to generate machine code. These instructions are specific to the assembly language or compiler being used and do not have a direct equivalent in the machine's instruction set. 
 
 **Here are some common pseudo instructions in MIPS along with examples:**
 
