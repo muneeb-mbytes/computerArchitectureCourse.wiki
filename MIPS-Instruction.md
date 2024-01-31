@@ -344,11 +344,11 @@ set on less than | slt $1,$2,$3 | if($2<$3)$1=1; else $1=0 | Test if $2 less tha
 set on less than immediate | slti $1,$2,100 | if($2<100)$1=1; else $1=0 | Test if $2 less than 100. If true, set $1 to 1. Otherwise, set $1 to 0 |
 
 ## 6.Unconditional jump
-Instruction |Example | Meaning
--- | -- | --
-jump | j 1000 | go to address 1000
-jump register | jr $1 | go to address stored in $1
-jump and link | jal 1000 | $ra=PC+4; go to address 1000
+Instruction |Example | Meaning | Explanation |
+-- | -- | -- | -- |
+jump | j 1000 | go to address 1000 | jumps to the specified target address without any condition |
+jump register | jr $1 | go to address stored in $1 | jump to the address of the specified register |
+jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified address and return address is stored in $ra register |
 
 ## 7.system calls
 
