@@ -338,10 +338,10 @@ In general the branch instructions are given as:
 The immediate value (which is 100 in above example) is allocated with sign extended 16 bits. 
 
 ## 5.Comparision 
-Instruction |Example | Meaning
--- | -- | --
-set on less than | slt $1,$2,$3 | if($2<$3)$1=1; else $1=0
-set on less than immediate | slti $1,$2,100 | if($2<100)$1=1; else $1=0
+Instruction |Example | Meaning | Explanation |
+-- | -- | -- | -- |
+set on less than | slt $1,$2,$3 | if($2<$3)$1=1; else $1=0 | Test if $2 less than $3. If true, set $1 to 1. Otherwise, set $1 to 0 |
+set on less than immediate | slti $1,$2,100 | if($2<100)$1=1; else $1=0 | Test if $2 less than 100. If true, set $1 to 1. Otherwise, set $1 to 0 |
 
 ## 6.Unconditional jump
 Instruction |Example | Meaning
