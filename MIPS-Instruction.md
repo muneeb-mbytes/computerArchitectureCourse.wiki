@@ -323,10 +323,10 @@ Instruction |Example | Meaning | Explanation                                    
 -- | -- | -- | -- |
 branch on equal | beq $1,$2,100 | if($1==$2) go to PC+4+100 | Test if registers are equal         |
 branch on not equal | bne $1,$2,100 | if($1!=$2) go to PC+4+100 | Test if registers are not equal |
-branch on greater than | bgt $1,$2,100 | if($1>$2) go to PC+4+100 |                          
-branch on greater than or equal | bge $1,$2,100 | if($1>=$2) go to PC+4+100
-branch on less than | blt $1,$2,100 | if($1<$2) go to PC+4+100
-branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100
+branch on greater than | bgt $1,$2,100 | if($1>$2) go to PC+4+100 |  Test if $1 registrer is greater than $2 register |                        
+branch on greater than or equal | bge $1,$2,100 | if($1>=$2) go to PC+4+100  | Test if $1 register is greater or equal to $2 register |
+branch on less than | blt $1,$2,100 | if($1<$2) go to PC+4+100  | Test if $1 is less than $2 register |
+branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100 | Test if $1 is less than or equal to $2 register |
 
 Conditional branch instructions uses I-format.
 In general the branch instructions are given as:
