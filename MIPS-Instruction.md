@@ -319,11 +319,11 @@ product that is computed can be represented by 32 bits (what’s in the LO regis
 
 
 ## 4. Conditional Branch
-Instruction |Example | Meaning
--- | -- | --
-branch on equal | beq $1,$2,100 | if($1==$2) go to PC+4+100
-branch on not equal | bne $1,$2,100 | if($1!=$2) go to PC+4+100
-branch on greater than | bgt $1,$2,100 | if($1>$2) go to PC+4+100
+Instruction |Example | Meaning | Explanation                                                      |
+-- | -- | -- | -- |
+branch on equal | beq $1,$2,100 | if($1==$2) go to PC+4+100 | Test if registers are equal         |
+branch on not equal | bne $1,$2,100 | if($1!=$2) go to PC+4+100 | Test if registers are not equal |
+branch on greater than | bgt $1,$2,100 | if($1>$2) go to PC+4+100 |                          
 branch on greater than or equal | bge $1,$2,100 | if($1>=$2) go to PC+4+100
 branch on less than | blt $1,$2,100 | if($1<$2) go to PC+4+100
 branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100
