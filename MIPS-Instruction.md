@@ -369,13 +369,6 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/7b91d52b-43b1-4b1c-8878-e59a39a06831)
 
 
-
-### Example  display the value stored in $t0 on the console
-
-    li  $v0, 1           # service 1 is print integer
-    add $a0, $t0, $zero  # load desired value into argument register $a0, using pseudo-op
-    syscall
-
 | Syscall     | Number | Arguments                                 | Result                                       |
 |-------------|--------|-------------------------------------------|----------------------------------------------|
 | print_int   | 1      | `$a0` = integer                           | Value is printed                              |
@@ -388,6 +381,30 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified 
 | read_string | 8      | `$a0` = buffer, `$a1` = len               | String read is stored in the buffer           |
 | sbrk        | 9      | `$a0` = amount                           | Address of allocated memory returned in `$v0`|
 | exit        | 10     | -                                         | Exits the program                             |
+
+
+### MIPS Code to print an integer , string and to exit the program
+````assembly
+.data
+str: .asciiz "Hello, MIPS Assembly!"  # Example string
+
+.text
+main:
+    li $v0, 1       # $system call code for print_int
+    li $a0, 5       # $integer to print
+    syscall         # print it
+
+    li $v0, 4       # $system call code for print_str
+    la $a0, str     # Load the address of the string
+    syscall         # print it
+
+    li $v0, 10      # $system call code for exit
+    syscall         # exit program 
+````
+### console output
+
+   <img width="500" alt="image" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/0cfad0c4-1a14-4021-bd79-736432c749fe">
+
 
 
 
