@@ -376,6 +376,23 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified 
     add $a0, $t0, $zero  # load desired value into argument register $a0, using pseudo-op
     syscall
 
+| Syscall     | Number | Arguments                                 | Result                                       |
+|-------------|--------|-------------------------------------------|----------------------------------------------|
+| print_int   | 1      | `$a0` = integer                           | Value is printed                              |
+| print_float | 2      | `$f12` = float                            | Float value is printed                        |
+| print_double| 3      | `$f12` = double                           | Double value is printed                       |
+| print_string| 4      | `$a0` = string                            | String is printed                             |
+| read_int    | 5      | -                                         | Integer read is returned in `$v0`            |
+| read_float  | 6      | -                                         | Float read is returned in `$f0`              |
+| read_double | 7      | -                                         | Double read is returned in `$f0`             |
+| read_string | 8      | `$a0` = buffer, `$a1` = len               | String read is stored in the buffer           |
+| sbrk        | 9      | `$a0` = amount                           | Address of allocated memory returned in `$v0`|
+| exit        | 10     | -                                         | Exits the program                             |
+
+
+
+
+
 <!--Instruction | Meaning | Example 
 -- | -- | --
 print_int | Print integer number (32 bit) | $a0 = integer to be printed
