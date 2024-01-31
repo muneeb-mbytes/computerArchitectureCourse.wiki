@@ -350,35 +350,25 @@ jump | j 1000 | go to address 1000 | jumps to the specified target address witho
 jump register | jr $1 | go to address stored in $1 | jump to the address of the specified register |
 jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified address and return address is stored in $ra register |
 
-## 7.system calls
+## 7.System call
 
-### what is sytemcall?
+* In computer architecture, a system call is a request to the operating system's kernel to perform a specific task or operation on behalf of a user program or application.
 
 * A system call is a mechanism that allows user-level processes to request services from the operating system.
-* It's a way for a program to ask the operating system to do something on its behalf.
-* For example, if a program wants to end and close itself, it might use a system call to tell the operating system, "Hey, I'm done, you can clean up and close things down."
+
+    <img width="400" alt="usr vs ker" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/a28850fb-dddd-4c69-9154-27ab4b233995">
 
 ### why system calls?
 
-1. **Resource Management:** The operating system is responsible for managing system resources like memory, files, and devices. System calls allow user programs to request and release these resources in an organized and controlled manner.
-2. **Abstraction:** System calls provide a high-level abstraction for user programs. Instead of dealing directly with hardware details, programs can make requests through system calls, and the operating system handles the low-level complexities.
-3. **Efficient System Utilization:** System calls play a role in efficient system utilization by allowing the operating system to control and optimize the allocation of resources, such as CPU time and memory.
+* CPUs can perform basic operations like arithmetic and memory access, but for tasks such as printing or reading from a keyboard, additional software like libraries and the operating system is needed.
+* CPUs provide a mechanism for interacting with the operating system through system calls. On the MIPS architecture, the syscall instruction is used to initiate these calls
 
 
-     <!-- ![sys](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/092c9db0-f62d-490a-b027-2e89f3da2dfa)-->
+ <!-- ![sys](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/092c9db0-f62d-490a-b027-2e89f3da2dfa)-->
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/7b91d52b-43b1-4b1c-8878-e59a39a06831)
 
 
-<!--### How to use SYSCALL system services
-
-Step 1. Enter the service number into register $v0.
-
-Step 2: Load any argument values into $a0, $a1, $a2, or $f12, as specified.
-
-Step 3: Issue the SYSCALL command.
-
-Step 4: Retrieve any return values from the result registers as indicated.-->
 
 ### Example  display the value stored in $t0 on the console
 
@@ -386,7 +376,7 @@ Step 4: Retrieve any return values from the result registers as indicated.-->
     add $a0, $t0, $zero  # load desired value into argument register $a0, using pseudo-op
     syscall
 
-Instruction | Meaning | Example 
+<!--Instruction | Meaning | Example 
 -- | -- | --
 print_int | Print integer number (32 bit) | $a0 = integer to be printed
 print_float | Print floating-point number (32 bit) | $f12 = float to be printed
@@ -400,8 +390,9 @@ sbrk | Returns the address to a block of memory containing n additional bytes.(U
 exit | Stop program from running | -
 print_char | Print character | $a0 = character to be  printed
 read_char | Read character from user | -
-exit2 | Stops program from running and returns an integer | $a0 = result (integer number)
+exit2 | Stops program from running and returns an integer | $a0 = result (integer number) -->
 
+	 	 
 ### pseudo instructions 
 
 Pseudo instructions also known as pseudo-ops or assembler directives, are not actual machine instructions but rather instructions used by the assembler or compiler to generate machine code. These instructions are specific to the assembly language or compiler being used and do not have a direct equivalent in the machine's instruction set. 
