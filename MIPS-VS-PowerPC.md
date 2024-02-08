@@ -29,7 +29,7 @@ For instance, in MIPS, we frequently need to compute address by adding two regis
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/e090461f-f6b3-4c7a-b017-758bbbfdebd6)
 
-In MIPS, We are accessing memory with s3, offset is 4, that the result is brought to t0 and updating s3 by 4 for the subsequent iteration. But in PowerPC, we are using lwu(lw with update). so s3 is being used with offset 4, updating four more.
+In MIPS, We are accessing memory with s3, offset is 4, that the result is brought to t0 and updating s3 by 4 for the subsequent iteration. But in PowerPC, we are using lwu (lw with update). so s3 is being used with offset 4, updating four more.
 
 
  
