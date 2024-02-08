@@ -8,8 +8,7 @@
 
 * In 1982, 80286 was introduced which increased the address space to 24 bits as with 16 bits the addressability was only 64 kilobytes whereas 24 bits had 16 megabytes with some instructions.
 
-* With 80386 this series has got 32-bit architecture and more newer addressing modes were defined and also paging in terms of virtual memory was
-* introduced here.
+* With 80386 this series has got 32-bit architecture and more newer addressing modes were defined and also paging in terms of virtual memory was introduced.
 
 * Then there was 80486 Pentium, Pentium pro, Pentium 2, 3, 4 with compatibility and more instructions were added for higher performance.
 
@@ -36,7 +35,7 @@
 * Support for various instruction set extensions, such as MMX, SSE, and AVX to support multimedia and parallel processing.
 
 
-**Other registers:**
+## Intel x86 Registers:
 
 ![segmentation register drawing](https://github.com/Soujanyasalonkar/svv_codes/assets/109354926/4c4a13fb-1bdf-4326-a660-f2194eae10f9)
 
