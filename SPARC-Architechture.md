@@ -1,5 +1,7 @@
 ## Welcome to the SPARC_ARCHITECTURE wiki!
 
+### SPARC Registers
+
 ![Screenshot from 2024-02-08 20-32-41](https://github.com/Sameekshapu/SPARC_ARCHITECTURE/assets/109358747/022e683e-1217-4a56-bb90-762517668fdc)
 
 * The most interesting feature which was brought out by SPARC architecture was the concept of register windows.
@@ -48,13 +50,15 @@ depth of calls become more than that then actually windows act like, this set of
 registers acts like a cyclic buffer. 
 
 * So we can keep on going deeper and the window keeps on sliding but of course as it loops back the old window the
-first one will have to be saved in memory otherwise it will be overwritten. So that saving and restoring has to be
-done but when we go to a depth of let us say 8 or so then we will have to worry about
+first one will have to be saved in memory otherwise it will be overwritten. 
+
+* So that saving and restoring has to be done but when we go to a depth of let us say 8 or so then we will have to worry about
 saving or restoring.
 
 * For most practical purposes the depth would typically not be more than 4, 5 or 6 and
 often these windows are fives so it is only in rare cases that you need to spend time and
-effort in saving and restoring the windows. Otherwise call to a procedure is speeded up
-by this facility.
+effort in saving and restoring the windows. 
+
+* Otherwise call to a procedure is speeded up by this facility.
 
 
