@@ -44,3 +44,5 @@
   * [HTTP vs SSH](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
   * [why write strobe and no read strobe](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Exact-use-of-Write-strobe-and-absence-of-Read-strobe-in-AXI4)
   * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
+
+* [08. SPARC Architecture]()
