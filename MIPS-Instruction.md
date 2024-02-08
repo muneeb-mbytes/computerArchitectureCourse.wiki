@@ -379,7 +379,7 @@ jump and link | jal 1000 | $ra=PC+4; go to address 1000 | jump to the specified 
 | read_float  | 6      | -                                         | Float read is returned in `$f0`              |
 | read_double | 7      | -                                         | Double read is returned in `$f0`             |
 | read_string | 8      | `$a0` = buffer, `$a1` = len               | String read is stored in the buffer           |
-| sbrk        | 9      | `$a0` = amount                           | Address of allocated memory returned in `$v0`|
+| sbrk        | 9      | `$a0` = amount                           | The sbrk service returns the address to a block of memory containing n additional bytes. This would be used for dynamic memory allocation.|
 | exit        | 10     | -                                         | Exits the program                             |
 
 
