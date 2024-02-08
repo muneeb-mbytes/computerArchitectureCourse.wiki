@@ -312,7 +312,7 @@ product that is computed can be represented by 32 bits (what’s in the LO regis
 |--------------------------|--------------------|------------------------|-----------------------------------------------------------|
 | load word (lw)           | `lw $1, 100($2)`   | $1 = Memory[$2 + 100]  | Loads a 32-bit word from memory at the address $2 + 100 into register $1|
 | store word (sw)          | `sw $1, 100($2)`   | Memory[$2 + 100] = $1  | Stores the value in register $1 into memory at the address $2 + 100|
-| load upper immediate (lui)| `lui $1, 4097`      |            | 4097 = 0x1001 (hexa value) --->lui $t0, 4097 is the load upper immediate instruction. The immediate value(4097) is shifted left 16 bits and stored in the $t0 register. The lower 16 bits are zeroes hence it will be [0x10010000] |
+| load upper immediate (lui)| `lui $1, 4097`    | $1={immediate value,16'b0} | 4097 = 0x1001 (hexa value) --->lui $t0, 4097 is the load upper immediate instruction. The immediate value(4097) is shifted left 16 bits and stored in the $1 register. The lower 16 bits are zeroes hence it will be [0x10010000] |
 | load address (la)        | `la $1, label`     | $1 = Address of label  | Loads the address of the specified label into register $1    |
 | load immediate (li)      | `li $1, 100`       | $1 = 100              | Loads the immediate value (100) into register $1          |
 | move (move)              | `move $1, $2`      | $1 = $2               | Moves the value from register $2 into register $1            |
