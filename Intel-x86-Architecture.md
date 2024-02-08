@@ -1,4 +1,4 @@
-### History of intelx86 architecture
+## History of intelx86 architecture
 
 * The x86 architecture was born out of Intel's 8086 processor, which was introduced in 1978. 
 
@@ -15,9 +15,25 @@
 
 * Thus the x86 architecture has driven advances in processor technology, such as pipelining, superscalar execution, and 64-bit extensions, which have significantly increased performance and efficiency.
 
-  
+## Features of Intel x86:
 
+* Support for both 32-bit and 64-bit processing
 
+* Complex Instruction Set Computing (CISC) design that can perform multiple low-level operations within a single instruction.
+
+* Variable-length instructions that is x86 instructions can vary in length, which provides flexibility but can also lead to challenges in instruction decoding.
+
+* Intel x86 used a segmented memory model, where memory addresses were formed by combining a segment register and an offset.
+
+* Multiple operating modes, including real mode, protected mode, and long mode
+
+* Backward compatibility with earlier x86 processors that is allowing modern processors to run software designed for earlier x86-based systems.
+
+* The architecture includes a set of general-purpose registers, floating-point registers, and other specialized registers for tasks such as addressing and control.
+
+* Instruction Pipelining: Modern x86 processors use instruction pipelining to improve performance by allowing multiple instructions to be processed simultaneously.
+
+* Support for various instruction set extensions, such as MMX, SSE, and AVX to support multimedia and parallel processing.
 
 
 **Other registers:**
