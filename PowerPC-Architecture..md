@@ -25,7 +25,13 @@ Also known as a load-store architecture, it only allows operations between data 
 
 
 * **large general register file**
+
+The POWER architecture includes a large general register file, enabling a rich set of registers for storing operands and intermediate results, thus enhancing performance and flexibility.
+
 * **three-operand instruction format**
+
+it uses three-operand instruction format, where an operation involves three operands: two source operands and one destination operand.
+
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/73732585/c8577477-1c6c-40ae-8081-2b80ad96a420)
 
