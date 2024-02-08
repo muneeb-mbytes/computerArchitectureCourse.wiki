@@ -33,7 +33,7 @@
    * [Decoding](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language)
    * [Operatios in RISC V](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
 
-* [07. Intel x86 Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Intel-x86-Architecture)
+* [07. Architecture Examples](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Architecture-Examples)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
