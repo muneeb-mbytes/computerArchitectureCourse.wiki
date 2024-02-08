@@ -34,9 +34,12 @@
    * [Operatios in RISC V](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
 
 * [07. Architecture Examples](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Architecture-Examples)
+   * [PowerPC Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/PowePC-Architecture)
+   * [SPARC Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/SPARC-Architecture)
+   * [VAX Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/VAX-Architecture)
+   * [Intel x86 Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Intel-x86-Architecture)
 
 
-* [08. SPARC Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/SPARC-Architechture)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
