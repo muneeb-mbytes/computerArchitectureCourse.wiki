@@ -36,7 +36,7 @@
 * [07. Architecture Examples](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Architecture-Examples)
 
 
-* [08. SPARC Architecture]()
+* [08. SPARC Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/SPARC-Architechture)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
