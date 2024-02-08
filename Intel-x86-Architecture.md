@@ -16,11 +16,11 @@
 
 ## Features of Intel x86:
 
-* Support for both 32-bit and 64-bit processing
+* Support for both 32-bit and 64-bit processing.
 
-* Complex Instruction Set Computing (CISC) design that can perform multiple low-level operations within a single instruction.
+* Complex Instruction Set Computing (CISC) design that can perform multiple low-level operations within a single instruction and also have a lot of instructions say upto 350.
 
-* Variable-length instructions that is x86 instructions can vary in length, which provides flexibility but can also lead to challenges in instruction decoding.
+* Variable-length instructions that is x86 instructions can vary in length and size from 1 to 17, which provides flexibility but can also lead to challenges in instruction decoding.
 
 * Intel x86 used a segmented memory model, where memory addresses were formed by combining a segment register and an offset.
 
