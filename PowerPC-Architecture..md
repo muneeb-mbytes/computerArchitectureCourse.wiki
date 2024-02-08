@@ -1,4 +1,4 @@
-* PowerPC (Performance Optimization With Enhanced RISC- Performance Computing) is a RISC architecture created by (AIM) Apple–IBM–Motorola alliance in 1991
+* **PowerPC (Performance Optimization With Enhanced RISC- Performance Computing)** is a RISC architecture created by (AIM) Apple–IBM–Motorola alliance in 1991
 * The original idea for the PowerPC architecture came from IBM’s Power architecture (introduced in the Risc/6000) and retains a high level of compatibility with it
 * The intention was to build a high-performance, superscalar low-cost processor
 
