@@ -1,6 +1,19 @@
+**PowerPC Registers are:**
+1. General-Purpose Registers(GPR).
+2. Floating-point registers(FPR).
+3. Condition Register(CR).
+4. Floating-Point Status and Control Register (FPSCR).
+5. Fixed-Point Exception Register (XER).
+6. Link Register(LR).
+7. Count Register (CTR).
+    
+
+
+
+
 ![powerPc](https://github.com/Prasthuthi/verilator/assets/126679863/12c9ceb5-9dbe-42ba-9011-19d3c1612239)
 
-### General-Purpose Registers:
+### General-Purpose Registers(GPR):
 
 The general-purpose register file consists of 32 GPRs designated as GPR0–GPR31. 
 
@@ -11,7 +24,7 @@ The general-purpose register file consists of 32 GPRs designated as GPR0–GPR31
 
 ![register (1)](https://github.com/Prasthuthi/verilator/assets/126679863/591112ae-442c-4223-a53d-dc8465494a0b)
 
-### Floating-Point Registers:
+### Floating-Point Registers(FPR):
 
 * 32 floating-point registers with 64-bit precision.
 * source and destination operands of all floating-point operations
