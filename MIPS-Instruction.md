@@ -235,6 +235,9 @@ Therefore 1000/4=250.
 
 Therefore the target address is PC + 26 bits + 00(two zeros at end).
 
+So including 26 bits and the two 0's we will have a 28-bits of data which will result in a 2^28 i.e., 268435456 bytes or 256MB range for jump instruction.
+ 
+
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126143349/25e74c71-02e4-4a14-af04-83627a5dfa6b)
 
 
