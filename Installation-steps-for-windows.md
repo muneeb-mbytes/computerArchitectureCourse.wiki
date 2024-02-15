@@ -34,7 +34,7 @@
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/8ca48b35-cfe0-4d76-9ab9-cb45de9241c3)
 
-### **10. It will open 2 windows. One is qtspim window for loading and running the program. **
+### **10. It will open 2 windows. One is qtspim window for loading and running the program.**
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/bd623ed5-e27f-4c1f-b716-41ac722d027e)
 
