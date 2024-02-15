@@ -1,4 +1,4 @@
-**Installation Steps:**
+## **Installation Steps:**
 
 ### **1. Visit the QTSPIM website:**
   https://sourceforge.net/projects/spimsimulator/files/
