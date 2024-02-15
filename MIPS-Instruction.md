@@ -233,7 +233,10 @@ Therefore 1000/4=250.
 * append the end with two 0 bits which will result in 28-bit address(since instruction addresses must be 32-bit aligned).
 * add the first four bits of the PC in the beginning.
 
-Therefore the target address is PC + 26 bits + 00(two zeros at end).
+Therefore the target address is PC(4 bits of MSB) + 26 bits + 00(two zeros at end).
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/51512112-356d-47e3-9fd3-aa8caeb5b246)
+
 
 So including 26 bits and the two 0's we will have a 28-bits of data which will result in a 2^28 i.e., 268435456 bytes or 256MB range for jump instruction.
  
