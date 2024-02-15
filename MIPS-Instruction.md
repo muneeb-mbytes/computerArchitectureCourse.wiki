@@ -230,7 +230,7 @@ Another method is simply dividing the given address by 4 since the address shoul
 Therefore 1000/4=250.
 
 **To form the full 32-bit jump target:**
-* append the end with two 0 bits which will result in 28-bit address(since instruction addresses must be 32-bit aligned).
+* append the end with two 0 bits which will result in 28-bit address (As the instructions are 32 bits, alignment is useful and allows the omitting of the last two 0's.).
 * add the first four bits of the PC in the beginning.
 
 Therefore the target address is PC(4 bits of MSB) + 26 bits + 00(two zeros at end).
