@@ -9,6 +9,7 @@
   * [RISCV Instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISCV)
   * [Different toolchains](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Different-toolchains)
   * [Portable C](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Portable-C) 
+  * [QTSPIM Simulator](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/QTSPIM) 
 * [04. Instruction Set Architecture 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)
 
   
