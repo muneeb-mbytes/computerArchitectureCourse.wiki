@@ -26,7 +26,7 @@
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/2d226b6a-9430-44ab-aca7-f288bc26858f)
 
-### **8. click on Finish.**
+### **8. Click on Finish.**
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/bd16ca18-5884-4c67-b618-a3b4c89752e7)
 
