@@ -450,8 +450,8 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 
 | Pseudoinstruction | Translation              |
 |-------------------|--------------------------|
-| `mov $rt, $rs`    | `addi $rt, $rs, 0`       |
-| `li $v0, 1`       | `ori $v0,$zero,1`         |
+| `move $dest, $src `    | `add $dest, $src, $zero`       |
+| `li $dest, imm `       | `addi $dest, $zero, imm`         |
 
 
 The ori(or immediate) instructions used to load immediate values into registers. However, it's more conventional and readable to use the li instruction for this purpose.
