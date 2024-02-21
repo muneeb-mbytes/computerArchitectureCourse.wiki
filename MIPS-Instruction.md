@@ -454,9 +454,9 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 
 ## Translating Pseudo instructions to actual Instruction
 
-| Pseudoinstruction | Translation              |
-|-------------------|--------------------------|
-| `move $dest, $src `    | `add $dest, $src, $zero` or addu $dest, $src, $zero     |
+| Pseudoinstruction | Translation              |        mipscode                   |
+|-------------------|--------------------------|--------------------------|
+| `move $dest, $src `    | `add $dest, $src, $zero` or `addu $dest, $src, $zero`     |
 | `li $dest, imm `       | `ori $dest, $zero, imm`         |
 | `muli $dest, $src, imm` | `li $at, imm` <br> `mul $dest, $src, $at`  |
 | `blt $to, $t1, label`    | `slt $t2, $t0, $t1` <br>  `bne $t2, $zero, label(less_than)`      |
