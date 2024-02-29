@@ -470,6 +470,10 @@ The ori(or immediate) instructions used to load immediate values into registers.
 
 ### Multiplication in mips
 
+In MIPS assembly, mul is the instruction used to perform multiplication. It's important to understand that MIPS registers are 32 bits wide, which means they can hold values up to 2^32 - 1. When you multiply two 32-bit values together, the result can potentially be up to 64 bits wide.
+
+the mul instruction is a real instruction, not a pseudo instruction. It is a hardware-supported instruction provided by the MIPS architecture.
+
 **1. mul (Multiply):**
 * Purpose: Multiplies two 32-bit numbers.
 * Result: Produces a 64-bit result.
@@ -485,9 +489,10 @@ This multiplies the values in registers $a0 and $a1, storing the result in $v0.
 * Registers: Modifies both hi and lo registers.
 * Use Case: When you need greater accuracy and want to check for overflow.
 * Example:
-**mult $s0, $s1**
 
-**mflo $t0**
+        mult $s0, $s1
+
+        mflo $t0
 
 Here, mult multiplies the values in registers $s0 and $s1, and mflo retrieves the lower 32 bits of the result from the lo register.
 
