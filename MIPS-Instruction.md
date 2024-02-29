@@ -467,3 +467,28 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 
 
 The ori(or immediate) instructions used to load immediate values into registers. However, it's more conventional and readable to use the li instruction for this purpose.
+
+### Multiplication in mips
+
+**1. mul (Multiply):**
+* Purpose: Multiplies two 32-bit numbers.
+* Result: Produces a 64-bit result.
+* Registers: Does not modify hi or lo registers.
+* Use Case: When you only need the lower 32 bits of the result.
+* Example: **mul $v0, $a0, $a1**
+
+This multiplies the values in registers $a0 and $a1, storing the result in $v0.
+
+**2. mult (Multiply with Overflow Check):**
+* Purpose: Used for signed integer multiplication.
+* Result: Also produces a 64-bit result.
+* Registers: Modifies both hi and lo registers.
+* Use Case: When you need greater accuracy and want to check for overflow.
+* Example:
+**mult $s0, $s1**
+
+**mflo $t0**
+
+Here, mult multiplies the values in registers $s0 and $s1, and mflo retrieves the lower 32 bits of the result from the lo register.
+
+
