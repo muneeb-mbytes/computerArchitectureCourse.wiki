@@ -458,6 +458,7 @@ Pseudo instructions also known as pseudo-ops or assembler directives, are not ac
 |-------------------|--------------------------|--------------------------|
 | `move $dest, $src `    | `add $dest, $src, $zero` or `addu $dest, $src, $zero`     |
 | `li $dest, imm `       | `ori $dest, $zero, imm`         |
+| `la $t0, my_label`       | `lui $t0, %hi(my_label)` <br> `ori $t0, $t0, %lo(my_label)`        |
 | `muli $dest, $src, imm` | `li $at, imm` <br> `mul $dest, $src, $at`  |
 | `blt $to, $t1, label`    | `slt $t2, $t0, $t1` <br>  `bne $t2, $zero, label(less_than)`      |
 | `bgt $to, $t1, label`    | `slt $t2, $t0, $t1` <br>  `bne $t2, $zero, label(greater_than)`      |
