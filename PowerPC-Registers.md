@@ -5,7 +5,7 @@
 4. Floating-Point Status and Control Register (FPSCR).
 5. Fixed-Point Exception Register (XER).
 6. Link Register(LR).
-7. Count Register (CTR).
+
     
 
 
