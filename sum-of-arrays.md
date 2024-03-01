@@ -6,7 +6,7 @@ count = 0;                     // Initialize a counter 'count' to 0
 
 Label_L:                       // Label 'L' indicating the start of a loop
 sum = sum + Array_a[count];    // Add the value at index 'count' in array Array_a to 'sum'
-i++;                           // Increment the counter 'count'
+count++;                           // Increment the counter 'count'
 if (count < n) goto Label_L;   // If 'count' is less than 'n', jump back to label 'Label_L'
 
 // The loop continues until 'count' is not less than 'n'
