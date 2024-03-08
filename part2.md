@@ -1,5 +1,14 @@
-## Building blocks
-fhfghfg
+## Building blocks in processor design.
+
+Building blocks refer to the fundamental components or functional units that collectively enable the processing of instructions and data. These building blocks work together to execute instructions, manage data flow, and control the operation of the processor.
+
+There are two types: 
+ 
+1. combinational elements  
+2. sequential elements.
+
+
+
 
 
 
