@@ -58,16 +58,16 @@ Based on the instruction, the processor reads the required operands. These opera
 **Step 4:**
 **Execute the Operation**
 
-# COMPONENTS
-
-![components drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/a363c4ba-6d61-4ee0-b9d5-71e4b5b5cc79)
-
 
 After fetching the instruction, decoding it, and reading the operands, the processor executes the operation specified by the instruction. For example, in the case of an ADD operation, the processor adds the values of the operands together
 
 
 ![image](https://github.com/rakshitharnayak/check/assets/73732585/9d82d895-7b66-4213-8769-4e7838afe448)
 
+
+# COMPONENTS:
+
+![components drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/a363c4ba-6d61-4ee0-b9d5-71e4b5b5cc79)
 
 
 
