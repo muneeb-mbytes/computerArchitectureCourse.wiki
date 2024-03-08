@@ -7,7 +7,8 @@ Because it is not tied to any hardware or system. We can say, it is a hardware i
 
 Generally the conversion of source code to machine understandable code takes place as shown below:
 
-![portable c](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/e0308068-07cd-44e0-a251-2b6217b0f808)
+<img width="900" alt="image" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/858cf7ad-30cc-4bb7-b7ce-3c461eace44b">
+
 
 The source code cannot be run by machines because machines can understand only machine language (in terms of 0’s and 1’s).
 We require an intermediate step which converts high level language to an object code using compiler.
