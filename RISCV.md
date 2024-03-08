@@ -92,6 +92,7 @@ sw x7, -6(x19)
 1111111|00111|10011|010|11010|0100011
 7 bits|5 bits|5 bits|3 bits|5 bits|7 bits
 
+
 Now group these binary digits in set of 4 we get:
 
 1111 1110 0111 1001 1010 1101 0010 0011
@@ -100,6 +101,7 @@ The equivalent machine code in hexadecimal format will be:
 
 0x FE79AD23
 
+![Untitled Diagram-Page-2 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/231641ec-4b95-445a-b0d4-e599d467bbd5)
 
 ### I-Type
 * Similar to R-format.
