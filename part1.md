@@ -1,7 +1,6 @@
 #  INTRODUCTION
-* 
-*
-*
+This topic discusses overall processor design, highlighting the fundamental building blocks required to construct a processor, including the Arithmetic Logic Unit (ALU) also the transition to a multicycle design, a more sophisticated approach where the processor's functionality is divided into distinct cycles will be discussed.
+
 
 *
 
