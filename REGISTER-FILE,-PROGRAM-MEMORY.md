@@ -1,6 +1,6 @@
 
 
-# MIPS - Register file 
+## MIPS - Register file 
 
 ![Screenshot from 2024-03-08 13-20-51](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/cae6c1b9-52c4-4d03-8048-e2aa36abf890)
 
@@ -23,7 +23,7 @@ Two Read Data
 It has a total of 32 into 32 bits of storage and it has provision for reading two 32-bit values and writing one 32-bit value.
 
 
-# MIPS Components - Program Memory
+## MIPS Components - Program Memory
 
 ![Screenshot from 2024-03-08 13-21-52](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f8643c27-641e-479b-a146-da35d361f1c3)
 
@@ -40,7 +40,7 @@ Address is supplied to it, address is an input, instruction which comes from the
 to the input.
  
 
-# RISC V - Register file:
+## RISC V - Register file:
 
 
 A register file is a structure that will store the processor’s 32 general purpose registers.
