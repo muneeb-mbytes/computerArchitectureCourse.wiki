@@ -1,12 +1,16 @@
 # INTRODUCTION
+* 
+*
+*
+
+*
 
 
 
 
 
 
-
-
+# MIPS INSRUCTIONS 
 
 ## ARITHMETIC -LOGIC INSTRUCTIONS
 * add
