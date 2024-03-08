@@ -60,6 +60,10 @@ The GNU Toolchain for the Arm Architecture produced by Arm (referred to as “Ar
 
 
 
+**MIPS Simulator (QTSPIM) installation steps:**
+
+https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/QTSPIM
+
 
 
 
