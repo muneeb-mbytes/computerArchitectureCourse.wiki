@@ -31,5 +31,5 @@ Examples include flip flops, counters, registers, register files, memories (regi
 
 
 
-## Clock period 
+## Clock and Timings
 sdgsgg
