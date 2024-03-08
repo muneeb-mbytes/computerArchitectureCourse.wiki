@@ -1,4 +1,4 @@
-### INTRODUCTION
+#  INTRODUCTION
 * 
 *
 *
@@ -10,7 +10,7 @@
 
 
 
-### MIPS INSRUCTIONS 
+#  MIPS INSRUCTIONS 
 
 **ARITHMETIC -LOGIC INSTRUCTIONS**
 * add
@@ -38,7 +38,7 @@
 [Refer this link in order to understand the memory reference instructions and control flow instructions](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)
 
 
-### DATAPATH AND CONTROLLER:
+# DATAPATH AND CONTROLLER:
 
 Processors consist of two main components: 
 
