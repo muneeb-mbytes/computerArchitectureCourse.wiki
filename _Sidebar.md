@@ -40,6 +40,10 @@
    * [VAX Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/VAX-Architecture)
    * [Intel x86 Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Intel-x86-Architecture)
 
+* [08. Processor-Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
+   * [Part 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part1)
+   * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part2)
+   * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
 
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
@@ -52,7 +56,3 @@
   * [why write strobe and no read strobe](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Exact-use-of-Write-strobe-and-absence-of-Read-strobe-in-AXI4)
   * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
 
-* [08. Processor-Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
-   * [Part 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part1)
-   * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part2)
-   * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
