@@ -69,7 +69,13 @@ After fetching the instruction, decoding it, and reading the operands, the proce
 
 ![components drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/a363c4ba-6d61-4ee0-b9d5-71e4b5b5cc79)
 
+**PC:** A program counter(PC) is a register which keeps track of the memory address of the next instruction to be executed. 
 
+**Instruction memory(IM):** It is a component of a computer that stores prefetch instructions.
+
+**ALU:** ALU stands for Arithmetic Logic Unit. The ALU in the computer performs arithmetic and logical operations as part of the CPU.
+
+**Data memory:** Data memory serves for storing and keeping data required for the proper operation of the programs.
 
 # DATAPATH AND CONTROLLER:
 
