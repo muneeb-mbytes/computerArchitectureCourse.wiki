@@ -1,13 +1,25 @@
-# Building blocks
+## Building blocks
+fhfghfg
 
 
-# Circuits 
 
 
-# Clocked vs unclocked 
+
+## Circuits 
+
+dfgdfg
 
 
-# Edge triggerred 
+
+## Clocked vs unclocked 
+gdfgdf
 
 
-# Clock period 
+
+## Edge triggerred 
+dhdhdh
+
+
+
+## Clock period 
+sdgsgg
