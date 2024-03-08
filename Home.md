@@ -9,6 +9,7 @@ Welcome to the computerArchitectureCourse wiki!
 | 5 | [Instruction Set Architecture 3 & Recursive Programs](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6) | [Lecture 5](https://youtu.be/R726I9_xuvI?si=YJQAa4dI-tfCczqz) & [Lecture 6](https://youtu.be/YRgOPvXhrHE?si=4IrPQj5XLlOlr9v1) | [Lecture 5: 218-226](https://drive.google.com/drive/folders/1CoWPXpnCQj4gWIgpwxlJINM3eyJP9WTk) & [Lecture 6: 227-228, 231](https://drive.google.com/drive/folders/1CoWPXpnCQj4gWIgpwxlJINM3eyJP9WTk) |
 | 6 | [Architecture Space](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7) | [Lecture 7](https://youtu.be/Um0v5t8jjcQ?si=a4kY_Dx-lGdr-n3D) | [206, 210, 221, 232, 239, 246](https://drive.google.com/drive/folders/1CoWPXpnCQj4gWIgpwxlJINM3eyJP9WTk) |
 | 7 | [Architecture Examples](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Architecture-Examples) | [Lecture 8](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) 
+| 7 | [Processor Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design) | [Lecture 17](https://www.youtube.com/watch?v=0B-y1RPDXjs&list=PL59E5B57A04EAE09C&index=17) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) 
 
 
 # Additional Concepts
