@@ -5,7 +5,7 @@
 
 Usually one could work with a design which has a single memory and data or one could have seperate one.
 
-**Let's have a look on two seperate memory: **
+### Let's have a look on two seperate memory: 
 
 The instruction memory is something from where we only read instructions; we do not modify this.
 Memories are sequential elements but in this present context we will not be changing the state of it so it will act like a combinational circuit because we will assume that the contents of these are fixed we are not changing it.
