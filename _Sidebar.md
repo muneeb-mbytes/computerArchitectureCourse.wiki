@@ -54,5 +54,5 @@
 
 * [08. Processor-Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
  * [Part 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part1)
-   * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part2)
-   * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
+ * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part2)
+ * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
