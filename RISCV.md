@@ -68,6 +68,11 @@ Other Fields
 The function (3 bits) with opcode tells computer what operation to perform.
 <img src="https://github.com/Shreyast27/Computer-architecture/assets/102989131/91be2f03-0f57-448d-af6a-21b01d3d591b" width=700>
 
+
+![Screenshot from 2024-03-08 14-03-35](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/cf958b96-72b3-4b44-9266-860e5febf34b)
+
+
+
 **S Format Example**
 
 (Assembly code)
