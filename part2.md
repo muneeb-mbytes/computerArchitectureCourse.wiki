@@ -18,7 +18,7 @@ dfgdfg
 
 
 ## Edge triggerred 
-dhdhdh
+[clocked state elements](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Clocked-State-Elements)
 
 
 
