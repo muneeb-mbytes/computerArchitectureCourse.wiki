@@ -37,23 +37,6 @@
 
 [Refer this link in order to understand the memory reference instructions and control flow instructions](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-4)
 
-
-# DATAPATH AND CONTROLLER:
-
-Processors consist of two main components: 
-
-A datapath and a controller. 
-* The datapath is the hardware that performs all the required operations.
-   > For example: ALU, registers, and internal buses.
-* The controller is responsible for telling the datapath what to do according to the instructions in the executing program.
-   > For example: switching, operation selection, data movement between ALU components, etc.
-
-![datapath drawio (1)](https://github.com/Prasthuthi/RISC-V/assets/126679863/e7ead5a0-65b2-4a44-96e3-19be3be56873)
-
-Two kinds of signals which flows from controller to data path and data path to controller.
-* There are control signals which go from the controller to data path
-* The status signal which comes from the data path to controller which help the controller in deciding the action.
-
 # How will a processor design be implemented?
 To achieve use the register or counter which is called as _**program counter(PC)**_ to supply the address of an instruction to be executed.
 
@@ -82,5 +65,22 @@ After fetching the instruction, decoding it, and reading the operands, the proce
 ![image](https://github.com/rakshitharnayak/check/assets/73732585/9d82d895-7b66-4213-8769-4e7838afe448)
 
 
+
+
+# DATAPATH AND CONTROLLER:
+
+Processors consist of two main components: 
+
+A datapath and a controller. 
+* The datapath is the hardware that performs all the required operations.
+   > For example: ALU, registers, and internal buses.
+* The controller is responsible for telling the datapath what to do according to the instructions in the executing program.
+   > For example: switching, operation selection, data movement between ALU components, etc.
+
+![datapath drawio (1)](https://github.com/Prasthuthi/RISC-V/assets/126679863/e7ead5a0-65b2-4a44-96e3-19be3be56873)
+
+Two kinds of signals which flows from controller to data path and data path to controller.
+* There are control signals which go from the controller to data path
+* The status signal which comes from the data path to controller which help the controller in deciding the action.
 
 
