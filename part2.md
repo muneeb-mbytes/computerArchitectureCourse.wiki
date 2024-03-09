@@ -84,4 +84,8 @@ _**Timing diagram:**_
 
 
 ## Clock and Timings
-sdgsgg
+
+
+
+
+
