@@ -8,5 +8,8 @@ Where the clock input is given directly to the first flip flop and it it inverte
 
 At a time any one latch can be active
 
+
+* Edge triggered circuits requires more hardware but they give us a nice property
+
 **Refer this link for more information:**
 https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Edge-Triggered-D-Flipflop
