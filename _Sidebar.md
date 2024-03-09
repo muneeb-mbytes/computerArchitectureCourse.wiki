@@ -40,6 +40,8 @@
    * [VAX Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/VAX-Architecture)
    * [Intel x86 Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Intel-x86-Architecture)
 
+* [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
+
 * [08. Processor-Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
    * [Part 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part1)
    * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Part-2)
