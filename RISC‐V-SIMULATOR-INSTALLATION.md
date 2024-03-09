@@ -25,6 +25,8 @@
 
 **Step 4:** Make sure you've at least Java 8 installed.
 
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/2404b7a6-f20b-4722-858d-ae40d7e1398f" width=65% height=50%>
+
 
 
 
