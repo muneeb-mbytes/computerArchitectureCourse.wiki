@@ -1,6 +1,6 @@
 #  Program Memory
 
-### MIPS:
+## MIPS:
 
 ![program_ memory drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/c0d8b4b6-cbfb-4847-a6d7-8ee244b30ea9)
 
@@ -15,7 +15,7 @@ Address is supplied to it, address is an input, instruction which comes from the
 to the input.
 
 
-### RISC V:
+## RISC V:
 
 ![program_ memory drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/c0d8b4b6-cbfb-4847-a6d7-8ee244b30ea9)
 
