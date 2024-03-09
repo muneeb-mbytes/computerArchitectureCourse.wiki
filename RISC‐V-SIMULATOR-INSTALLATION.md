@@ -9,17 +9,17 @@ RARS, known as the RISC-V Assembler Simulator and Runtime, is designed to assemb
 
 Step 1: Please navigate to the README section of this GitHub link : https://github.com/TheThirdOne/rars
 
-![pic1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/70699196-2c70-4254-8467-9000ce257aa6)
+![pic1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/2c0ec7ad-771b-460d-831c-881c98a31f88)
 
 
 Step 2: Under **downloads** section, click on [**continuous release**](https://github.com/TheThirdOne/rars/releases/tag/continuous)
 
-![pic2](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/792d405d-2365-405b-9bd0-cc515b2962b9)
+![pic2](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/f8662367-1428-44ff-9050-661ba4ecd417)
 
 
 Step 3: Download ``` rars_3897cfa.jar ``` file
 
-![pic3](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/5521a402-91c2-4c33-9211-c63d1e5efdb3)
+![pic3](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/78f49353-a9c6-4de4-a8be-0615f7ae9e80)
 
 
 
