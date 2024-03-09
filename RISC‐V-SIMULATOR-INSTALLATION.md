@@ -19,9 +19,13 @@
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/f8662367-1428-44ff-9050-661ba4ecd417" width=65% height=50%>
 
 
-Step 3: Download ``` rars_3897cfa.jar ``` file
+**Step 3:** Download ``` rars_3897cfa.jar ``` file
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/78f49353-a9c6-4de4-a8be-0615f7ae9e80" width=65% height=50%>
+
+**Step 4:** Make sure you've at least Java 8 installed.
+
+
 
 
 
