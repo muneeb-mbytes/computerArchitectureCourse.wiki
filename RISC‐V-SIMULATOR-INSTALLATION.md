@@ -35,6 +35,7 @@
 
 After downloading, **Install** it.
 
+**Step 6:** Add Java to your PATH environment variables
 
 
 
