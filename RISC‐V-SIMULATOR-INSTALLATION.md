@@ -66,4 +66,3 @@ After downloading, **Install** it.
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/77ae062e-aa23-4743-b09a-2056a02212e8" width=65% height=50%>
 
-
