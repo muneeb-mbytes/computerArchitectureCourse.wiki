@@ -36,6 +36,6 @@
 After downloading, **Install** it.
 
 **Step 6:** Add Java to your PATH environment variables
-
-
+* Search for ```environment variables``` in the search bar and then click ```open```
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/81030d8f-0090-45e3-aaba-b0364cf67eac" width=65% height=50%>
 
