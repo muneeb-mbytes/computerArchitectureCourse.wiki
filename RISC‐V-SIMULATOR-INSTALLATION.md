@@ -51,7 +51,14 @@ After downloading, **Install** it.
 
 **Step 7:** Make sure you have ```git bash``` installed. If not please install it from this link: https://git-scm.com/downloads
 
-Step 8: Go to the location where your ```.jar``` file is present (Downloaded in step 3) and then right click and open ```Git Bash Here```
+**Step 8:** Go to the location where your ```.jar``` file is present (Downloaded in step 3) and then right click and open ```Git Bash Here```
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/2f51292a-3f60-4722-a09b-ce1235e80e61" width=40% height=40%>
+
+**Step 9:** Type the following command
+
+```java -jar rars_3897cfa.jar```  and press ```Enter```
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/bbd965f5-b150-44b0-848f-3f5c875b9939 width=70% height=50%>
+
 
