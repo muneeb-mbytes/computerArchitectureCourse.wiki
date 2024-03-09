@@ -29,7 +29,9 @@
 
 **If you don't have java 8 installed, Don't worry :) Go to step 5**
 
-**Step 5:** Download Java 8 from this link : https://www.java.com/en/download/
+**Step 5:** Download Java 8 from this link : https://www.java.com/en/download/ and click on ```Download Java```
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/77931625-7408-45d3-abed-240101d460df" width=65% height=50%>
 
 
 
