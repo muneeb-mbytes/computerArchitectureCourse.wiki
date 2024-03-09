@@ -61,8 +61,9 @@ After downloading, **Install** it.
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/bbd965f5-b150-44b0-848f-3f5c875b9939 width=70% height=50%>
 
-
 **Step 10:** Once you click enter you'll see this screen
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/77ae062e-aa23-4743-b09a-2056a02212e8" width=65% height=50%>
+
+**There you go :) You have successfully installed the RARS Simulator**
 
