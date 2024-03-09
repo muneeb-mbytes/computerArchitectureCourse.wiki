@@ -29,7 +29,7 @@
 
 **If you don't have java 8 installed, Don't worry :) Go to step 5**
 
-**Step 5:** 
+**Step 5:** Download Java 8 from this link : https://www.java.com/en/download/
 
 
 
