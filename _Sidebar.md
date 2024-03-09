@@ -47,7 +47,7 @@
    * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
 
 * [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
-   * [Additional Info on RARS simulator]() 
+   * [Additional info on RARS simulator]() 
 
 
 
