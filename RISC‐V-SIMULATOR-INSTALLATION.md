@@ -33,6 +33,7 @@
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/77931625-7408-45d3-abed-240101d460df" width=65% height=50%>
 
+After downloading, **Install** it.
 
 
 
