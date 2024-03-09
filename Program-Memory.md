@@ -17,6 +17,9 @@ to the input.
 
 ### RISC V:
 
+![program_ memory drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/c0d8b4b6-cbfb-4847-a6d7-8ee244b30ea9)
+
+
 * A program memory is a memory unit to store the instructions of a program and supply instructions as per the address given.
 
 * The program memory has only read access because we cannot write any instructions in it. 
