@@ -39,3 +39,14 @@ After downloading, **Install** it.
 * Search for ```environment variables``` in the search bar and then click ```open```
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/81030d8f-0090-45e3-aaba-b0364cf67eac" width=65% height=50%>
 
+* Click on ```Environment Variables```
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/c9b4b28c-00db-4c3d-8e48-a78a70300c4b" width=65% height=50%>
+
+* Select ```Path``` and then click ```Edit```
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/9ddf40d8-5abc-4f9f-8dda-1a073ceafd27" width=40% height=40%>
+
+* Go to ```This PC``` in your computer and then search for the ```javapath``` in your program files and then copy that path
+* Later in this section, click on ```New``` and then paste the path here and then clock ```OK```
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/c79ca0c7-cf6e-4226-b5af-c99136aff0d5" width=65% height=50%>
+
+
