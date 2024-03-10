@@ -7,6 +7,24 @@ RISCV instructions are each 1 word = 4 bytes = 32bits
 
 <img src="https://github.com/Shreyast27/Computer-architecture/assets/102989131/721f8f38-b561-44e6-80b6-94bfc3852edc" width=400>
 
+# Registers in RISC -V
+Symbolic Name | Number | Usage 
+-- | -- | --
+zero | 0 | Hard-wired zero
+ra | 1 | Return address
+sp | 2 | Stack pointer 
+gp | 3 | Global pointer
+tp | 4 | Thread pointer
+t0 | 5 | Temporary / alternative link register
+t1 - t2 | 6 - 7 | Temporaries
+s0/fp | 8 | Saved registers/Frame pointer
+s1 | 9 | Saved register
+a0-a1 | 10-11 | Functional arguments/Return values
+a2-a7 | 12-17 | Functional arguments
+s2-s11 | 18-27 | Saved registers
+t3-t6 | 28-31 | Temporaries
+
+
 ## Base Instruction Format
 There are 4 core instruction formats **(R/I/S/U)**, all are fixed 32 bit length and aligned to 4byte boundary in memory.
 
