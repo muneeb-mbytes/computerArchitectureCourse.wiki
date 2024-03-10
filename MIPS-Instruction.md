@@ -48,8 +48,6 @@ sp | 29 | Stack Pointer
 fp | 30 | Frame Pointer
 ra | 31 | Return Address
 
-
-
 * __Zero Register ($0):__
 Zero register always contains the value 0. It is used for operations that should yield a constant 0 result. Assigning a value to $0 has no effect.
 
