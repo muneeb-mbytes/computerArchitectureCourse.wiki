@@ -72,4 +72,4 @@ After downloading, **Install** it.
 
 **There you go :) You have successfully installed the RARS Simulator**
 
-**To know more about RARS Click here:** https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Guide-for-using-RARS-Simulator
+**Guide to use RARS Simulator:** https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Guide-for-using-RARS-Simulator
