@@ -49,7 +49,7 @@ After downloading, **Install** it.
 * Later in this section, click on ```New``` and then paste the path here and then clock ```OK```
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/c79ca0c7-cf6e-4226-b5af-c99136aff0d5" width=65% height=50%>
 
-**Step 7:** Make sure you have ```git bash``` installed. If not please install it from this link: https://git-scm.com/downloads
+**Step 7:** Make sure you have ```git bash``` installed. If not please download and install it from this link: https://git-scm.com/downloads
 
 **Step 8:** Go to the location where your ```.jar``` file is present (Downloaded in step 3) and then right click and open ```Git Bash Here```
 
