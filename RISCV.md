@@ -24,16 +24,17 @@ a2-a7 | 12-17 | Functional arguments
 s2-s11 | 18-27 | Saved registers
 t3-t6 | 28-31 | Temporaries
 
-x0: This register is hardwired to the value 0 and cannot be modified.
-x1-x31: These registers are general-purpose registers, with some having specific names to indicate their intended usage, such as:
-ra (x1): Return address register, used for storing the return address in function calls.
-sp (x2): Stack pointer register, used for managing the stack.
-gp (x3): Global pointer register, used for accessing global data.
-tp (x4): Thread pointer register, used for thread-local storage.
-t0-t6 (x5-x9): Temporary registers, used for holding intermediate values during calculations.
-a0-a7 (x10-x17): Argument registers, used for passing function arguments.
-s0-s11 (x8, x9, x18-x27): Saved registers, used for preserving values across function calls.
-t3-t6 (x28-x31): Additional temporary registers.
+* __Zero:__ This register is hardwired to the value 0 and cannot be modified.
+* __x1-x31:__ These registers are general-purpose registers, with some having specific names to indicate their intended usage, such as:
+* __ra:__  Return address register, used for storing the return address in function calls.
+* __sp:__ Stack pointer register, used for managing the stack.
+* __gp:__  Global pointer register, used for accessing global data.
+* __tp:__  Thread pointer register, used for thread-local storage.
+* __s0-s1:__ Saved registers, used for preserving values across function calls.
+* __t0-t2:__ Temporary registers, used for holding intermediate values during calculations.
+* __a0-a7:__ : Argument registers, used for passing function arguments.
+* __s2-s11:__ Saved registers, used for preserving values across function calls.
+* __t3-t6:__  Additional temporary registers.
 
 ## Base Instruction Format
 There are 4 core instruction formats **(R/I/S/U)**, all are fixed 32 bit length and aligned to 4byte boundary in memory.
