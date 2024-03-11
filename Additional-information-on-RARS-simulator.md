@@ -45,11 +45,11 @@ Combining all these components into a 32-bit representation:
 
 **Opcode: 0010011**
 
-**rd: 00101**
+**rd: 00110**
 
 **Funct3: 000**
 
-**rs1: 00110**
+**rs1: 00111**
 
 **Immediate value: 000000000101**
 
