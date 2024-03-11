@@ -84,8 +84,12 @@ _**Timing diagram:**_
 
 
 ## Clock and Timings
-![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/f5b3efce-9ad1-4887-910d-5f2cdfd425c9)
-![clk generation](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/6f475db4-8296-4796-aeeb-748cb4c0d9a8)
+
+![image](https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/f5b3efce-9ad1-4887-910d-5f2cdfd425c9.png =250x250)
+
+![clk generation](https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/6f475db4-8296-4796-aeeb-748cb4c0d9a8.png =250x250)
+
+
 
 ### Consider two flip flops connected in series.There is combinational logic between two flip flops,which is consisting of some delay.Ideally data is read by first flipflop at first positive edge ,then transferred to second at second edge.Now depending upon what delay the combinational circuit have the output at the second edge is determined. So depending upon the delay we can have faster clock or slower clock or given a clock we can have a constraint on combinational circuit delay.Therefore this is the clock and timing relationship.
 
