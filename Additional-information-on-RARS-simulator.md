@@ -7,7 +7,7 @@ We know, I format in RISC V
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ea9133c2-3ba9-4d08-869a-217e14ff034f" width=65% height=50%>
 
-Given output: 0x00538313
+**Output: 0x00538313**
 
 Opcode (7 bits): The opcode for the "addi" operation in RISC-V is 0010011. In binary, this is represented as 0010011.
 
@@ -21,13 +21,13 @@ Immediate value (12 bits): The immediate value 5 in binary is represented as 000
 
 Combining all these components into a 32-bit representation:
 
-Opcode: 0010011
+**Opcode: 0010011**
 
-rd: 00101
+**rd: 00101**
 
-Funct3: 000
+**Funct3: 000**
 
-rs1: 00110
+**rs1: 00110**
 
-Immediate value: 000000000101
+**Immediate value: 000000000101**
 
