@@ -54,7 +54,10 @@ Combining all these components into a 32-bit representation:
 **Immediate value: 000000000101**
 
 
-<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/3132fdbc-0251-4bd8-9e6e-a66b7b64706e" width=65% height=50%>
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/440e3d33-ec78-4dcb-bfb5-89a1642079e3" width=65% height=50%>
 
+Here,  **0x00400000** is the memory address where the machine code of an instruction is stored.
 
 In computer architecture, the program counter (PC) is a register that keeps track of the memory address of the next instruction to be executed
+
+So PC is pointing to 0x00400004
