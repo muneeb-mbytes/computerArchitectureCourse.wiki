@@ -9,6 +9,12 @@ We know, I format in RISC V
 
 **Output: 0x00538313**
 
+```sv
+Hexadecimal: 0x00538313
+
+Binary: 0000_0000_0101_0011_1000_0011_0001_0011
+```
+
 Opcode (7 bits): The opcode for the "addi" operation in RISC-V is 0010011. In binary, this is represented as 0010011.
 
 rd (5 bits): For rd = t1 (x5), in binary, this is represented as 00101.
