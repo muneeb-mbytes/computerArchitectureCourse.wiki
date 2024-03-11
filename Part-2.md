@@ -92,16 +92,16 @@ _**Timing diagram:**_
 
 
 
-### Consider two flip flops connected in series.There is combinational logic between two flip flops,which is consisting of some delay.Ideally data is read by first flipflop at first positive edge ,then transferred to second at second edge.Now depending upon what delay the combinational circuit have the output at the second edge is determined. So depending upon the delay we can have faster clock or slower clock or given a clock we can have a constraint on combinational circuit delay.Therefore this is the clock and timing relationship.
+Consider two flip flops connected in series.There is combinational logic between two flip flops,which is consisting of some delay.Ideally data is read by first flipflop at first positive edge ,then transferred to second at second edge.Now depending upon what delay the combinational circuit have the output at the second edge is determined. So depending upon the delay we can have faster clock or slower clock or given a clock we can have a constraint on combinational circuit delay.Therefore this is the clock and timing relationship.
 
 
 <p align=center> <img src="https://example.com/path/to/your/image.png" width=70% height=50%>
 
-### D signal should be stable some time before active edge of the clock this time is called the set up time .
+D signal should be stable some time before active edge of the clock this time is called the set up time .
 
-### D signal should be stable some time after active edge of the clock this time is called the hold time . 
+D signal should be stable some time after active edge of the clock this time is called the hold time . 
 
-### If this requirement are violated it can take previous or next value this may lead to metastablity condition.
+ If this requirement are violated it can take previous or next value this may lead to metastablity condition.
 
 
 
