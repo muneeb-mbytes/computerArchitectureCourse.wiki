@@ -10,17 +10,25 @@ Instruction in RISC V : (I format)
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/5dbde625-e00b-43e5-a15d-08967de6512e" width=65% height=50%>
 
 
-We know, I format in RISC V
-
-<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ea9133c2-3ba9-4d08-869a-217e14ff034f" width=65% height=50%>
-
-
 **Output: 0x00538313**
 
 ```sv
 Hexadecimal: 0x00538313
 
 Binary: 0000_0000_0101_0011_1000_0011_0001_0011
+```
+
+
+We know, I format in RISC V
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ea9133c2-3ba9-4d08-869a-217e14ff034f" width=65% height=50%>
+
+```sv
+Hexadecimal: 0x00538313
+
+Binary: 000000000101_00111_000_00110_0010011
+
+i format : immediate-value_rs1_funct3_rd_opcode
 ```
 
 Opcode (7 bits): The opcode for the "addi" operation in RISC-V is 0010011. In binary, this is represented as 0010011.
