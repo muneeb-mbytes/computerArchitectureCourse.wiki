@@ -3,9 +3,15 @@ Instruction in RISC V : (I format)
                                                       addi t1, t2, 5    
 ```
 
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/21f105cc-803a-4f7e-b0b9-9df133103883" width=65% height=50%>
+
+
+
 We know, I format in RISC V
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ea9133c2-3ba9-4d08-869a-217e14ff034f" width=65% height=50%>
+
 
 **Output: 0x00538313**
 
