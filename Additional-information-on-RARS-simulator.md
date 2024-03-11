@@ -1,1 +1,33 @@
-//To Do
+Instruction in RISC V : (I format)
+```sv 
+                                                      addi t1, t2, 5    
+```
+
+We know, I format in RISC V
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ea9133c2-3ba9-4d08-869a-217e14ff034f" width=65% height=50%>
+
+Given output: 0x00538313
+
+Opcode (7 bits): The opcode for the "addi" operation in RISC-V is 0010011. In binary, this is represented as 0010011.
+
+rd (5 bits): For rd = t1 (x5), in binary, this is represented as 00101.
+
+Funct3 (3 bits): For the "addi" operation, the funct3 field is 000. In binary, this is represented as 000.
+
+rs1 (5 bits): For rs1 = t2 (x6), in binary, this is represented as 00110.
+
+Immediate value (12 bits): The immediate value 5 in binary is represented as 000000000101.
+
+Combining all these components into a 32-bit representation:
+
+Opcode: 0010011
+
+rd: 00101
+
+Funct3: 000
+
+rs1: 00110
+
+Immediate value: 000000000101
+
