@@ -85,15 +85,18 @@ _**Timing diagram:**_
 
 ## Clock and Timings
 
-![image](https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/f5b3efce-9ad1-4887-910d-5f2cdfd425c9.png =250x250)
+<img src="https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/f5b3efce-9ad1-4887-910d-5f2cdfd425c9.png" alt="image" width="250" height="250">
 
-![clk generation](https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/6f475db4-8296-4796-aeeb-748cb4c0d9a8.png =250x250)
+<img src="https://raw.githubusercontent.com/muneeb-mbytes/computerArchitectureCourse/main/assets/116264695/6f475db4-8296-4796-aeeb-748cb4c0d9a8.png" alt="clk generation" width="250" height="250">
+
 
 
 
 ### Consider two flip flops connected in series.There is combinational logic between two flip flops,which is consisting of some delay.Ideally data is read by first flipflop at first positive edge ,then transferred to second at second edge.Now depending upon what delay the combinational circuit have the output at the second edge is determined. So depending upon the delay we can have faster clock or slower clock or given a clock we can have a constraint on combinational circuit delay.Therefore this is the clock and timing relationship.
 
-![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/1272e0e1-fa9d-40b1-90e0-b3b5172ac0a7)
+
+
+![image](https://example.com/path/to/your/image.png)
 
 ### D signal should be stable some time before active edge of the clock this time is called the set up time .
 
