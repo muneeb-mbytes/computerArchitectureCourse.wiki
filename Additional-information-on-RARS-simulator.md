@@ -7,7 +7,8 @@ Instruction in RISC V : (I format)
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/21f105cc-803a-4f7e-b0b9-9df133103883" width=65% height=50%>
 
 
-<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/5dbde625-e00b-43e5-a15d-08967de6512e" width=65% height=50%>
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/bfeb4711-53ec-476c-8887-9a28e8788486" width=65% height=50%>
+
 
 
 **Output: 0x00538313**
