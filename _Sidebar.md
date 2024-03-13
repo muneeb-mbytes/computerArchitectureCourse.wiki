@@ -41,10 +41,15 @@
    * [Intel x86 Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Intel-x86-Architecture)
 
 
-* [08. Processor-Design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
+* [08. Processor-Design-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design)
    * [Part 1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part1)
    * [Part 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Part-2)
    * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
+
+* [09. Processor-Design-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%902)
+* [10. Processor-Design-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%903)
+* [11. Processor-Design-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
+
 
 * [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
    * [Guide for using RARS](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Guide-for-using-RARS-Simulator)
