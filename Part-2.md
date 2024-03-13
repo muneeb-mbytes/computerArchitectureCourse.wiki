@@ -101,7 +101,7 @@ D signal should be stable some time before active edge of the clock this time is
 
 D signal should be stable some time after active edge of the clock this time is called the hold time . 
 
- If this requirement are violated it can take previous or next value this may lead to metastablity condition.
+If this requirement are violated it can take previous or next value this may lead to metastablity condition.
 
 
 
