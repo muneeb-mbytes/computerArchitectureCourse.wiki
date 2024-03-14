@@ -5,7 +5,8 @@ All stages of an instruction completed within one long clock cycle.
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/f39d1fca-7c93-412e-a0be-5cfbc137dd3e)
 
 If all instructions must complete within one clock cycle, then the cycle time has to be large enough to accommodate the slowest instruction. 
-For example, lw $t0, –4($sp) needs 8ns, assuming the delays shown here.
+
+**For example, lw $t0, –4($sp) needs 8ns, assuming the delays shown here.**
 
 ```
   reading the instruction memory            2ns
