@@ -4,3 +4,7 @@
 
 | Sr. No. | Topic |
 |---------|-------|
+
+* [Implementation using PLAs](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Implementation-using-PLAs)
+  * [Analysing Performance](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Analysing-Performance)
+  * [Problems with single cycle design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Problems-with-single-cycle-design)
