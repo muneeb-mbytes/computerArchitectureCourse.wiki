@@ -42,5 +42,3 @@ The instruction memory behaves like a combinational circuit, meaning it produces
 
 **Data Flow:** Once the addresses are provided and the register file responds with the data, the operands are passed to the ALU. The ALU then performs the specified operation, and the result can be stored back in the register file or used elsewhere in the processor, depending on the instruction being executed.
 
-
-# passing operands, incrementing pc - prasthuthi
