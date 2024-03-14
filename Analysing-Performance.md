@@ -35,7 +35,7 @@ register file ut in general they need not be same, the clock period is the maxim
 
 3. Delays for {lw} which is the load word instruction with the clock period being the maximum value of { (t+) , (ti + tR + tA + tM + tR) }
 
-DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+![Untitled Diagram3 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/a64b7f06-7ec9-44a5-849d-9fba294ff67b)
 
 4. Delay for {beq} which is the branch if equal instruction, here we need to consider 3 paths and the clock period is the maximum value of all the three paths which are:
 
