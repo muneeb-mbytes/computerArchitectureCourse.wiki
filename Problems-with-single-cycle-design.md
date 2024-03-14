@@ -45,7 +45,11 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 * There are some instruction, which may necessarily require more than one cycles to take multiple steps
 
+Consider this situation:
 
+**Reading from one address -> Doing some operation -> Writing into another address**
+
+This is certainly cannot be done in a single cycle
 
 **Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
 
