@@ -43,6 +43,7 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 **3) There are some instructions which are impossible to be implemented in this manner**
 
+* There are some instruction, which may necessarily require more than one cycles to take multiple steps
 
 
 
