@@ -23,12 +23,6 @@ Load instruction uses five functional units in series:
 * The register file
 
 
-**2) Resource utilization is poor**
-
-**3) There are some instructions which are impossible to be implemented in this manner**
-
-
-
 
 
 Although CPI is one, the overall performance of a single cycle implementation is likely to be poor, since the clock cycle is too long.
@@ -42,6 +36,14 @@ It's a metric used to measure the average number of clock cycles required to exe
 
 A lower CPI indicates better performance, as it means instructions are being executed more efficiently.
 ```
+
+
+**2) Resource utilization is poor**
+
+**3) There are some instructions which are impossible to be implemented in this manner**
+
+
+
 
 **Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
 
