@@ -41,3 +41,6 @@ The instruction memory behaves like a combinational circuit, meaning it produces
 **Control Signals:** To specify the operation to be performed by the ALU, control signals are used. These signals dictate whether the ALU should perform addition, subtraction, logical operations, or comparison operations.
 
 **Data Flow:** Once the addresses are provided and the register file responds with the data, the operands are passed to the ALU. The ALU then performs the specified operation, and the result can be stored back in the register file or used elsewhere in the processor, depending on the instruction being executed.
+
+
+# passing operands, incrementing pc - prasthuthi
