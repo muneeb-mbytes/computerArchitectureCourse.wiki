@@ -19,3 +19,16 @@ Load instruction uses five functional units in series:
 * The ALU 
 * The data memory 
 * The register file
+
+
+Although CPI is one, the overall performance of a single cycle implementation is likely to be poor, since the clock cycle is too long.
+
+``` 
+What is CPI?
+
+In computer architecture, CPI stands for "Clocks Per Instruction." 
+
+It's a metric used to measure the average number of clock cycles required to execute each instruction in a program. 
+
+A lower CPI indicates better performance, as it means instructions are being executed more efficiently.
+```
