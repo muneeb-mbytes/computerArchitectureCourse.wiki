@@ -9,6 +9,10 @@ Although the single-cycle design works, it's not efficient enough for modern use
 
 To understand why this happens, 
 
+* **Slowest instruction pulls down the clock frequency**
+* **Resource utilization is poor**
+
+
 * In the single-cycle design, each instruction must take the same amount of time.
 * Certainly, the lengthiest route within the processor establishes the duration of the clock cycle.
 * This path is most likely a load instruction
