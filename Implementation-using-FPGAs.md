@@ -1,0 +1,27 @@
+# What is a PLA?
+A Programmable Logic Array(PLA) is a structured-logic element composed of a set of inputs and their complements followed by two stages of logic.
+1. The first stage uses AND gates to generate product terms.
+2. The second stage uses OR gates to generate sum terms.
+![Pasted image 20240314124642](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/ec051a7c-b7e2-4067-9d11-3748049890fd)
+
+# Why use PLAs?
+*Consider the following 1-bit full adder:*<br>
+<img src=https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/40f49c54-4cc9-414d-b56c-da6057975dde, width=20%, height=20%>
+
+*The truth table for the same is as shown below:*
+
+| Inputs |     |         | Outputs  |     |
+| ------ | --- | ------- | -------- | --- |
+| A      | B   | carryin | carryout | Sum |
+| 0      | 0   | 0       | 0        | 0   |
+| 0      | 0   | 1       | 0        | 1   |
+| 0      | 1   | 0       | 0        | 1   |
+| 0      | 1   | 1       | 1        | 0   |
+| 1      | 0   | 0       | 0        | 1   |
+| 1      | 0   | 1       | 1        | 0   |
+| 1      | 1   | 0       | 1        | 0   |
+| 1      | 1   | 1       | 1        | 1   |
+
+We know that we can derive a canonical expression in the form of sum of products from the above truth table.
+$sum = A\cdot B\cdot \overline{carryin}+\overline{A}\cdot B\cdot \overline{carryin}+\overline{A}\cdot\overline{B}\cdot carryin+A\cdot B\cdot carryin$ <br>
+$carryout=B\cdot carryin+A\cdot carryin+A\cdot B$
