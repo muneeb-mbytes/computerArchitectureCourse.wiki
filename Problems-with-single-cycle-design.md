@@ -47,7 +47,10 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 **Consider this situation:**
 
-**Reading from one address -> Doing some operation -> Writing into another address**
+**Reading from one address -> Perform operation -> Writing into another address**
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/c72bbfa0-c409-4a25-8110-ba46cd0ea30c" width=50% height=50%>
+
 
 This is certainly cannot be done in a single cycle
 
