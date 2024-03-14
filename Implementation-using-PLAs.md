@@ -25,3 +25,6 @@ A Programmable Logic Array(PLA) is a structured-logic element composed of a set 
 We know that we can derive a canonical expression in the form of sum of products from the above truth table.
 $sum = A\cdot B\cdot \overline{carryin}+\overline{A}\cdot B\cdot \overline{carryin}+\overline{A}\cdot\overline{B}\cdot carryin+A\cdot B\cdot carryin$ <br>
 $carryout=B\cdot carryin+A\cdot carryin+A\cdot B$
+
+This circuit can be easily implemented as shown below: <br>
+![Full_Adder_PLA](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/effef3c5-26c7-4340-ba0a-a9dd8f86658e)
