@@ -28,3 +28,6 @@ $carryout=B\cdot carryin+A\cdot carryin+A\cdot B$
 
 This circuit can be easily implemented as shown below: <br>
 ![Full_Adder_PLA](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/effef3c5-26c7-4340-ba0a-a9dd8f86658e)
+
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/a2711bba-4e59-44b3-89ed-06ad3e60504e" width=75% height=75%>
