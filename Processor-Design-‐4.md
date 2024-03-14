@@ -1,5 +1,6 @@
 ## Clock period in single cycle design:
-All stages of an instruction completed within one long clock cycle – Clock cycle sufficiently long to allow each instruction to complete all stages without interruption within one cycle.
+
+All stages of an instruction completed within one long clock cycle.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/f39d1fca-7c93-412e-a0be-5cfbc137dd3e)
 
