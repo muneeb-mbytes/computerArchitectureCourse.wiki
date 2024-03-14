@@ -31,7 +31,7 @@ So in order to calculate the impact on clock period we need to consider each ins
 2. Delays for {sw} which is store word instruction where we assume same time for reading and writing both in case of memory and in case of
 register file ut in general they need not be same, the clock period is the maximum of { (t+) , (ti + tR + tA + tM) }
 
-![Untitled Diagram2 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/fc25d73a-55b9-4360-b459-e84e5037e67f)
+![Untitled Diagram2 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/cf820e32-3132-4986-9ea3-322ee19364b1)
 
 3. Delays for {lw} which is the load word instruction with the clock period being the maximum value of { (t+) , (ti + tR + tA + tM + tR) }
 
