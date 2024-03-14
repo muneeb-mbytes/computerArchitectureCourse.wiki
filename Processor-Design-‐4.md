@@ -56,6 +56,14 @@ In multi-cycle design, the goal is to break down the execution of instructions i
 Despite minor disparities in these times, resulting in small dead times, the overall performance improvement is noticeable due to reduced overall time wastage.
 
 
+But in this approach the total time lw takes now is more than what it was taking earlier. Earlier it was taking one clock now it is taking five clocks which goes from here to here. There is some wastage of time here also but on the whole this approach would still give better performance or save time.
+
+Here we have considered almost equal time duration (for ti, tM, etc). But if we consider large difference between these time delays it will result in unbalanced delays.
+**To maintain balance between delays following methods can be used:**
+**Multiple actions in a period:**
+If there are 2 actions which are taking very little time then instead of doing one action in a period we can perform 2 actions.
+**Multiple periods for an action:**
+Find suitable clock period so that the dead time or the wastage of time is minimized.
 
 
 
