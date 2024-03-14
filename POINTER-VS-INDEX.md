@@ -1,3 +1,26 @@
+# Pointer
+
+The pointer in C language is a variable which stores the address of another variable. This variable can be of type int, char, array, function, or any other pointer. 
+
+``` C                                           
+#include<stdio.h>  
+int main(){  
+int number=50;    
+int *p;      
+p=&number;//stores the address of number variable    
+printf("Address of p variable is %x \n",p); // p contains the address of the number therefore printing p gives the address of number.     
+printf("Value of p variable is %d \n",*p); // As we know that * is used to dereference a pointer therefore if we print *p, we will get the value stored at the address contained by p.    
+return 0;  
+}    
+ 
+``` 
+As you can see in the above figure, pointer variable stores the address of number variable, i.e., fff4. The value of number variable is 50. But the address of pointer variable p is aaa3.
+
+By the help of _* (indirection operator)_, we can print the value of pointer variable p.
+![pointer_address drawio (1)](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/73732585/f1bd7437-92de-41fd-86e7-3f8d264b9426)
+
+
+
 # IMPROVED CODE :
 
   ## C CODE  
@@ -39,6 +62,9 @@ L:  lw t2, 0(t1)           # Load the value at the address stored in $t1 into $t
     blt t0, s2, L          # Branch back to L if t0 is less than s2
  
 ``` 
+
+![pointer drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/73732585/468b2caf-ad9d-40c4-8628-7bda22e6bde3)
+
 
   ## C CODE  
 ``` C                                           
