@@ -23,8 +23,36 @@ Instructions like add, subtract, AND, OR follow 2 paths :
 
 2. through adder to compute PC + 4
 
+### Delays for different instructions 
+
+1. Delays for {add, sub, AND, OR} instructions the clock period is the maximum of { (ti + tR + tA + tR) , t+ (which is the ALU delay which is very quick) }
+
 DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
 
-Hence from the above diagram of the delay for {add, sub, AND, OR} the clock period is the maximum of { (ti + tR + tA + tR) , tt }
+2. Delays for {sw} which is store word instruction where we assume same time for reading and writing both in case of memory and in case of
+register file ut in general they need not be same, the clock period is the maximum of { (t+) , (ti + tR + tA + tM) }
 
+DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+3. Delays for {lw} which is the load word instruction with the clock period being the maximum value of { (t+) , (ti + tR + tA + tM + tR) }
+
+DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+4. Delay for {beq} which is the branch if equal instruction, here we need to consider 3 paths and the clock period is the maximum value of all the three paths which are:
+
+* one goes through both the adders so t+ and t+
+
+* another path goes through ti the instruction memory from where we are picking the offset and then adding it to PC + 4 so it is ti + t+
+ 
+* for the third one the way the comparison being done is ti + tR + tA .
+
+DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+5. Delay for {j} which is for jump instruction with the clock period being the maximum value of { (t+) , (ti) } 
+
+DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+**Summarizing,**
+
+The clock period has to be large enough to accommodate all these possibilities. Hence its the maximum value of all the above mentioned delays.
 
