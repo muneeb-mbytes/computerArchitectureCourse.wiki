@@ -11,6 +11,11 @@
 
 
 * With 32 bits we can get 2 power 32 i.e 4GB of memory
+
+In a 32-bit memory address system, each memory address is represented using 32 bits. This allows for a total of 2^32 unique memory addresses, which equals 4 gigabytes (GB) of addressable memory space.
+
+To ensure that memory accesses are aligned to 4-byte boundaries, the last two bits of the memory address are set to zero 
+
 * 4GB space is divided into segments of size 256MB each
 
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/5c951116-5408-4388-8d10-7cc75c7f5121)
