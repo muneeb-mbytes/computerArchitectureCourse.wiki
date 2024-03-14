@@ -1,4 +1,4 @@
-## Clock period in single cycle design:
+## Clock period in a single cycle design:
 
 All stages of an instruction completed within one long clock cycle.
 
