@@ -41,7 +41,8 @@ With these same component delays, a sw instruction would need 7ns, and beq would
 
 ![single clock cycle drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/07f4bb17-27d4-4701-b891-123e2bc02373)
 
-**Multi-cycle Design:**
+
+## Multi-cycle Design:
 
 In multi-cycle design, the goal is to break down the execution of instructions into several cycles. This determines which tasks are completed in each cycle. For simplicity, let's consider a basic approach where each major action corresponds to a single clock cycle. In this scenario, whether it's ti, tM, or t+ all the largest among them dictates the clock period. For different instruction types, such as R class, lw, sw, beq, and j
 
