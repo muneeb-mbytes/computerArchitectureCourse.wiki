@@ -7,7 +7,6 @@ Although the single-cycle design works, it's not efficient enough for modern use
 
 
 
-To understand why this happens, 
 
 **1) Slowest instruction pulls down the clock frequency**
 
