@@ -40,6 +40,8 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 **2) Resource utilization is poor**
 
+* Hardware resources remain idle during parts of the cycle when they're not needed for the current instruction being executed
+
 **3) There are some instructions which are impossible to be implemented in this manner**
 
 
