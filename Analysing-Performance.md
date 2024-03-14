@@ -10,8 +10,7 @@
 
 * Delay of mux = 0
 
-* Register file -tR (array with collection of of resisters where according to the address one of them is selected) , Program memory ti , Data memory tM  
-(these are the few component delays and which has got very minimal delays)
+* Register file -tR (array with collection of of resisters where according to the address one of them is selected), Program memory ti, Data memory tM (these are the few component delays and which has got very minimal delays)
 
 * Even the interconnecting wires have got significant wire delay and can be ignored if the gates logic is very quick.
 
@@ -29,11 +28,10 @@ So in order to calculate the impact on clock period we need to consider each ins
 
 ![Untitled Diagram1 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/e44aa956-d64b-4820-aad3-2b8906cf78dc)
 
-
 2. Delays for {sw} which is store word instruction where we assume same time for reading and writing both in case of memory and in case of
 register file ut in general they need not be same, the clock period is the maximum of { (t+) , (ti + tR + tA + tM) }
 
-DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+![Untitled Diagram2 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/fc25d73a-55b9-4360-b459-e84e5037e67f)
 
 3. Delays for {lw} which is the load word instruction with the clock period being the maximum value of { (t+) , (ti + tR + tA + tM + tR) }
 
