@@ -8,7 +8,7 @@ Although the single-cycle design works, it's not efficient enough for modern use
 
 
 
-**1) Slowest instruction pulls down the clock frequency**
+### 1) Slowest instruction pulls down the clock frequency
 
 * In the single-cycle design, each instruction must take the same amount of time.
 * Certainly, the lengthiest route within the processor establishes the duration of the clock cycle.
@@ -37,15 +37,15 @@ A lower CPI indicates better performance, as it means instructions are being exe
 ```
 
 
-**2) Resource utilization is poor**
+### 2) Resource utilization is poor
 
 * Hardware resources remain idle during parts of the cycle when they're not needed for the current instruction being executed
 
-**3) There are some instructions which are impossible to be implemented in this manner**
+### 3) There are some instructions which are impossible to be implemented in this manner
 
 * There are some instruction, which may necessarily require more than one cycles to take multiple steps
 
-Consider this situation:
+**Consider this situation:**
 
 **Reading from one address -> Doing some operation -> Writing into another address**
 
