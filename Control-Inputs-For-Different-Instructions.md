@@ -1,4 +1,5 @@
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126799964/fe5b10d8-8ee4-4899-9c08-bac626d0a491)
 
 
 ## R Instruction Type
