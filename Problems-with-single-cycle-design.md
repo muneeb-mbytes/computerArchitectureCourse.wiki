@@ -51,8 +51,9 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/c72bbfa0-c409-4a25-8110-ba46cd0ea30c" width=50% height=50%>
 
-
 This is certainly cannot be done in a single cycle
+
+Moving a block of data from one area in the memory to another area would require several reads & writes.
 
 **Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
 
