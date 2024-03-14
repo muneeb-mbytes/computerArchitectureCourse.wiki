@@ -37,3 +37,5 @@ A lower CPI indicates better performance, as it means instructions are being exe
 
 * In the past, basic computers with straightforward instruction sets did utilize this implementation method. 
 * However, if we attempted to incorporate a floating-point unit or a more intricate instruction set, this single-cycle design would not perform effectively.
+* We have to assume that the time it takes for the slowest instruction to finish determines the duration of each clock cycle. 
+* So, trying methods that only speed up typical instructions without making the slowest ones faster won't help.
