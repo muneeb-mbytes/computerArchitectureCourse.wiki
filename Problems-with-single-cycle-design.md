@@ -32,3 +32,5 @@ It's a metric used to measure the average number of clock cycles required to exe
 
 A lower CPI indicates better performance, as it means instructions are being executed more efficiently.
 ```
+
+**Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
