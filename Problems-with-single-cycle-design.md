@@ -9,10 +9,7 @@ Although the single-cycle design works, it's not efficient enough for modern use
 
 To understand why this happens, 
 
-* **Slowest instruction pulls down the clock frequency**
-* **Resource utilization is poor**
-* **There are some instructions which are impossible to be implemented in this manner**
-
+**1) Slowest instruction pulls down the clock frequency**
 
 * In the single-cycle design, each instruction must take the same amount of time.
 * Certainly, the lengthiest route within the processor establishes the duration of the clock cycle.
@@ -24,6 +21,14 @@ Load instruction uses five functional units in series:
 * The ALU 
 * The data memory 
 * The register file
+
+
+**2) Resource utilization is poor**
+
+**3) There are some instructions which are impossible to be implemented in this manner**
+
+
+
 
 
 Although CPI is one, the overall performance of a single cycle implementation is likely to be poor, since the clock cycle is too long.
