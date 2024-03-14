@@ -55,7 +55,7 @@ This is certainly cannot be done in a single cycle
 
 Moving a block of data from one area in the memory to another area would require several reads & writes.
 
-**Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
+### **Using the single-cycle design with a fixed clock cycle has a significant downside, but it might be okay for this small set of instructions.**
 
 * In the past, basic computers with straightforward instruction sets did utilize this implementation method. 
 * However, if we attempted to incorporate a floating-point unit or a more intricate instruction set, this single-cycle design would not perform effectively.
