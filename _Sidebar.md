@@ -52,10 +52,10 @@
    * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
 
 * [09. Processor-Design-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%902)
-   * [Datapath for add, sub, and, or, slt](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Instruction-cycle) |
-   * [Adding Load and Store Instruction ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Adding-Load-and-Store-Instruction)|
-   * [Adding beq and j instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Adding-beq-and-j-Instruction)|
-   * [Datapath and Control](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Datapath-and-Control)|
+   * [Datapath for add, sub, and, or, slt](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Instruction-cycle) 
+   * [Adding Load and Store Instruction ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Adding-Load-and-Store-Instruction)
+   * [Adding beq and j instruction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Adding-beq-and-j-Instruction)
+   * [Datapath and Control](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Datapath-and-Control)
 
 
 * [10. Processor-Design-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%903)
