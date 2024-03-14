@@ -51,7 +51,11 @@ In multi-cycle design, the goal is to break down the execution of instructions i
 * beq requires three 
 * and j requires only one. 
 
+![clck multi drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/07332a1d-cf8e-473a-bedb-13dffef1b518)
+
 Despite minor disparities in these times, resulting in small dead times, the overall performance improvement is noticeable due to reduced overall time wastage.
+
+
 
 
 
