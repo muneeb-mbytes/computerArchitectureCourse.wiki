@@ -52,9 +52,12 @@
    * [Part 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/part3)
 
 * [09. Processor-Design-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%902)
+
 * [10. Processor-Design-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%903)
   * [Implementation using PLAs](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Implementation-using-PLAs)
+  * [Analysing Performance](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Analysing-Performance)
   * [Problems with single cycle design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Problems-with-single-cycle-design)
+
 * [11. Processor-Design-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
 
 
