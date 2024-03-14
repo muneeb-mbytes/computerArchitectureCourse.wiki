@@ -1,1 +1,42 @@
-lect 20
+## Clock period in single cycle design:
+All stages of an instruction completed within one long clock cycle – Clock cycle sufficiently long to allow each instruction to complete all stages without interruption within one cycle.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/f39d1fca-7c93-412e-a0be-5cfbc137dd3e)
+
+If all instructions must complete within one clock cycle, then the cycle time has to be large enough to accommodate the slowest instruction. 
+For example, lw $t0, –4($sp) needs 8ns, assuming the delays shown here.
+
+```
+  reading the instruction memory            2ns
+
+  reading the base register $sp             1ns
+
+  computing memory address $sp-4            2ns
+
+  reading the data memory                   2ns
+
+  storing data back to $t0                  1ns                
+```
+
+**Total 8ns**
+
+If we make the cycle time 8ns then every instruction will take 8ns, even if they don’t need that much time. 
+ For example, the instruction add $s4, $t1, $t2 really needs **just 6ns.**
+
+```
+   reading the instruction memory             2 ns
+
+   reading registers $t1 and $t2              1 ns
+ 
+   computing $t1 + $t2                        2 ns
+
+   storing the result into $s0                1 ns
+
+```
+
+With these same component delays, a sw instruction would need 7ns, and beq would need just 5ns.
+When introducing multi-cycle design, the goal is to break down the execution of instructions into several cycles. This determines which tasks are completed in each cycle. For simplicity, let's consider a basic approach where each major action corresponds to a single clock cycle. In this scenario, whether it's ti, tM, or t+ all the largest among them dictates the clock period. For different instruction types, such as R class, lw, sw, beq, and j, the number of clocks needed varies: 
+R class requires four clocks, lw requires five, sw requires four, beq requires three, and j requires only one. Despite minor disparities in these times, resulting in small dead times, the overall performance improvement is noticeable due to reduced overall time wastage.
+
+
+
