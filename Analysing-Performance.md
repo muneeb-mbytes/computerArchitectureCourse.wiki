@@ -26,7 +26,7 @@ So in order to calculate the impact on clock period we need to consider each ins
 
 1. Delays for {add, sub, AND, OR} instructions the clock period is the maximum of { (ti + tR + tA + tR) , t+ (which is the ALU delay which is very quick) }
 
-![Untitled Diagram1 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/e44aa956-d64b-4820-aad3-2b8906cf78dc)
+![Untitled Diagram1 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/010fbfea-e73f-42f9-b7df-a0eff31e996f)
 
 2. Delays for {sw} which is store word instruction where we assume same time for reading and writing both in case of memory and in case of
 register file ut in general they need not be same, the clock period is the maximum of { (t+) , (ti + tR + tA + tM) }
