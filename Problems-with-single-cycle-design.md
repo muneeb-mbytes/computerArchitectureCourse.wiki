@@ -11,6 +11,7 @@ To understand why this happens,
 
 * **Slowest instruction pulls down the clock frequency**
 * **Resource utilization is poor**
+* **There are some instructions which are impossible to be implemented in this manner**
 
 
 * In the single-cycle design, each instruction must take the same amount of time.
