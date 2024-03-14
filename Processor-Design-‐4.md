@@ -23,7 +23,8 @@ If all instructions must complete within one clock cycle, then the cycle time ha
 **Total 8ns**
 
 If we make the cycle time 8ns then every instruction will take 8ns, even if they don’t need that much time. 
- For example, the instruction add $s4, $t1, $t2 really needs **just 6ns.**
+ 
+**For example, the instruction add $s4, $t1, $t2 really needs just 6ns.**
 
 ```
    reading the instruction memory             2 ns
