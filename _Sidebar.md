@@ -27,6 +27,11 @@
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
+* [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
+   * [Guide for using RARS](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Guide-for-using-RARS-Simulator)
+   * [Additional info on RARS simulator](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Additional-information-on-RARS-simulator) 
+
+
  * [06. Architecture Space ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7)
    * [Registers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Registers)
    * [RISC V Addressing](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC-V-Addressing)
@@ -52,9 +57,6 @@
 * [11. Processor-Design-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
 
 
-* [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
-   * [Guide for using RARS](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Guide-for-using-RARS-Simulator)
-   * [Additional info on RARS simulator](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Additional-information-on-RARS-simulator) 
 
 
 
