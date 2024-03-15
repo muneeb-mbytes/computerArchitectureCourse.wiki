@@ -45,7 +45,8 @@ register file ut in general they need not be same, the clock period is the maxim
  
 * for the third one the way the comparison being done is ti + tR + tA .
 
-DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+![Untitled Diagram4 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/f3030332-5dfc-4565-8c28-019cff538f23)
+
 
 5. Delay for {j} which is for jump instruction with the clock period being the maximum value of { (t+) , (ti) } 
 
