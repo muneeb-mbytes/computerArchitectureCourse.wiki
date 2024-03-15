@@ -4,9 +4,9 @@
 
 * PC has one register with delay as 0 which is the register delay(single register like PC)
 
-* Adder delay is the adder which does PC+4 and PC+4+offset 
+* Adder delay is the adder which does PC+4 and PC + 4 + offset 
 
-* tA = t + delay is the ALU delay
+*  ALU delay tA = t + delay 
 
 * Delay of mux = 0
 
@@ -47,10 +47,9 @@ register file ut in general they need not be same, the clock period is the maxim
 
 ![Untitled Diagram4 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/f3030332-5dfc-4565-8c28-019cff538f23)
 
-
 5. Delay for {j} which is for jump instruction with the clock period being the maximum value of { (t+) , (ti) } 
 
-DIAGRAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+![Untitled Diagram5 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/108125369/4f9f982f-9aef-40a6-ae96-cdb7623fb425)
 
 **Summarizing,**
 
