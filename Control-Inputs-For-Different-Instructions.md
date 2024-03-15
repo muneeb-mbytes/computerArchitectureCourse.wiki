@@ -1,7 +1,5 @@
 
-![final diagram of load ins]()
-
-<img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126799964/6a523b8a-1afe-432d-86e3-eddfc8a09158" width=80% height=80%>
+<img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126799964/6a523b8a-1afe-432d-86e3-eddfc8a09158" width=100% height=100%>
 
 
 ## R Instruction Type
