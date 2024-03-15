@@ -111,8 +111,6 @@ So again changes have to me made here by introducing a multiplexer because it is
 * Data from the register file needs to be connected to the data input of the memory component, typically for store operations. This data comes from the register specified by the instruction's third field (rt), and it's already available for connection.
 * Once all connections are properly made and controlled by the controller, the datapath ensures that the correct operations are performed based on the instruction being executed.
 
-### DATAPATH+CONTROL
-<img width="700" alt="300" src="https://github.com/poojarynikitha/Adding-sw-instruction/assets/126642704/2509ca35-b63d-4eae-b4a3-da4d378b3dc5">
 
 
 
