@@ -68,45 +68,6 @@ Each instruction is completed before the next one begins, maintaining the order 
 In this design, the CPI is 1, meaning that each instruction takes exactly one clock cycle to execute.
 Unlike designs with higher CPI values, where instructions may take multiple cycles to execute, this design aims for simplicity and efficiency by completing instructions in a single cycle.
 
-### Load and Store Instructions:
-
-This instruction has I format:
-
-![i_format drawio](https://github.com/Prasthuthi/RISC-V/assets/126679863/e2b2a231-85ef-4bc5-b8e6-c55a7920f087)
-
-The op field is used to identify the type of instruction.
-
-• The rs field is the source register.
-
-• The rt field is either the source or destination register, depending on the instruction.
-
-• The immed field is zero-extended if it is a logical operation. Otherwise, it is signextended.
-
-**Load Instruction:**
-
-In a load instruction, data is retrieved from memory and stored in a register specified by the instruction.
-The calculated memory address is used to fetch data from memory. 
-
-> lw $rt, immed($rs)
-
-**Store Instruction:**
- 
-In a store instruction, data from a register specified by the instruction is stored in memory.
-The calculated memory address is used to determine where the data should be stored in memory.
-
-> sw $rt, immed($rs)
-
-> **Example**: lw $s0, 24($t3)
-
-* The memory address is computed by sign-extending the 16-bit immediate to 32-bits,
-which is added to the contents of $rs.
-
-* In **lw**, $rt represents the register that will be assigned the memory value. In **sw**, $rt
-represents the register whose value will be stored in memory.
-
-
-
-
 
 
 
