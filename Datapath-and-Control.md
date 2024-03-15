@@ -17,4 +17,9 @@
 
 # Datapath and control 
 
-![Copy of Datapath2](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/70400a73-d8d6-45da-bb3b-17a65858ebd6)
+
+![1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/870fe0b2-2d84-46ba-a4dd-086edfe913ed)
+
+
+* The control signals require some circuit which will produce the inputs and outputs.
+
