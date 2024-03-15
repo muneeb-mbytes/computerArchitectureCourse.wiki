@@ -1,5 +1,7 @@
 
-![WhatsApp Image 2024-03-14 at 10 17 48 PM](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126799964/88b7acb5-322c-44c5-aeb9-554a1c274f30)
+![final diagram of load ins]()
+
+<img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126799964/6a523b8a-1afe-432d-86e3-eddfc8a09158" width=80% height=80%>
 
 
 ## R Instruction Type
