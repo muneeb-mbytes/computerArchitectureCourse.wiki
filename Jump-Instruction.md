@@ -104,7 +104,9 @@ Jalr instruction works similar to jal instruction but the only difference would 
 
 | jal |  jalr   |
 | --- | --- |
-|  PC=PC+offset  | PC=[contents of rs1]+ offset |
+|  It follows UJ format Instruction  | It follows I format Instruction|
+|  opcode=  1101111  | opcode = 1100111 |
+|  It  stores return address (PC+4) in its destination register and PC is PC+ offset, where offset =(sign extended to 32 bits)[31:21]imm[20:1]0 | It's functionality is it writes PC+4 to rd and it sets PC= [rs1]+imm (sign extended to 32 bits) |
 |   Multiplication by 2 (logical shift)     |     No logical shift    |
 
 
