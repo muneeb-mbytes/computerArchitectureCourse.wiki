@@ -63,6 +63,9 @@ But in this approach the total time lw takes now is more than what it was taking
 
 Here we have considered almost equal time duration (for ti, tM, etc). But if we consider large difference between these time delays it will result in unbalanced delays.
 
+![Untitled Diagram-Page-4 drawio12](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/0ee7e775-3cc2-48e5-8e9d-0ed3ccb69a7a)
+
+
 **To maintain balance between delays following methods can be used:**
 
 **Multiple actions in a period:**
