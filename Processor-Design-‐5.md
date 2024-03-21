@@ -58,18 +58,19 @@ So all these micro operations have been put into appropriate states. Also, these
 
 ![sig drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/09934994-1053-4418-b677-9db48db6288f)
 
-•	PC group ,MEM group, RF group, ALU group are the micro operations
+•	PC group ,MEM group, RF group, ALU group are the micro operations.
 
 •	cs0,cs1,cs2………………..cs9 are the control states.
-•	Cs0 performs following operations from each group
 
-•	PC inc-PC increment in PC group
+•	Cs0 performs following operations from each group.
 
-•	Fetch- fetching data from the Memory group
+•	PC inc-PC increment in PC group.
 
-•	Nop-No operation in RF group
+•	Fetch- fetching data from the Memory group.
 
-•	PC inc- PC increment in ALU group
+•	Nop-No operation in RF group.
+
+•	PC inc- PC increment in ALU group.
 
 •	In cs1 fetching the operands and calculating branch address.
 
