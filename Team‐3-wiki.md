@@ -283,6 +283,11 @@ https://www.edaplayground.com/x/bMBP
 
 <img width="718" alt="Screenshot 2024-03-21 231322" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/09cc1eb6-733b-4c9f-8836-e56765f95da7">
 
+### Comparision Operation
+
+<img width="791" alt="Screenshot 2024-03-21 234720" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/527aac11-03ab-4ff3-adb5-0d09ead015b9">
+
+
 
 
 
