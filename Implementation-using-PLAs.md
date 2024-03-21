@@ -5,6 +5,9 @@ A Programmable Logic Array(PLA) is a structured-logic element composed of a set 
 ![Pasted image 20240314124642](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/ec051a7c-b7e2-4067-9d11-3748049890fd)
 
 # Why use PLAs?
+**Sum of products** are one of the two ways to form a canonical expression. Given that every logic function can be implemented using a canonical expression, PLAs can provide an implementation to virtually any design.
+
+# How to implement a PLA-based design:
 *Consider the following 1-bit full adder:*<br>
 <img src=https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/40f49c54-4cc9-414d-b56c-da6057975dde, width=20%, height=20%>
 
@@ -31,6 +34,6 @@ This circuit can be easily implemented as shown below: <br>
 
 **A PLA drawn using dots to indicate**
 **the components of the product terms and sum**
-**terms in the array is shown below**
+**terms in the array is shown below:**
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/a2711bba-4e59-44b3-89ed-06ad3e60504e" width=75% height=75%>
