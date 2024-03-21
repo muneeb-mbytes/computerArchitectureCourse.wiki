@@ -259,22 +259,22 @@ https://www.edaplayground.com/x/bMBP
 ## output waveform 
 
 ### addition
-<img width="352" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
+<img width="500" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
 
 * adding 8 and 9 , getting result as 17.
 
 ###  Subtraction
 
-<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
+<img width="500" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
 
 * Subtraction 25 with 24 , getting result as 1.
 
 ### XOR Operation
-<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
+<img width="500" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
 
 ### AND Operation
 
-<img width="662" alt="Screenshot 2024-03-21 220008" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d6cb4733-bde0-4594-a778-842e3d0dc807">
+<img width="1000" alt="Screenshot 2024-03-21 220008" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d6cb4733-bde0-4594-a778-842e3d0dc807">
 
 
 
