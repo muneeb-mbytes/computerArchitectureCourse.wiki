@@ -257,6 +257,8 @@ https://www.edaplayground.com/x/bMBP
 
 
 ## output waveform 
+<img width="782" alt="Screenshot 2024-03-21 235938" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/ec8163a2-8254-4f56-b7f3-ec209cc8f7b5">
+
 
 ### addition
 <img width="500" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
@@ -286,6 +288,8 @@ https://www.edaplayground.com/x/bMBP
 ### Comparision Operation
 
 <img width="791" alt="Screenshot 2024-03-21 234720" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/527aac11-03ab-4ff3-adb5-0d09ead015b9">
+
+
 
 
 
