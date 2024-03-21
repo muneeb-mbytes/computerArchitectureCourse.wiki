@@ -153,6 +153,9 @@ Depending upon values of funct3 and funct7 function codes, we are setting the al
 
 https://github.com/sumanthbs17/RISC-V_Processor
 
+### EDA Playground link
+
+https://www.edaplayground.com/x/bMBP
 
 
 
