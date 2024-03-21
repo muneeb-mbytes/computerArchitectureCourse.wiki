@@ -274,7 +274,8 @@ https://www.edaplayground.com/x/bMBP
 
 ### OR Operation
 
-![or](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f148e030-fd6f-4f65-8800-4d6a68c58600)
+<img width="815" alt="Screenshot 2024-03-21 231750" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/476c3a52-0bd5-4a4a-91c1-476b26274a68">
+
 
 ### And Operation
 
