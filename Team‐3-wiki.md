@@ -149,6 +149,7 @@ Depending upon values of funct3 and funct7 function codes, we are setting the al
 
  
 
+
 ### github code link:
 
 https://github.com/sumanthbs17/RISC-V_Processor
@@ -156,6 +157,23 @@ https://github.com/sumanthbs17/RISC-V_Processor
 ### EDA Playground link
 
 https://www.edaplayground.com/x/bMBP
+
+
+## output waveform 
+
+### addition
+<img width="352" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
+
+* adding 8 and 9 , getting result as 17.
+
+###  Subtraction
+
+<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
+
+* Subtraction 24 with 23 , getting result as 1.
+
+
+
 
 
 
