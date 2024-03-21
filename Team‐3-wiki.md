@@ -274,7 +274,7 @@ https://www.edaplayground.com/x/bMBP
 
 ### OR Operation
 
-![OR_Waveform](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f39090f1-b39e-4346-902a-a9f3d5472033)
+![or](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f148e030-fd6f-4f65-8800-4d6a68c58600)
 
 
 
