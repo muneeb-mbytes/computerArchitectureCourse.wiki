@@ -14,7 +14,7 @@ Welcome to the computerArchitectureCourse wiki!
 | 10 | [Processor Design-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%903) | [Lecture 19](https://www.youtube.com/watch?v=kW_OuCEq_Iw&list=PL59E5B57A04EAE09C&index=19) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) 
 | 11 | [Processor Design-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904) | [Lecture 20](https://www.youtube.com/watch?v=d1DG-wHrlCs&list=PL59E5B57A04EAE09C&index=20) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) 
 | 12 | [Processor Design-5]() | [Lecture 21]
-() | []()
+
 
 # Additional Concepts
 
