@@ -269,6 +269,8 @@ https://www.edaplayground.com/x/bMBP
 
 * Subtraction 25 with 24 , getting result as 1.
 
+### XOR Operation
+<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
 
 
 
