@@ -253,7 +253,7 @@ https://github.com/sumanthbs17/RISC-V_Processor
 
 ### EDA Playground link
 
-https://www.edaplayground.com/x/bMBP
+https://edaplayground.com/x/DHHP
 
 
 ## output waveform 
