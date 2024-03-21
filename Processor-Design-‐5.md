@@ -1,6 +1,6 @@
-### ALU group
+## ALU group
 
-The signals involved include 'opc,' which is a 2-bit signal derived from the opcode. 
+The signals involved include **'opc'** which is a 2-bit signal derived from the opcode. 
 
 The ALU receives a 3-bit signal after considering opc and the function bits. 
 
@@ -30,7 +30,7 @@ A**src1 has 2 possibilities:**
 
 * 3 -> branch offset
 
-**ReW indicates whether we are writing into Res or not. **
+**ReW indicates whether we are writing into Res or not.**
 
 * 0 -> not writing into ReW
 
