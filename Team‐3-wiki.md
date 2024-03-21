@@ -272,9 +272,9 @@ https://www.edaplayground.com/x/bMBP
 ### XOR Operation
 <img width="500" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
 
-### AND Operation
+### OR Operation
 
-<img width="1000" alt="Screenshot 2024-03-21 220008" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d6cb4733-bde0-4594-a778-842e3d0dc807">
+![OR_Waveform](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f39090f1-b39e-4346-902a-a9f3d5472033)
 
 
 
