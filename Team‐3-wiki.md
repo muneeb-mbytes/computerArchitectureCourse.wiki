@@ -98,10 +98,10 @@ For each of the operation (like add, sub etc.) we have to set the opcode and fun
 This Memory will hold the 32-bit instruction values of all the operation.
 If we decode the above initialization which is in hexadecimal format to binary we will get the corresponding field values 
 
-            Memory [3] = 8'h00    = 8’b0000_0000
-            Memory [2] = 8'h94    = 8’b1001_0100
-            Memory [1] = 8'h03    = 8’b0000_0011
-            Memory [0] = 8'h33    = 8’b0011_0011
+            Memory [3] = 8'h00    = 8'b0000_0000
+            Memory [2] = 8'h94    = 8'b1001_0100
+            Memory [1] = 8'h03    = 8'b0000_0011
+            Memory [0] = 8'h33    = 8'b0011_0011
 
 
 
