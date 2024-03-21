@@ -107,9 +107,9 @@ Control state transitions
 
 •	Load instruction goes through cs0, cs1, cs4,cs6,cs7and then cs0.
 
-•	Branch instruction cs0,cs1 and cs8.
+•	Branch instruction goes through cs0,cs1 and cs8.
 
-•	Jump instruction cs0,cs1,cs9 and back to cs0.
+•	Jump instruction goes through cs0,cs1,cs9 and back to cs0.
 
 
 
