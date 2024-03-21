@@ -12,7 +12,7 @@ Asrc1 offers a selection between PC and A, while Asrc2 provides a choice between
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/4cedce25-7dfd-4624-8e2a-d090841f0d25)
 
-A**src1 has 2 possibilities:**
+**Asrc1 has 2 possibilities:**
 
 * 0 -> for PC
 
