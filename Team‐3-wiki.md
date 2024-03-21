@@ -276,6 +276,11 @@ https://www.edaplayground.com/x/bMBP
 
 ![or](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f148e030-fd6f-4f65-8800-4d6a68c58600)
 
+### And Operation
+
+<img width="718" alt="Screenshot 2024-03-21 231322" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/09cc1eb6-733b-4c9f-8836-e56765f95da7">
+
+
 
 
 
