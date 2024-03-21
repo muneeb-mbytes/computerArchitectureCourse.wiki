@@ -112,7 +112,7 @@ If we decode the above initialization which is in hexadecimal format to binary w
 If reset = 0 => based on PC value, 32-bit instruction code is output
 
 
-**Register File:**
+## Register File:
 
 
 ![image](https://github.com/Soujanyasalonkar/svv_codes/assets/109354926/7f70a0d4-c891-4953-a394-5bf7621e0d05)
