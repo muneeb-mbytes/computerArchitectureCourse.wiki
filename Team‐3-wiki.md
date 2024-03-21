@@ -61,8 +61,8 @@ Here  Instantiating the CONTROL ,DATAPATH, IFU module is done
 <img width="290" alt="Screenshot 2024-03-21 202728" src="https://github.com/sumanthbs17/RISC-V_Processor/assets/126808524/99b8a0a2-907a-4bee-9c74-977142cda8d3">
 
 
-The instruction fetch unit has clock and reset pins as input and 32-bit instruction code as output.
-Internally the block has Instruction Memory, Program Counter(P.C) and an adder to increment counter by 4, on every positive clock edge.
+* The instruction fetch unit has clock and reset pins as input and 32-bit instruction code as output.
+* Internally the block has Instruction Memory, Program Counter(P.C) and an adder to increment counter by 4, on every positive clock edge.
                 
 
 
@@ -128,24 +128,24 @@ Depending upon values of funct3 and funct7 function codes, we are setting the al
 
 
 ## DATAPATH.v
- Instantiating the register file , ALU module
+*  Instantiating the register file , ALU module
 
 
 
 
 ## Testbench.sv file
 
-This is the testbench code for ALU Processor.
+* This is the testbench code for ALU Processor.
 
-Firstly will initialize the Processor name say here it is "PROCESSOR.v", then inside the module clock, reset are declared as reg and zero as flag variable declared as wire.
+* Firstly will initialize the Processor name say here it is "PROCESSOR.v", then inside the module clock, reset are declared as reg and zero as flag variable declared as wire.
 
-Instantiating the processor where all the input, output, reg, wire are specified.
+* Instantiating the processor where all the input, output, reg, wire are specified.
 
-Next the simulation data are dumped,reset is set for 1 initially , later to 0.
+* Next the simulation data are dumped,reset is set for 1 initially , later to 0.
 
- Clock is initialized to zero, then generation of clock where for every 20 time units clock is inverted.
+*  Clock is initialized to zero, then generation of clock where for every 20 time units clock is inverted.
 
-Then  termination of the simulation takes place, so, after 300 time units have passed, the simulation will end.
+* Then  termination of the simulation takes place, so, after 300 time units have passed, the simulation will end.
 
  
 
