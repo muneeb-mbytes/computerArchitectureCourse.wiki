@@ -14,23 +14,35 @@ Asrc1 offers a selection between PC and A, while Asrc2 provides a choice between
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/4cedce25-7dfd-4624-8e2a-d090841f0d25)
 
-Asrc1 has 2 possibilities:
-0 -> for PC
-1 -> A
+A**src1 has 2 possibilities:**
 
-Asrc2 has 4 possibilities:
-0 -> B
-1 -> Store
-2 -> load store offset
-3 -> branch offset
-ReW indicates whether we are writing into Res or not. 
-0 -> not writing into ReW
-1 -> writing into ReW
+* 0 -> for PC
 
-opc has 3 possibilities
-0 -> ALU controller ensures that ALU performs addition
-1 -> Performs subtraction unconditionally
-2 -> We look at function bits
+* 1 -> A
+
+**Asrc2 has 4 possibilities:**
+
+* 0 -> B
+
+* 1 -> Store
+
+* 2 -> load store offset
+
+* 3 -> branch offset
+
+**ReW indicates whether we are writing into Res or not. **
+
+* 0 -> not writing into ReW
+
+* 1 -> writing into ReW
+
+**opc has 3 possibilities**
+
+* 0 -> ALU controller ensures that ALU performs addition
+
+* 1 -> Performs subtraction unconditionally
+
+* 2 -> We look at function bits
 
 The last case is the default case where there are don’t care terms where it does not matter what ALU does as long as the result is not written anywhere so we ensure that ReW is 0 and ALU may do Some operation which is considered as don’t care.
 
