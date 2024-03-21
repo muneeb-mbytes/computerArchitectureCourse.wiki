@@ -93,7 +93,7 @@ So all these micro operations have been put into appropriate states. Also, these
 
 •	All operations which perform in each state are the control signals, which go from controller to the data path.
 
-Control state transitions
+## Control state transitions
 
 ![ctste transitions drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/4174ee6f-1c90-4b98-b999-5b7a539018f9)
 
