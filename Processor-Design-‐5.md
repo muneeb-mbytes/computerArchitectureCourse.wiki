@@ -54,3 +54,66 @@ So all these micro operations have been put into appropriate states. Also, these
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/862f56bd-0720-4c85-ae6b-c3dfc0e16191)
 
 
+## Relationship Between Control states and Control signals
+
+![sig drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/09934994-1053-4418-b677-9db48db6288f)
+
+•	PC group ,MEM group, RF group, ALU group are the micro operations
+
+•	cs0,cs1,cs2………………..cs9 are the control states.
+•	Cs0 performs following operations from each group
+
+•	PC inc-PC increment in PC group
+
+•	Fetch- fetching data from the Memory group
+
+•	Nop-No operation in RF group
+
+•	PC inc- PC increment in ALU group
+
+•	In cs1 fetching the operands and calculating branch address.
+
+•	In cs2 state we are performing arithmetic operation.
+
+•	In cs3 the result value gets written in to the register file.
+
+•	Wherever we are not performing any operation that field is kept as nop.
+   
+•	cs4 is the common state for load and store. Memory address is calculated in this state.
+
+•	By writing in to the memory group, cs5 completes the store operation.
+
+•	cs6 performs memory read operation. 
+
+•	cs7 state performs the transfer of data from memory to register file.
+
+•	cs8 performs the branch operations In ALU group for comparison and PC group to change the state of pc.
+
+•	cs9 complete the jump instructions.
+
+•	All operations which perform in each state are the control signals, which go from controller to the data path.
+
+Control state transitions
+
+![ctste transitions drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/4174ee6f-1c90-4b98-b999-5b7a539018f9)
+
+•	For each state there is a next state. The next state is different depending upon the opcode value.
+
+•	From state cs0 it goes to cs1.
+
+•	R-class goes through cs0, cs1, cs3 and black to cs0.
+
+•	Store instruction starts with cs0 and go through cs1, cs4, cs5 and back to cs0.  
+
+•	Load instruction goes through cs0, cs1, cs4,cs6,cs7and then cs0.
+
+•	Branch instruction cs0,cs1 and cs8.
+
+•	Jump instruction cs0,cs1,cs9 and back to cs0.
+
+
+
+
+
+
+
