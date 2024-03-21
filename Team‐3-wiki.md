@@ -170,7 +170,7 @@ https://www.edaplayground.com/x/bMBP
 
 <img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
 
-* Subtraction 24 with 23 , getting result as 1.
+* Subtraction 25 with 24 , getting result as 1.
 
 
 
