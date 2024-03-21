@@ -270,7 +270,8 @@ https://www.edaplayground.com/x/bMBP
 * Subtraction 25 with 24 , getting result as 1.
 
 ### XOR Operation
-<img width="500" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
+<img width="590" alt="Screenshot 2024-03-21 232213" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/61fe68a6-1cb5-4549-b816-8f3fbdc170b1">
+
 
 ### OR Operation
 
