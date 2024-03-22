@@ -28,3 +28,11 @@ Welcome to the computerArchitectureCourse wiki!
 | 6 | [HTTP vs SSH](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/http-vs-ssh)
 | 7 | [Why Write Strobe and No Read Strobe in AXI](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Exact-use-of-Write-strobe-and-absence-of-Read-strobe-in-AXI4)
 | 8 | [Power Down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
+
+
+## TEAM PROJECT : Designing a Simple RISCv Processor 
+
+| **TEAM** | **Github code** | **wikipage** |
+|:---------:|:-----------|:-----------|
+| 2 | https://github.com/dhanasekarp03/RISCV | https://github.com/dhanasekarp03/RISCV/wiki |
+
