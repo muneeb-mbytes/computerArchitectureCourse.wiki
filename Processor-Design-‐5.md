@@ -101,6 +101,49 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 
 
+## Multicycle Operations and Control Signals - PC Group
+
+
+![EIGHT](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/b4d9b932-8a06-479f-970f-e24e6e9b21a0)
+
+
+![NINE n](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/87f59e14-46e9-46ba-b485-8c3d91b9a2a7)
+
+
+![TEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7e43b630-08c4-46eb-a93e-579c61ed52b2)
+
+
+![ELEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/022c0f90-decc-4843-9f49-7d8b578c930a)
+
+![TWELVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/85d0e533-4427-414b-9c76-0aa3e8acb695)
+
+
+## Multicycle Operations and Control Signals - Mem Group
+
+
+![ONE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/80e05b45-f562-4b3d-bff0-efb7d6d9efb0)
+
+
+![TWO](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/304a37a6-fd28-4c05-8257-e89561c9e680)
+
+
+![THREE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/2183640c-9e79-40b4-864f-4115161b91cb)
+
+
+![FOUR](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/73437b37-fc0e-4d30-90ef-d76cbdbccb0f)
+
+
+![FIVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/9758f6f3-2e4f-4c79-a55b-adacb5769070)
+
+
+![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
+
+
+<img width="638" height="300" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/ffaf30a6-8967-43e2-8ddc-319bbf9f13f4">
+
+
+
+
 ## ALU group
 
 The signals involved include **'opc'** which is a 2-bit signal derived from the opcode. 
@@ -214,50 +257,6 @@ So all these micro operations have been put into appropriate states. Also, these
 •	Branch instruction goes through cs0,cs1 and cs8.
 
 •	Jump instruction goes through cs0,cs1,cs9 and back to cs0.
-
-
-## Multicycle Operations and Control Signals - PC Group
-
-
-![EIGHT](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/b4d9b932-8a06-479f-970f-e24e6e9b21a0)
-
-
-![NINE n](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/87f59e14-46e9-46ba-b485-8c3d91b9a2a7)
-
-
-![TEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7e43b630-08c4-46eb-a93e-579c61ed52b2)
-
-
-![ELEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/022c0f90-decc-4843-9f49-7d8b578c930a)
-
-![TWELVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/85d0e533-4427-414b-9c76-0aa3e8acb695)
-
-
-## Multicycle Operations and Control Signals - Mem Group
-
-
-![ONE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/80e05b45-f562-4b3d-bff0-efb7d6d9efb0)
-
-
-![TWO](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/304a37a6-fd28-4c05-8257-e89561c9e680)
-
-
-![THREE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/2183640c-9e79-40b4-864f-4115161b91cb)
-
-
-![FOUR](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/73437b37-fc0e-4d30-90ef-d76cbdbccb0f)
-
-
-![FIVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/9758f6f3-2e4f-4c79-a55b-adacb5769070)
-
-
-![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
-
-
-<img width="638" height="300" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/ffaf30a6-8967-43e2-8ddc-319bbf9f13f4">
-
-
-
 
 
 
