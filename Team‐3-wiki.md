@@ -12,8 +12,8 @@ Design of a RISC V based processor to implement the below operations :
 
 
 
+<img width="1000" alt="Screenshot 2024-03-22 100125" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/e5bf7712-90ff-4f56-a020-96e406dbc2d9">
 
-<img width="1000" alt="Screenshot 2024-03-22 095243" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/3aff6b8a-a380-4fdc-aa4e-1f517bb6ee47">
 
 
 
