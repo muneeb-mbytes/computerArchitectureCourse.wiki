@@ -209,6 +209,9 @@ So all these micro operations have been put into appropriate states. Also, these
 ![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
 
 
+<img width="638" height="300" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/ffaf30a6-8967-43e2-8ddc-319bbf9f13f4">
+
+
 
 
 
