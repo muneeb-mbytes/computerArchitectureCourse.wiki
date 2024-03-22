@@ -68,7 +68,34 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 * In the second cycle, the address of the next instruction is composed by concatenating bits from PC and IR with a two-bit shift, then transferred to PC.
 
+## All the cycle sequences in together
+![WhatsApp Image 2024-03-20 at 9 55 07 AM](https://github.com/sumanthbs17/sumanth/assets/126808524/b3cda1ce-17b3-4ec3-a7e5-3329822a37ea)
+* all the destination and main resources which are being used are retained
+* for all in first cycle acess to memory is present and updation of PC is their
+* overall skeleton of all the operations are shown above
+* now finding the commanality and merging it and branching if required
+* all different 5 sequences are to be done as single graph
+### After merging 1st cycle operations
+![image (3)](https://github.com/sumanthbs17/sumanth/assets/126808524/39562dd5-0ff7-465d-bd1c-0ab564a418b1)
 
+* since first cycle is commom to all instruction and its carring out same activity, hence it is merged
+### Commom action is found for 2nd cycle (common decoding cycle)
+![WhatsApp Image 2024-03-20 at 9 57 14 AM (1)](https://github.com/sumanthbs17/sumanth/assets/126808524/c3f3a8e8-85ac-4075-b031-477772d638e7)
+* since all instructions dont require all oerations, their will be more enery consumption
+* jump instructions operation is postponed to 3rd cycle
+
+### The repeating cycle
+![WhatsApp Image 2024-03-20 at 9 59 17 AM (1)](https://github.com/sumanthbs17/sumanth/assets/126808524/4ff19263-7d14-4d97-ba08-6d641136c2c6)
+* this repeats like a chain
+* the overall e is called instruction cycle 
+* the instructions cycle may require 4,5 or 3 as cases
+
+### Some improvements made 
+
+![WhatsApp Image 2024-03-19 at 9 29 54 PM (1)](https://github.com/sumanthbs17/sumanth/assets/126808524/3c5462e0-7f45-4bce-8a60-c461dc1cf4ca)
+
+* lw and sw have one more cycle in common and can split after 3rd cycle
+* by this one more control state is reduced
 
 
 
