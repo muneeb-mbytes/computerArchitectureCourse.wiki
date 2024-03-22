@@ -176,12 +176,19 @@ In addition, it has 32 memory location each of 32-bit wide
 <img width="463" alt="Screenshot 2024-03-21 202807" src="https://github.com/sumanthbs17/RISC-V_Processor/assets/126808524/5f390cd1-1784-452e-a082-16f4cbc91f68">
 
 ALU module takes two operands of size 32-bits each and a 4-bit ALU_control as input.
+
 Operation is performed on the basis of ALU_control value.
+
          000 Add(A+B)
+
          001 Subtract (A-B)
+
          010 Bitwise-AND
+
          011 Bitwise-OR
+
          101 camaparision
+
          100 Bitwise-XOR
 
 
