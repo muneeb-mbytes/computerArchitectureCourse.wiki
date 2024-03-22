@@ -166,9 +166,7 @@ There is some kind of redundancy in these signals.
 
 It may appear that you may be you to derive one of these from others or one from one of these from more than one of others so there are yes many possibilities.
 
-You might even notice that some signals can be totally omitted. 
-
-For example, IW and MR seem to be identical so we can make such observation and simplify the controller design. 
+Some signals can be totally omitted, for example, IW and MR seem to be identical so we can make such observation and simplify the controller design. 
 
 So it is indeed possible but we will just limit at this and not get into those details.
 
