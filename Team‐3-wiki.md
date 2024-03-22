@@ -187,7 +187,7 @@ In addition, it has 32 memory location each of 32-bit wide
 
          011 Bitwise-OR
 
-         101 camaparision
+         101 camparision
 
          100 Bitwise-XOR
 
