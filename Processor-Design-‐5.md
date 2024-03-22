@@ -107,6 +107,9 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 ![EIGHT](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/b4d9b932-8a06-479f-970f-e24e6e9b21a0)
 
 
+
+
+
 ![NINE n](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/87f59e14-46e9-46ba-b485-8c3d91b9a2a7)
 
 
