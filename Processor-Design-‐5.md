@@ -98,27 +98,63 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 * by this one more control state is reduced
 
 
-
-
-
 ## Multicycle Operations and Control Signals - PC Group
 
 
 ![EIGHT](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/b4d9b932-8a06-479f-970f-e24e6e9b21a0)
 
 
+Here, will write output of ALU directly into PC when we are doing PC plus 4 so we do not bring register into picture. 
 
+But the target address for a branch we are temporarily keeping into this we are not directly transferring to PC and therefore when we transfer to PC we will take from output of the register therefore both paths have been provided.
+
+How the way z is going to be used, in the single cycle design we used z directly to control a multiplexer through AND gate so there was a signal coming from controller that was ANDed with z and we controlled a multiplexer.
 
 
 ![NINE n](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/87f59e14-46e9-46ba-b485-8c3d91b9a2a7)
 
+This is next micro operation where we conditionally transfer an address to PC.
+
+Here I activate this signal and do not activate this signal because source is 0 which means this value which is in Res is being taken and the third case is that the jump address goes to the PC.
+
+ So again this is unconditional, so PW u is 1, PW c is x and source is 2.
+
+
 
 ![TEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7e43b630-08c4-46eb-a93e-579c61ed52b2)
+
+This is the address which is being formed for jump instruction, and in one of those cycles
+
+So, in all these operations, notice that PC is the destination but the sources are different. 
+
+There are three different sources; and the multiplexer is selecting the sources.
+
+This is 0 sorry this corresponds to 0 input of multiplexer, 1 input of multiplexer and 2 input of multiplexer this is all the things that have been connected in the data path so that takes care of what the value is being transferred and these two signals are taking care of  whether this transfer is taking place conditionally or unconditionally and that default.
+
+
+Hence, there are many control states where we are not changing the value of PC and there we need to keep both these as 0 and the value of P source does not matter.
+
+
+The first one will call as PC increment, this is branch and this is jump and this we  call no op or no operation. So just some names for convenience   assigned to these.
+
+ 
+
+
 
 
 ![ELEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/022c0f90-decc-4843-9f49-7d8b578c930a)
 
 ![TWELVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/85d0e533-4427-414b-9c76-0aa3e8acb695)
+
+The relevant signals here are memory write and read control signals, this I or D instruction or data this signal decides what is the source of address for the memory and these two signals decide where we keep the things which is coming out of the memory when we are reading from memory. 
+
+So, this controls writing into IR register, this controls writing into DR register and one operation is fetching the instruction.
+
+So we are not writing here we are reading; it is an instruction and the multiplexer code for that is 0, the value which is being read is written in IR register so we keep this 1 keep that 0;
+
+Next is getting data from memory so again we are reading we are not writing, it is data so that makes it 1, we are not storing to IR we are storing into DR so that is 1 and that is 0; 
+
+Next is writing into memory so now we make write as 1 and read as 0 once again it is data so I or D is 1 and we are not storing anything into IR or DR so both these are 0.
 
 
 ## Multicycle Operations and Control Signals - Mem Group
@@ -126,6 +162,21 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ![ONE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/80e05b45-f562-4b3d-bff0-efb7d6d9efb0)
 
+There is some kind of redundancy in these signals. 
+
+It may appear that you may be you to derive one of these from others or one from one of these from more than one of others so there are yes many possibilities.
+
+You might even notice that some signals can be totally omitted. 
+
+For example, IW and MR seem to be identical so we can make such observation and simplify the controller design. 
+
+So it is indeed possible but we will just limit at this and not get into those details.
+
+Finally the default here is to keep a write read both signals low, also the register load signals low and then this does not really matter. Some convenient name for these;  fetch, memory read, memory write and no operation. 
+
+Once fetch, it would mean that this is the operation we are performing and
+this is the set of values we have given to control signals of this
+particular group.
 
 ![TWO](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/304a37a6-fd28-4c05-8257-e89561c9e680)
 
@@ -135,8 +186,27 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 
 ![FOUR](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/73437b37-fc0e-4d30-90ef-d76cbdbccb0f)
 
+This is writing a signal RW register file write, Rdst this decides where the address comes from when you are writing; whether it is RT or RD, this tells where the data to be written is coming from whether it is coming from memory or from ALU and whether we are writing into A and B register. 
+
+So reading RS into A we make RW 0, Rdst don’t care and 2R don’t care, these Rdst and M2R will be relevant only when RW is 1 so when you are reading these do not matter we give a write signal to it and B does not require.
+
+Similarly, reading into B is similar except that we write into we make BW as 1.
+
+Now,it is writing into register file so will make the write signal 1,  need to  be defined Rdst so it will be 1 in this case, M2R is 0 and not modifying A and B. 
+
+This is writing DR into register file so again RW is 1 but this has a different value, Rdst is different because the address is coming from different points and also the values being written are different.
+
+AW BW both are 0 and default is to keep RW 0 and to keep so we do not make any change in the state here so all write signals are kept 0.
+
+
+
 
 ![FIVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/9758f6f3-2e4f-4c79-a55b-adacb5769070)
+
+
+
+Names are: rs2A, rt2B, res2rd, mem2rt and no operation. 
+
 
 
 ![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
