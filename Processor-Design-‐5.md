@@ -106,9 +106,9 @@ Asrc1 offers a selection between PC and A, while Asrc2 provides a choice between
 
 **ReW indicates whether we are writing into Res or not.**
 
-* 0 -> not writing into ReW
+* 0 -> not writing into Res
 
-* 1 -> writing into ReW
+* 1 -> writing into Res
 
 **opc has 3 possibilities**
 
