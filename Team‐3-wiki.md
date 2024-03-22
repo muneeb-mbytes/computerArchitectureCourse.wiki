@@ -112,6 +112,8 @@ If we decode the above initialization which is in hexadecimal format to binary w
 
 ![Untitled Diagram drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/6dbfb9fa-585c-45a0-aaa5-9e2ba566678e)
 
+ ![states_signals-Page-9 drawio (1)](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126649753/04a20245-2770-4ad3-9a1d-9bead0d189c0)
+
 
 If reset = 0 => based on PC value, 32-bit instruction code is output
 
