@@ -197,5 +197,7 @@ So all these micro operations have been put into appropriate states. Also, these
 ![TWO](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/304a37a6-fd28-4c05-8257-e89561c9e680)
 
 
+![THREE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/2183640c-9e79-40b4-864f-4115161b91cb)
+
 
 
