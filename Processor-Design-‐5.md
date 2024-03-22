@@ -228,6 +228,10 @@ So all these micro operations have been put into appropriate states. Also, these
 ![TEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/7e43b630-08c4-46eb-a93e-579c61ed52b2)
 
 
+![ELEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/022c0f90-decc-4843-9f49-7d8b578c930a)
+
+
+
 ## Multicycle Operations and Control Signals - Mem Group
 
 
