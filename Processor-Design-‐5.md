@@ -144,6 +144,8 @@ The first one will call as PC increment, this is branch and this is jump and thi
 
 ![ELEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/022c0f90-decc-4843-9f49-7d8b578c930a)
 
+## Micro operations and control signals - Mem Group
+
 ![TWELVE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/85d0e533-4427-414b-9c76-0aa3e8acb695)
 
 The relevant signals here are memory write and read control signals, this I or D instruction or data this signal decides what is the source of address for the memory and these two signals decide where we keep the things which is coming out of the memory when we are reading from memory. 
@@ -205,7 +207,7 @@ AW BW both are 0 and default is to keep RW 0 and to keep so we do not make any c
 
 Names are: rs2A, rt2B, res2rd, mem2rt and no operation. 
 
-
+## 
 
 ![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
 
