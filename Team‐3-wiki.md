@@ -108,7 +108,10 @@ If we decode the above initialization which is in hexadecimal format to binary w
 
 **R-format:**
 
-![Untitled Diagram drawio](https://github.com/Soujanyasalonkar/svv_codes/assets/109354926/3d44f286-92d3-4172-8849-829845c1b1c7)
+
+
+![Untitled Diagram drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109354926/6dbfb9fa-585c-45a0-aaa5-9e2ba566678e)
+
 
 If reset = 0 => based on PC value, 32-bit instruction code is output
 
