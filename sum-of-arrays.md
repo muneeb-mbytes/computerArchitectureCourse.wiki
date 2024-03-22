@@ -32,6 +32,7 @@ In simpler terms, this code initializes a sum ($s0) to 0 and a counter ($t0) to 
 ```C
  mv s0,zero         # Initialize s0 to 0
  mv t0,zero         # Initialize t0 to 0
+ mv t1,zero         # Initialize t1 to 0
 L:add t1,t1,t0      # adding t0 4 times to t1 
   add t1,t1,t0
   add t1,t1,t0
@@ -42,7 +43,7 @@ L:add t1,t1,t0      # adding t0 4 times to t1
   add t0,t0,1        # Increment t0 by 1
   blt t0,s2,L        #here s2=n, Branch back to L if t0 is less than s2
 ```
- It initializes a sum (s0) and a counter (t0) to 0 and enters a loop, adds the result to the base address of array A (s1), loads the value at that address into t2, and adds it to the sum (s0). The counter is then incremented, and the loop continues until the counter is no longer less than n (s2).
+ It initializes a sum (s0), iterator (t0) to 0, count (t1) to 0, and enters a loop, adds the result to the base address of array A (s1), loads the value at that address into t2, and adds it to the sum (s0). The counter is then incremented, and the loop continues until the counter is no longer less than n (s2).
 
 
 <img width="249" alt="Screenshot 2023-11-23 220632" src="https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126808524/10195043-4573-4f42-9de3-2cec37e9c132">
