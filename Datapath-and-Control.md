@@ -22,4 +22,4 @@
 
 
 * The control signals require some circuit which will produce the inputs and outputs.
-
+* The job of controller is based on instruction we are executing to produce the appropriate control signals.
