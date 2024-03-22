@@ -188,6 +188,10 @@ So all these micro operations have been put into appropriate states. Also, these
 
 •	Jump instruction goes through cs0,cs1,cs9 and back to cs0.
 
+## Multicycle Operations and Control Signals - Mem Group
+
+
+![ONE](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/80e05b45-f562-4b3d-bff0-efb7d6d9efb0)
 
 
 
