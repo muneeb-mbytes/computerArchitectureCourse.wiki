@@ -11,8 +11,9 @@ Design of a RISC V based processor to implement the below operations :
 # RISC V PROCESSOR
 
 
-![WhatsApp Image 2024-03-21 at 12 10 35 PM](https://github.com/sumanthbs17/RISC-V_Processor/assets/126808524/8a182186-254c-4452-aa07-41046bcaa2ac)
 
+
+<img width="1000" alt="Screenshot 2024-03-22 095243" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/3aff6b8a-a380-4fdc-aa4e-1f517bb6ee47">
 
 
 
