@@ -97,6 +97,48 @@ The multiplexer and ALU register file and memory are controlled, but new compone
 * lw and sw have one more cycle in common and can split after 3rd cycle
 * by this one more control state is reduced
 
+## Control signals in multi-cycle DP
+
+
+<img width="638" height="300" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/ffaf30a6-8967-43e2-8ddc-319bbf9f13f4">
+
+For each of the register,  indicated a control signal,so, for PC PC write  abbreviating as pw.
+
+This is the IR write IW, DR write DW and then A and B have their AW and BW signals and Res write is ReW. So there are signals control signals which will indicate whether a particular register changes its state in a cycle or not and in which cycle the state is changed we will know from this flow chart. 
+
+Now we have also 1 2 3 4 5 and 6 multiplexers each one requires some controls so control for this multiplexer decides whether we are accessing instruction or data and accordingly the address comes from different sources.
+
+This multiplexer decides whether we are writing into rt or rd, this decides what gets written into register file , we are calling it M2R memory to register or it is ALU out to the register.
+
+The name of this signal is same Rdst we had earlier. this multiplexer is controlled by a signal called A source 1, this is controlled by A source 2 and we had earlier two registers and two multiplexers which were handling the next PC value; now it is the single multiplexer with three inputs and the control signal is labeled as p source or PC source.
+
+The memory register file and ALU have their usual control signals same as what we had in the single cycle data path.
+
+Now you would notice that there are many more control signals as compared to the single cycle data path we had. So I will not try to build the table exhaustively for all of these;
+
+What happens if we will group the related control signals together and also identify the meaningful operation which we call as micro operations. 
+
+For example, PC plus p PC plus 4 going to PC will be considered as a micro operation; it is an understandable action within itself and it will affect some of the control signals in the data path.
+
+So we will be grouping the signals according to our logical needs and then try to look at things group- wise so that will simplify the matter substantially.
+
+A group of signals called PC group which are related to PC; program counter and its address.
+
+So will build a table where  will list micro operations which are
+related to PC and the signals which are related to PC.
+
+So the signal you can see right now; one is Psrc the last multiplexer which is being controlled by this and the write signal for PC I have split into we have used two signals PWu and PWc; PC write unconditional and PC write conditional.
+
+We would notice that in some micro operations like PC gets
+PC plus 4 we are writing it unconditionally whereas there was an operation  where we are writing into PC with some condition.
+
+So this state will generate a signal which will call as PWc conditional and a state like this or like this will generate a signal which we are going to call PWu unconditionally. 
+
+So the signal PW which is going here would be derived out of these two; But lets have a look on different micro operations and the signals which they imply.
+
+So, for doing PC gets PC plus 4 I make PC PWu as 1, this then we need to care and the sourcewill select 1 so three things are going into this multiplexer if you recall is output of ALU directly, output of ALU through Res register then the address which is for the jump instruction. 
+
+
 
 ## Multicycle Operations and Control Signals - PC Group
 
@@ -212,7 +254,6 @@ Names are: rs2A, rt2B, res2rd, mem2rt and no operation.
 ![SEVEN](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/c6814ce8-8919-4970-b074-25c44d552ed7)
 
 
-<img width="638" height="300" alt="r -type" src="https://github.com/Rakesh2916728272727/computer-/assets/115996964/ffaf30a6-8967-43e2-8ddc-319bbf9f13f4">
 
 
 
