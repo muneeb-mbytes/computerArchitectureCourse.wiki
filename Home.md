@@ -34,5 +34,6 @@ Welcome to the computerArchitectureCourse wiki!
 
 | **TEAM** | **Github code** | **wikipage** |
 |:---------:|:-----------|:-----------|
+| 1 | https://github.com/rakshitharnayak/RISC--V-Processor | https://github.com/rakshitharnayak/RISC--V-Processor/wiki |
 | 2 | https://github.com/dhanasekarp03/RISCV | https://github.com/dhanasekarp03/RISCV/wiki |
 
