@@ -287,22 +287,27 @@ https://edaplayground.com/x/DHHP
 ### XOR Operation
 <img width="590" alt="Screenshot 2024-03-21 232213" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/61fe68a6-1cb5-4549-b816-8f3fbdc170b1">
 
+XOR of 100010, 100011 is 1
 
 ### OR Operation
 
 <img width="440" alt="Screenshot 2024-03-21 233152" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/26809964-fdd2-44ab-8b49-e3d40b7b3330">
 
-
+OR of 10100, 10101 is 10101
 
 ### And Operation
 
 <img width="718" alt="Screenshot 2024-03-21 231322" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/09cc1eb6-733b-4c9f-8836-e56765f95da7">
 
+AND of 10100, 10101 is 10100
+
 ### Comparision Operation
 
 <img width="791" alt="Screenshot 2024-03-21 234720" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/527aac11-03ab-4ff3-adb5-0d09ead015b9">
 
+comparing 38 and 39, 
 
+38 is lesser than 39
 
 
 
