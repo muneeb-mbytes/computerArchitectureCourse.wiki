@@ -6,4 +6,11 @@ Data in primary memory can be accessed faster than secondary memory but still, a
 <img width="674" alt="Screenshot 2024-04-03 125639" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/a0ce4fa6-be6e-4ea1-852d-2ab0b3247b1e">
 
 
+### Cache memory (SRAM)
+<img width="293" alt="Screenshot 2024-04-03 130236" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/27c1a868-2413-43db-a97a-f07dcf712e1d">
+### primary memory
+<img width="212" alt="Screenshot 2024-04-03 130208" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/48c96b7a-4747-43aa-84f9-f0875e60c67d">
+
+
+
 
