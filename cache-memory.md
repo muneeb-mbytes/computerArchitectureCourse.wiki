@@ -5,8 +5,16 @@ Data in primary memory can be accessed faster than secondary memory but still, a
 
 <img width="674" alt="Screenshot 2024-04-03 125639" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/a0ce4fa6-be6e-4ea1-852d-2ab0b3247b1e">
 
+## Why cache is faster than main memory?
+
+consider the below two diagrams shown:
+* Cache memory uses SRAM technology , example SRAM diagram is shown below.
+* Primary memory uses DRAM technology, example DRAM diagram is shown below.
+
+The reason why cache memory is faster because main memory(DRAM) has capacitor which requires time for charging and discharging, but SRAM technology does not have capacitors and is faster tham DRAM and thus cache is faster.
 
 ### Cache memory (SRAM)
+
 <img width="293" alt="Screenshot 2024-04-03 130236" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/27c1a868-2413-43db-a97a-f07dcf712e1d">
 
 
