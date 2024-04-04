@@ -11,6 +11,8 @@ consider the below two diagrams shown:
 * Cache memory uses SRAM technology , example SRAM diagram is shown below.
 * Primary memory uses DRAM technology, example DRAM diagram is shown below.
 
+
+
 The reason why cache memory is faster because main memory(DRAM) has capacitor which requires time for charging and discharging, but SRAM technology does not have capacitors and is faster tham DRAM and thus cache is faster.
 
 ### Cache memory (SRAM)
@@ -23,6 +25,20 @@ The reason why cache memory is faster because main memory(DRAM) has capacitor wh
 
 <img width="212" alt="Screenshot 2024-04-03 130208" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/48c96b7a-4747-43aa-84f9-f0875e60c67d">
 
+
+## Principle of locality
+principle of locality  means that references to
+memory are localized in sense of time or the temporal sense as well as in spatial sense or
+in terms of space.
+
+### Temporal Locality:
+ Memory location that is referenced once will be referenced again multiple times in the near future.
+
+References repeated in time.
+### Spatial Locality: 
+If a memory location is referenced once, then the program is likely to reference a nearby memory location in the near future.
+
+References repeated in space.
 
 
 
