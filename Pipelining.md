@@ -50,7 +50,7 @@ To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/co
 
 ### Multicycle Design:
 
-All stages operate concurrently
+* All stages operate concurrently
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ff100ebb-e3d1-4dca-9bb2-9c0f1d543bb7" width=20% height=20%>
 
