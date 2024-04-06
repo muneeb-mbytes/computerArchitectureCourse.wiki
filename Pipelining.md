@@ -61,7 +61,7 @@ To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/co
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/514db42a-6e09-4dac-8245-78df8fe3c2f9" width=50% height=50%>
 
-For example,
+For example, in **Multi Cycle design**
 
 To manufacture a CAR, there are 3 units
 
@@ -73,9 +73,17 @@ Unit 3: Wheel
 
 Let's say each stage takes 1 hour, 
 
-So in 6 hours 4 cars will be manufactured
+So in 6 hours, 4 cars will be manufactured
 
-<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/0ffcc44e-9513-44bd-9b7f-e616113c65a5" width=50% height=50%>
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/9af5840a-1c2b-49f9-bcc8-c124520e7b44" width=50% height=50%>
+
+
+
+For the same example, If we consider **Single cycle design**
+
+In 6 hours, only 2 cars will be manufactured
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/8a2dc62b-a83f-43d7-8fe1-5017b83c8862" width=50% height=50%>
 
 
 
