@@ -39,3 +39,5 @@ Now if Instruction Memory is inside the processor, Everytime you install the new
 But now, instruction memory is outside the processor, So you can run any application with the same hardware
 
 **Processor** will go out and **FETCH** the instruction from **Instruction Memory** and then **DECODEs** and **EXECUTEs** it.
+
+So FETCHing takes more time
