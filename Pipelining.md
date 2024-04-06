@@ -71,6 +71,10 @@ Unit 2: Seat
 
 Unit 3: Wheel
 
+Let's say each stage takes 1 hour, 
+
+So in 6 hours 4 cars will be manufactured
+
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/0ffcc44e-9513-44bd-9b7f-e616113c65a5" width=50% height=50%>
 
 
