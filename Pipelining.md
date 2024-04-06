@@ -18,8 +18,22 @@ The instruction ends at the end of the cycle
 
 [Clock period of a single cycle design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
 
+**TO ENHANCE YOUR KNOWLEDGE:**
 
 **Why Instruction Memory is external to the Processor?**
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/848bd5c9-3ee8-4b7e-99c7-88ce5624269f" width=50% height=50%>
 
+Processor is "HARDWARE"
+
+Let's say you want to use FACEBOOK,
+
+* You'll download FACEBOOK, which will have ```.exe``` file which will be in binary(0s and 1s)
+* Later when you install and use facebook, these will be dumped into instruction memory.
+
+Later sometime, you get bored using FACEBOOK and you delete it and download INSTAGRAM
+* Later when you install and use instagram, the instruction memory will be dumped with the 0s and 1s of instagram
+
+Now if Instruction Memory is inside the processor, Everytime you install the new application, you need to change the hardware
+
+But now, instruction memory is outside the processor, So you can run any application with the same hardware
