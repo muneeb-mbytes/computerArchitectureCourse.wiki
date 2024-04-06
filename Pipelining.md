@@ -61,6 +61,19 @@ To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/co
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/514db42a-6e09-4dac-8245-78df8fe3c2f9" width=50% height=50%>
 
+For example,
+
+To manufacture a CAR, there are 3 units
+
+Unit 1: Door
+
+Unit 2: Seat
+
+Unit 3: Wheel
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/0ffcc44e-9513-44bd-9b7f-e616113c65a5" width=50% height=50%>
+
+
 
 
 
