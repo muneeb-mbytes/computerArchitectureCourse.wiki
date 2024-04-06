@@ -86,6 +86,12 @@ In 6 hours, only 2 cars will be manufactured
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/8a2dc62b-a83f-43d7-8fe1-5017b83c8862" width=50% height=50%>
 
 
+In Multi cycle design, each stage data has to be stored somewhere, before taking it into the next stage
+
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/e45db296-c3fb-4b71-a80b-83ae5b65729e" width=50% height=50%>
+
+
+
 
 
 
