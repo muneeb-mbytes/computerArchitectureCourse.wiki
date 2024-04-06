@@ -59,4 +59,8 @@ To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/co
 ```Total time T= MAX(Tf,Td,Te) = 5ns```
 
 
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/514db42a-6e09-4dac-8245-78df8fe3c2f9" width=50% height=50%>
+
+
+
 
