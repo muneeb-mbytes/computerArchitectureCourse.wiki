@@ -16,4 +16,6 @@ The instruction ends at the end of the cycle
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/1b0ef1e8-693f-48c1-b454-86ec3738cdf4" width=75% height=75%>
 
+[Clock period of a single cycle design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
+
 
