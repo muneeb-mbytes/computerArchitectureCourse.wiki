@@ -16,6 +16,10 @@ The instruction ends at the end of the cycle
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/1b0ef1e8-693f-48c1-b454-86ec3738cdf4" width=75% height=75%>
 
+```If Tf=5ns Td=5ns Te=5ns```
+
+```Total time T = Tf + Td + Te =15ns```
+
 [Clock period of a single cycle design](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%904)
 
 **TO ENHANCE YOUR KNOWLEDGE:**
@@ -43,3 +47,7 @@ But now, instruction memory is outside the processor, So you can run any applica
 So FETCHing takes more time
 
 To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/computer-organization-amdahls-law-and-its-proof/)
+
+### Multicycle Design:
+
+
