@@ -41,3 +41,5 @@ But now, instruction memory is outside the processor, So you can run any applica
 **Processor** will go out and **FETCH** the instruction from **Instruction Memory** and then **DECODEs** and **EXECUTEs** it.
 
 So FETCHing takes more time
+
+To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/computer-organization-amdahls-law-and-its-proof/)
