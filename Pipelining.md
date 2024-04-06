@@ -52,7 +52,11 @@ To increase the processor speed: [Amdahl's Law](https://www.geeksforgeeks.org/co
 
 * All stages operate concurrently
 
-<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/ff100ebb-e3d1-4dca-9bb2-9c0f1d543bb7" width=20% height=20%>
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/222e83c8-12c6-4c37-8565-d73cd3785880" width=20% height=20%>
+
+```If Tf=5ns Td=3ns Te=4ns```
+
+```Total time T= MAX(Tf,Td,Te) = 5ns```
 
 
 
