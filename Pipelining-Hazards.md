@@ -8,3 +8,21 @@ As the name itself says "structure", which means something that deals with the "
 * At a given time, only one can use the physical structure
 
 **Resource conflict:** Happens when two instruction requires same resource in the same cycle
+
+**Simple example to understand Structural hazard:**
+
+There are 2 persons
+* Person A
+* Person B
+
+Let's say there is only one room.
+
+It's 10pm in the night
+
+Now, person A wants to study with the lights on. But person B wants to sleep.
+
+As there is only one room both cannot do this at the same time, Now there is a **conflict**
+
+* Let's think in single cycle design perspective : Person A finishes his studies and then comes out of the room, then person B goes to sleep
+
+But in multi-cycle design this is not the case, both wants to access the room at the same time. Which creates a conflict
