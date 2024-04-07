@@ -96,7 +96,7 @@ Which means contents of each stage is stored before giving it into the next stag
 
 Basically these buffers are also registers, which is called as IR (Instruction Register).
 
-How does this IR help?
+**How does this IR help?**
 
 Let's say out PC(Program Counter) is incrementing.
 
