@@ -72,6 +72,8 @@
 
 * [13. Pipelined Processor-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining)
 
+* [14. Pipelined Processor-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
+  * [Hazards in pipelining](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
