@@ -90,6 +90,12 @@ In Multi cycle design, each stage data has to be stored somewhere, before taking
 
 <p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/e45db296-c3fb-4b71-a80b-83ae5b65729e" width=50% height=50%>
 
+Here in the above diagram, we can see that some buffers are used.
+
+Which means contents of each stage is stored before giving it into the next stage
+
+Basically these buffers are also registers, which is called as IR (Instruction Register).
+
 
 
 
