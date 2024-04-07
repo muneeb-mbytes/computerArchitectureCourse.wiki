@@ -70,6 +70,7 @@
 
 * [12. Processor-Design-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905)
 
+* [13. Pipelined Processor-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining)
 
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
