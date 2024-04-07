@@ -107,6 +107,9 @@ Let's say out PC(Program Counter) is incrementing.
 * To develop an IR, We just need a storage element (Flip Flop)
 
 
+**All the processors that you see today are Pipelined Processors**
+
+
 
 
 
