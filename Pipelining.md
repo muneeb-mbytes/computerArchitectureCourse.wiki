@@ -96,6 +96,16 @@ Which means contents of each stage is stored before giving it into the next stag
 
 Basically these buffers are also registers, which is called as IR (Instruction Register).
 
+How does this IR help?
+
+Let's say out PC(Program Counter) is incrementing.
+
+* While decoding the first instruction, the PC will be fetching the next instruction (PC=PC+4)
+* So to avoid the confusion, we will store the instruction which is fetched first into the IR.
+* Now to decode the first instruction, we will give the data in the IR.
+* So my PC can keep on incrementing without any problem.
+* To develop an IR, We just need a storage element (Flip Flop)
+
 
 
 
