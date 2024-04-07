@@ -94,7 +94,7 @@ Here in the above diagram, we can see that some buffers are used.
 
 Which means contents of each stage is stored before giving it into the next stage
 
-Basically these buffers are also registers, which is called as IR (Instruction Register).
+Basically these buffers are also registers, which is called as **IR (Instruction Register)**.
 
 **How does this IR help?**
 
