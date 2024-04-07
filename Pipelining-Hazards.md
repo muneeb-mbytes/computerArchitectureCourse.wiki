@@ -26,3 +26,10 @@ As there is only one room both cannot do this at the same time, Now there is a *
 * Let's think in single cycle design perspective : Person A finishes his studies and then comes out of the room, then person B goes to sleep
 
 But in multi-cycle design this is not the case, both wants to access the room at the same time. Which creates a conflict
+
+To avoid this conflict they have to buy or build a new room.
+
+Same in case of hardware:
+
+* There are separate Data memory and Instruction memory
+* Adders to increment PC or to add offset to PC are separate from the main ALU 
