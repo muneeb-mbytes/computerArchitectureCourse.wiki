@@ -4,6 +4,7 @@ As the name itself says "structure", which means something that deals with the "
 * At a given time, only one can use the physical structure
 
 **Resource conflict:** Happens when two instruction requires same resource in the same cycle
+* Resource conflicts when the hardware cannot support all possible combination of instructions simultaneously
 
 **Simple example to understand Structural hazard:**
 
