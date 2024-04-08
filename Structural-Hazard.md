@@ -6,6 +6,8 @@ As the name itself says "structure", which means something that deals with the "
 **Resource conflict:** Happens when two instruction requires same resource in the same cycle
 * Resource conflicts when the hardware cannot support all possible combination of instructions simultaneously
 
+
+**Some pipeline processors have shared a single memory pipeline for data and instructions
 **Simple example to understand Structural hazard:**
 
 There are 2 persons
