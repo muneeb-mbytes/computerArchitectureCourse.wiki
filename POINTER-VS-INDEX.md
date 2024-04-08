@@ -2,18 +2,44 @@
 
 The pointer in C language is a variable which stores the address of another variable. This variable can be of type int, char, array, function, or any other pointer. 
 
-``` C                                           
-#include<stdio.h>  
-int main(){  
-int number=50;    
-int *p;      
-p=&number;//stores the address of number variable    
-printf("Address of p variable is %x \n",p); // p contains the address of the number therefore printing p gives the address of number.     
-printf("Value of p variable is %d \n",*p); // As we know that * is used to dereference a pointer therefore if we print *p, we will get the value stored at the address contained by p.    
-return 0;  
-}    
- 
-``` 
+#include <stdio.h>
+
+#define CACHE_SIZE 16
+
+int main() {
+    int cache[CACHE_SIZE];
+    for (int i = 0; i < CACHE_SIZE; i++) {
+        cache[i] = -1; // Initialize cache with -1 indicating empty slots
+    }
+
+    int hits = 0;
+    int misses = 0;
+    int total_accesses = 0;
+
+    // Sequence of memory addresses
+    int memory_addresses[] = {1, 4, 8, 5, 20, 17, 19, 56, 9, 11, 4, 43, 5, 6, 9, 17};
+    int num_addresses = sizeof(memory_addresses) / sizeof(memory_addresses[0]);
+
+    for (int i = 0; i < num_addresses; i++) {
+        int address = memory_addresses[i];
+        int cache_index = address % CACHE_SIZE;
+
+        if (cache[cache_index] == address) {
+            hits++;
+        } else {
+            misses++;
+            cache[cache_index] = address;
+        }
+        total_accesses++;
+    }
+
+    printf("Total accesses: %d\n", total_accesses);
+    printf("Hits: %d\n", hits);
+    printf("Misses: %d\n", misses);
+
+    return 0;
+}
+
 As you can see in the above figure, pointer variable stores the address of number variable, i.e., fff4. The value of number variable is 50. But the address of pointer variable p is aaa3.
 
 By the help of _* (indirection operator)_, we can print the value of pointer variable p.
