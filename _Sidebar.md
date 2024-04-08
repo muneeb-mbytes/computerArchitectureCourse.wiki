@@ -76,6 +76,7 @@
   * [Hazards in pipelining](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
   * [Structural Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Structural-Hazard)
   * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Data-Hazards)
+  * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Control-Hazard)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
