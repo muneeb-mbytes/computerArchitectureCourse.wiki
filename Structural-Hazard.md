@@ -29,6 +29,11 @@ But in multi-cycle design this is not the case, both wants to access the room at
 
 To avoid this conflict they have to buy or build a new room.
 
+Technical Example:
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/182585fe-f486-49ec-b9c6-fbad204035ab)
+
+
 Same in case of hardware:
 
 * There are separate Data memory and Instruction memory
