@@ -8,3 +8,16 @@ So when you make an access to this entry it will either tell you that the corres
 
 
 Let's imagine we have some i th page table. In this case, We could identify a page fault or succeed. If it's successful then we will obtain the actual page number or byte of the term which we are looking for.  
+
+# Memory access with paged Page Table
+
+![paged table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/01bf706d-4fcf-450d-bf48-a2a535489cbe)
+
+Here we have 2 fields in the virtual address. (u) stands for user's virtual space , (s) stands for system's virtual space, (p) is for physical space.
+
+The starting point is virtual address which is in user’s virtual space and it consists of page part, page number and the byte number. The base address will be available in the register User Page Table (UPT). It is not a physical address. Since it is a virtual address in system virtual space. So the starting address plus page offset will give another virtual address in the system space which will again look up on page part and byte part.
+
+The page number indicates that it is a page in the system's virtual space. The base of the System Page Table (SPT) is a physical address. A physical address with a memory access will be obtained by adding the physical address present in the SPT and page number offset. This location will indicate whether there is a page fault or provide a physical page number. The obtained physical page number with the byte number will give the address of user's page table.
+
+We shall obtain a physical page number or a page fault from the user's page table. This physical page number and byte number can be used to obtain another physical address, which is a translated portion of the virtual address. 
+
