@@ -29,12 +29,13 @@ But in multi-cycle design this is not the case, both wants to access the room at
 
 To avoid this conflict they have to buy or build a new room.
 
-Technical Example:
+**Technical Example:**
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/182585fe-f486-49ec-b9c6-fbad204035ab)
 
+                                   Can't read same memory twice in the same clock cycle
 
-Same in case of hardware:
+In case of hardware:
 
 * There are separate Data memory and Instruction memory
 * Adders to increment PC or to add offset to PC are separate from the main ALU 
