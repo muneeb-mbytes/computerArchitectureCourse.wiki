@@ -35,7 +35,11 @@ To avoid this conflict they have to buy or build a new room.
 
                                    Can't read same memory twice in the same clock cycle
 
-In case of hardware:
+To solve this hazard,
 
-* There are separate Data memory and Instruction memory
-* Adders to increment PC or to add offset to PC are separate from the main ALU 
+* We "stall" the pipeline until the resource is freed
+  * "Stall" is commonly called as a "bubble"
+  * Bubble (NOP - NO OPERATION) floats through the pipeline taking place, but carry no useful work
+* Adding more hardware 
+  * There are separate Data memory and Instruction memory
+  * Adders to increment PC or to add offset to PC are separate from the main ALU 
