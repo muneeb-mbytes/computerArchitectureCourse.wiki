@@ -6,8 +6,11 @@ There are circumstances, known as hazards, that obstruct the execution of the su
 
 * **Structural Hazard**
   * Resource conflicts when the hardware cannot support all possible combination of instructions simultaneously
+  * [Structural hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Structural-Hazard)
 * **Data Hazard**
   * An instruction depends on the results of a previous instruction
+  * [Data Hazard]()
 * **Control Hazard**
   * Instructions that change the PC (Program Counter)
+  * [Control Hazard]()
 
