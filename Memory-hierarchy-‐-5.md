@@ -22,5 +22,26 @@ The page number indicates that it is a page in the system's virtual space. The b
 We shall obtain a physical page number or a page fault from the user's page table. This physical page number and byte number can be used to obtain another physical address, which is a translated portion of the virtual address. 
 
 
-![Untitled-2024-02-08-1902](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/e1ab7eff-dba5-4f90-b0b1-d68121f59fd3)
+![Untitled-2024-02-08-1902](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/c04ef189-5164-48c4-815e-6fc50df4bfa6)
+
+
+# Translation Lookaside Buffer (TLB)
+
+The page table is large and is usually located in physical memory. If a processor executes load or store instruction, the system requires two access of the main memory :
+* one for translation (page table read)
+* another to access data (after translation)
+These accesses eventually degrade the memory performance in half, unless we get clever way to access the memory. 
+
+**Translation Lookaside Buffer** (TLB) is a small cache of most recent translations, and reduces the number of memory accesses for most loads\stores from 2 to 1. 
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/79c34766-adc1-4e1b-b087-2362845e629f)
+
+The above figure shows Paging Hardware with TLB 
+
+The CPU only looks at the virtual address which consists of VPN (Virtual Page Number) and PO (Page Offset). If the corresponding PPN (Physical Page Number) is already in Translation look-aside buffers, the system will get TLB hit. VPN is directly translated into PPN using TLB located within the CPU. In this case, only one memory access is required. 
+
+If the page number is not in the TLB (TLB miss), the system searches the page table which is located in the main memory. After getting PPN in the main memory, it can translate VPN into PPN, and then access the data located in the memory. In this case, two memory accesses are required.
+
+When we run multiple processes (programs) at once, each process has its own page table. Each process can use entire virtual address space. A process can only access physical pages mapped in its own page table.
+
 
