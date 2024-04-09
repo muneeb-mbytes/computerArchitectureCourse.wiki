@@ -44,4 +44,7 @@ If the page number is not in the TLB (TLB miss), the system searches the page ta
 
 When we run multiple processes (programs) at once, each process has its own page table. Each process can use entire virtual address space. A process can only access physical pages mapped in its own page table.
 
+# Overall operation
+
+![overall operation](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/b3f99b19-2686-4351-93d2-f35fc1ff20fb)
 
