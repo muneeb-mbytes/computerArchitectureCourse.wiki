@@ -21,3 +21,6 @@ The page number indicates that it is a page in the system's virtual space. The b
 
 We shall obtain a physical page number or a page fault from the user's page table. This physical page number and byte number can be used to obtain another physical address, which is a translated portion of the virtual address. 
 
+
+![Untitled-2024-02-08-1902](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/e1ab7eff-dba5-4f90-b0b1-d68121f59fd3)
+
