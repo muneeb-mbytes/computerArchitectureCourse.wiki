@@ -12,5 +12,5 @@ There are circumstances, known as hazards, that obstruct the execution of the su
   * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Data-Hazards)
 * **Control Hazard**
   * Instructions that change the PC (Program Counter)
-  * [Control Hazard]()
+  * [Control Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Control-Hazard)
 
