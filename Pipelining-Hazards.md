@@ -9,7 +9,7 @@ There are circumstances, known as hazards, that obstruct the execution of the su
   * [Structural hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Structural-Hazard)
 * **Data Hazard**
   * An instruction depends on the results of a previous instruction
-  * [Data Hazard]()
+  * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Data-Hazards)
 * **Control Hazard**
   * Instructions that change the PC (Program Counter)
   * [Control Hazard]()
