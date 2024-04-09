@@ -1,4 +1,5 @@
-What are Hazards?
+### What are Hazards? 
+<p align=center> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/103250421/d82eedc3-fa1f-4211-8057-6a924b465a49" width=10% height=10%>
 
 There are circumstances, known as hazards, that obstruct the execution of the subsequent instruction in the instruction sequence during its allotted cycle.
 
