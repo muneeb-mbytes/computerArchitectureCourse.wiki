@@ -1,6 +1,6 @@
 # Memory access with 2 level Page Table
 
-![2 level page table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/b00239a8-ac11-4801-8c39-f5fa3c5f1640)
+![2 level page table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/d6ad174d-c905-4e18-8f0f-05791e045504)
 
 The segment register contains the address of starting point of the segment table and this tells which particular entry you want in that table. By adding with the appropriate weight age will leads you to the location of segment table which you want to refer to. We are assuming that segment table would be in the physical memory, it is comparatively much smaller. 
 
@@ -11,7 +11,7 @@ Let's imagine we have some i th page table. In this case, We could identify a pa
 
 # Memory access with paged Page Table
 
-![paged table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/01bf706d-4fcf-450d-bf48-a2a535489cbe)
+![paged table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/24e6afc8-58d8-4a0a-af58-3248f773f1c2)
 
 Here we have 2 fields in the virtual address. (u) stands for user's virtual space , (s) stands for system's virtual space, (p) is for physical space.
 
@@ -46,5 +46,5 @@ When we run multiple processes (programs) at once, each process has its own page
 
 # Overall operation
 
-![overall operation](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/b3f99b19-2686-4351-93d2-f35fc1ff20fb)
+![overall operation](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/86252fdf-cdfc-44c2-8bb7-fde1b918b1ea)
 
