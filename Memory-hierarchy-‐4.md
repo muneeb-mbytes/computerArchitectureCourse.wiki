@@ -34,11 +34,123 @@ Consider a virtual address with 32 bits, which can be divided into a page offset
 
 
 
-
-
-
-
-
 ![page_table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/9e220469-9f06-43c7-9653-59d6bf0d20cd)
+
+### PAGE TABLE:
+The page table is a lookup table used to map virtual addresses to physical addresses in virtual memory systems. It's typically implemented as an array or table, with each entry corresponding to a virtual page. Page tables allow for efficient memory management by enabling the system to handle larger address spaces than physical memory sizes while maintaining fast access times.
+
+**Lookup Process**
+
+![_Mapping_page_table drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/b3c8797b-114a-43a6-a3f1-6cf56a92f89b)
+
+
+1. When a memory access occurs, the system extracts the virtual page number from the virtual address.
+2. It then uses the virtual page number to index the page table, retrieving the corresponding page table entry.
+3. The page table entry contains the physical page number and a valid bit(0 or 1).
+4. If the valid bit is set(1), the physical page number is used to form the physical address. If not(0), it triggers a page fault.
+
+**PAGE FAULT HANDLING**
+1. If the valid bit is not set in the page table entry, indicating the page is not in physical memory, a page fault occurs.
+2. First of all the current process which had made this request is suspended.
+2. The operating system then fetches the required page from disk into physical memory.
+3. Meanwhile the disk is ready, several milliseconds are going to elapse and can execute thousands and thousands of instructions so control is transferred to another
+process which is waiting for execution.
+4. Once fetched, the page table is updated with the new physical page number, and the instruction is re-executed.
+
+**COMPARISON WITH CACHE**
+|Cache|Page table|
+|-----|--------|
+|Directly access cache blocks based on index bits without consulting a lookup table initially.|Requires a lookup process through the page table to translate virtual addresses to physical addresses before accessing physical memory.||-----|--------|
+|Can be direct-mapped or fully associative, with fixed or flexible mappings of memory blocks to cache lines.|Each virtual page has a one-to-one mapping with a physical page, eliminating the need for tag comparisons.||-----|--------|
+|Number of entries equals the number of cache blocks.|Number of entries equals the number of virtual pages in the address space.||-----|--------|
+|Direct-mapped caches offer faster access but may suffer from higher cache misses compared to fully associative caches.|Adds an extra step in memory access but facilitates efficient management of larger address spaces in virtual memory systems.|
+
+**HOW BIG IS THE PAGE TABLE? **
+add address translation dia
+
+Suppose the virtual address is 32 bits, page size is 4 kilobytes and each page table entry is 4 bytes.
+
+Virtual address: 32 bits
+
+Page size: 4 kilobytes (or 2^12 bytes)
+
+Page table entry size: 4 bytes
+
+Page table entry structure: Valid bit + Physical page number + Additional information 
+
+**Calculating Number of Page Table Entries**
+
+
+Number of virtual pages = Total virtual memory size / Page size
+ 
+                        = 2^32 / 2^12 
+
+                        = 2^20
+
+Each virtual page corresponds to one entry in the page table.
+
+**Size of Page Table**
+
+
+Size of the page table = Number of page table entries × Size of each entry
+
+                       = 2^20 entries × 4 bytes per entry 
+
+                       = 2^20 × 4 bytes
+
+                       = 4 megabytes.
+
+
+Now there are hundreds and thousands of processes each one has to consider and they are allocated with same amount of virtual space. Trying to stuff it with several hundreds of page tables will simply leave no space for other useful things.
+
+### HANDLING LARGE PAGE TABLES:
+1. BOUND THE PAGE TABLE SIZE:
+* To efficiently manage memory usage and accommodate the dynamic needs of programs, a technique called "bound the page table size" can be employed.
+* Dynamic Memory Allocation: Instead of allocating a fixed amount of virtual memory space to each program, the system dynamically adjusts the size of the virtual memory space based on the actual memory requirements of the program.
+
+* Register for Bound Tracking: A register is used to keep track of the upper bound of the program's virtual memory space. This bound can be adjusted dynamically as the program's memory requirements change.
+
+* Reduced Page Table Size: By adjusting the virtual memory size, the size of the page table is also reduced accordingly. This ensures that only the necessary portion of the page table is allocated, reducing memory overhead.
+
+* Independent Growth of Stack and Heap: Programs typically have two dynamically growing areas: the stack and the heap. By allowing these areas to grow independently in opposite directions, memory usage can be optimized.
+
+2. EXPLOIT SPARSENESS
+* The inverted page table approach efficiently manages sparse virtual memory systems by using associative memory structures. 
+* It reduces memory overhead by storing entries only for pages present in physical memory, organized based on physical page numbers.
+* Hashing techniques are applied to quickly retrieve physical page numbers corresponding to virtual page numbers, resembling a cache-like organization. 
+
+This approach optimizes memory usage and enhances performance in virtual memory management.
+
+3. USE MULTIPLE LEVELS [TWO LEVEL]
+
+In the context of managing virtual memory efficiently, a common technique is to use either a two-level page table or paging the page table. 
+
+**Segmented Virtual Memory**
+* The virtual address space is organized into segments, which are larger chunks of memory.
+* Each segment is further divided into smaller units called pages.
+
+**Page Tables for Segments**
+* Instead of having a single page table for the entire virtual address space, one page table is allocated for each segment.
+* This allows for flexibility in memory management, as only the relevant page tables need to be kept in the main memory at any given time.
+
+**Segment Table Management**
+* A segment table is used to keep track of the location of page tables.
+* It indicates which page tables are currently in main memory and which are stored on disk.
+* By tracking only the active page tables, memory usage is optimized.
+
+### TWO LEVEL PAGE TABLE STRUCTURE
+
+![2 level page table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/e0115388-d2f4-4494-8350-da89be992ead)
+
+Each segment of memory has its own page table, labeled from 0 to n-1. These smaller page tables are more manageable and require less memory than a single large page table. Additionally, not all of these page tables need to reside in main memory at the same time, allowing for better memory utilization.
+
+To access a specific page table, the system first consults a segment table. This table contains entries pointing to the starting addresses of the page tables for each segment. When a virtual address is provided, it is divided into three parts: the segment number, the page number within the segment, and the byte number within the page.
+
+By using the segment number extracted from the virtual address, the system can efficiently locate the corresponding entry in the segment table. This entry then provides the starting address of the page table for the specific segment. This segmented approach to page table management enhances memory efficiency and allows for more flexible memory allocation.
+
+Using the page number from the virtual address, it indexes into the page table to retrieve the physical address or page number. If the page table is in physical memory, this two-step process efficiently locates the desired entry. However, if the page table is not in memory, a page fault occurs, necessitating the table's retrieval into memory. 
+
+The segment table's starting address is often stored in a register for quick access. Page faults can happen at either the page table or specific page level, prompting the system to load necessary data into memory before continuing the memory access operation.
+
 
 
