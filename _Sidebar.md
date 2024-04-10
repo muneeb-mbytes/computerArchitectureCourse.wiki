@@ -70,17 +70,21 @@
 
 * [12. Processor-Design-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905)
 
-* [13. Pipelined Processor-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining)
+* [13. Processor-Design-6]()
 
-* [14. Pipelined Processor-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
+* [14. Processor-Design-7](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design%E2%80%907)
+
+* [15. Pipelined Processor-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining)
+
+* [16. Pipelined Processor-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
   * [Hazards in pipelining](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Pipelining-Hazards)
   * [Structural Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Structural-Hazard)
   * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Data-Hazards)
   * [Control Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Control-Hazard)
 
-* [15. Memory Hierarchy-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-Hierarchy)
+* [17. Memory Hierarchy-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-Hierarchy)
 
-* [16. Memory Hierarchy-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/cache-memory)
+* [18. Memory Hierarchy-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/cache-memory)
 
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
