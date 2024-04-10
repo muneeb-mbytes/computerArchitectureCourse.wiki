@@ -78,6 +78,10 @@
   * [Data Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Data-Hazards)
   * [Control Hazard](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Control-Hazard)
 
+* [15. Memory Hierarchy-1](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-Hierarchy)
+
+* [16. Memory Hierarchy-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/cache-memory)
+
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
   * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
