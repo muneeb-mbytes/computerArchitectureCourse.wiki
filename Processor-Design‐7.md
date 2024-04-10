@@ -103,3 +103,46 @@ Cause register provides essential information about the type of exception or int
 * Operating system developers must carefully define responses to various events, including exceptions and interrupts.
 
 * These responses are critical for maintaining system stability, handling errors, and ensuring proper operation of the system.
+
+## NESTED INTERRUPTS
+
+![nested_intr drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/936c0a37-f9a8-4f45-b873-dfdbd1e0a47a)
+
+* When there are multiple sources of exceptions there are chances of rise of complications.
+* If one exception is serving, then after some time the other exception occurs which is an interrupt, then after some time of 2 nd exception serving 3 rd exception occurs, again an interrupt. 
+* These are usually called nesting of interrupts or nesting of exceptions which can complicate the issues.
+* Here first 3rd exception completes, then the 2nd exception and then comes back to the original exception it is started with.
+
+## CHECKING FOR EXCEPTIONS
+
+![exceptions drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/105665434/d2ea43d1-6219-4de0-af66-34199eed17ef)
+
+Let's discuss about the two exceptions mentioned in the diagram.
+1. undefined instruction and
+2. exception resulting from overflow.
+   
+The instruction cycle decodes, executes and writes back so these are the four-cycle instructions it goes through. 
+
+> Here getting values from the register file is considered as "execute cycle(EX)" and writing back the result into the register file is "write back cycle(WB)."
+
+* In cycle "D", it indicates whether the opcode is the same as you catered or not and cycle "EX" indicates whether overflow has occurred.
+
+
+### CHANGES REQUIRED IN DATAPATH:
+
+1. First thing is Interrupt/Exception Handling: When an interrupt or exception occurs, the processor saves the current execution context (such as program counter, register values, etc.) on the stack or in dedicated registers. It then jumps to a predefined exception handler routine specified by the interrupt or exception vector.
+
+``(If PC value is stored in "ra" there is a chance of happening that this exception may occur at a point where it interupts interfering with normal procedure cause)``
+    
+
+In some processors there are the call instruction that directly saves the program counter on stack unlike MIPS.
+
+
+2. Second thing is what is called a cause register which will generally record the cause of exception. In this case there are two possible exceptions so it could be one bit register only but in general in real cases there are many causes of exception and the registers are bigger. So often it may be a full-fledged 32-bit register.
+
+``Value 0 in this would mean undefined instruction exception and 1 would mean arithmetic overflow exception``
+
+
+3. Third, it has to be known that to which address is the control is transferred. In case of vector interrupt it has an array of such addresses and control is transferred to one of those depending upon cause of exception. 
+
+So these addresses could be typically uniformly placed, say they are spaced by sixteen words that may not necessarily be able to accommodate each routine within sixteen words and one can write some initial code and then branch off to some other place.
