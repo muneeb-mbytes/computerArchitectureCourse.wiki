@@ -48,3 +48,14 @@ When we run multiple processes (programs) at once, each process has its own page
 
 ![overall operation](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/86252fdf-cdfc-44c2-8bb7-fde1b918b1ea)
 
+There is a page table (PT), cache, and TLB in the overall operation. 
+
+First thing which we wanted to do is a TLB access. TLB access is basically a shortcut to do in page table access.
+
+* If the TLB access is successful, it will proceed to cache.
+
+    * There will be another hit or miss in the cache level following a successful TLB access. If it is successful, we will retrieve the data directly from the cache and send it to the CPU. so there is absolutely no access to physical memory. 
+    * If there is a miss at the cache access, then it will access the physical memory.
+* If the TLB access is a failure, it will proceed to page table access.
+    * There will be another hit or miss in the page table. If it is successful, then will get a  physical address to make an access to cache.
+    * If there is a miss at the page table, then will get a page fault. 
