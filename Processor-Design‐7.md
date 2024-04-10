@@ -29,7 +29,8 @@ An example of an unintentional exception could be a program encountering a divid
 
 Handling exceptions in programming means dealing with unexpected problems that might happen while the program is running. This includes recognizing when something goes wrong, figuring out what went wrong, and then deciding what to do about it. It's like having a backup plan for when things don't go as expected, so the program can recover gracefully and keep running smoothly
 
-
+# Exception VS Interrupt
+yet to be completed
 
 # New control states
 
