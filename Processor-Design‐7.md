@@ -45,6 +45,24 @@ Some programmer may choose to continue with the remaining calculations, while ot
 
 * **Undefined instruction** -  Suppose there is 6-bit opcode, which means there's 2^6=64 possible patterns of opcode. It's possible that not all patterns are defined within the instruction set architecture. Encountering an instruction with an undefined opcode during program execution raises questions about how the hardware should respond. Even with a limited instruction set, such as the nine instructions previously discussed, there remain many undefined opcodes. As a result, the hardware must be prepared to handle such occurrences by responding in a meaningful manner to execute any unexpected instruction encountered in the code. This situation is unintentional, internal, and occurs synchronously. 
 
+* **Hardware Malfunction:** -A hardware malfunction occurs when something goes wrong within the hardware. The hardware is equipped with self-testing logic capable of detecting faults. When a fault is detected, it signals that there is a malfunction in the hardware. This event can occur asynchronously, meaning it may not be synchronized with the instruction being executed. It can originate from both internal components of the processor and external hardware. Whether it's an internal or external issue, the processor receives a signal indicating that something has gone wrong.
+
+* **Memory Access Exception:** -A memory access exception occurs when an instruction generates an address that exceeds the physical memory available in a hardware system. Despite having addressing capability for 2^32 or 4 GB of memory space, the hardware may not be fully populated with memory. In such cases, if an instruction tries to access memory beyond the physical memory's capacity, a memory access exception is triggered.
+
+Additionally, in a multitasking environment where multiple programs are running simultaneously, the operating system allocates specific memory areas to each program. Each program is expected to access memory within its allocated area. If a program attempts to access memory beyond its designated area, it results in a memory access exception. These exceptions serve as safeguards to ensure the proper functioning and integrity of the system's memory management.
+
+* **Alignment Error:** -Memory addresses are typically byte addresses, while memory is organized word-wise. A word may start at an address that is a multiple of 4, or it may not. When the addresses of words are multiples of 4, the logical and physical words are aligned. However, if they are not aligned, a logical word may span two physical words, with some bytes in one word and some in the next.
+
+Certain processors may offer the option to disallow unaligned memory access due to the performance penalty associated with it. In such cases, a check is performed to determine whether the access to be made is aligned or not. If unaligned accesses are prevented and an attempt is made to access unaligned memory, it is flagged as an error. This type of error is related to memory access and helps maintain system stability and efficiency.
+
+* **Timeouts** -Timeouts can occur, especially concerning input/output (I/O) devices.
+
+### Intentional exception 
+
+* **Invoke OS Function:** -Invoking an operating system function involves creating a situation similar to an exception within a user program. When this occurs, control is transferred to the operating system, which provides the necessary service before returning control to the user program. This mechanism is essential because the operating system can execute privileged instructions and has access to resources that user programs do not. Unlike regular jump or branch instructions, which cannot target addresses within the operating system's area, invoking an OS function follows a controlled path. It ensures that access to the operating system remains regulated and prevents unpredictable actions. Think of it as being guided through a restricted area, where you are escorted, shown around, and then safely returned. This intentional event involves special instructions that are treated similarly to exceptions, leading to control being transferred to a specific area within the OS for service provision.
+
+
+
 # New control states
 
 ![new control state](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/888952c5-b87c-4c1c-92f0-f8a304b299ca)
