@@ -35,6 +35,8 @@ yet to be completed
 # Examples of exceptions
 ![exception_example](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/1f5cf234-e656-4ef1-a52e-53a3f88adbac)
 
+### Unintentional exception 
+
 * **Access to Privileged Instructions:** Instructions are often divided into two types: privileged and general. Privileged instructions are special instructions reserved for the operating system's use. They are used for overall resource management. User programs can't run privileged instructions, and hardware checks prevent them from doing so. If a user program tries to run a privileged instruction, it's not allowed to execute.
 
 * **Overflow/Underflow Instruction** - The occurrence of underflow or overflow conditions during arithmetic operations is unintentional, resulting from the result of an operation exceeding the prescribed limits of a certain word size. Without prior checks, the result may exceed the expected range. When faced with such a situation, the response depends on the programmer's intention. 
