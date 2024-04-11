@@ -61,7 +61,19 @@ Certain processors may offer the option to disallow unaligned memory access due 
 
 * **Invoke OS Function:** -Invoking an operating system function involves creating a situation similar to an exception within a user program. When this occurs, control is transferred to the operating system, which provides the necessary service before returning control to the user program. This mechanism is essential because the operating system can execute privileged instructions and has access to resources that user programs do not. Unlike regular jump or branch instructions, which cannot target addresses within the operating system's area, invoking an OS function follows a controlled path. It ensures that access to the operating system remains regulated and prevents unpredictable actions. Think of it as being guided through a restricted area, where you are escorted, shown around, and then safely returned. This intentional event involves special instructions that are treated similarly to exceptions, leading to control being transferred to a specific area within the OS for service provision.
 
+* **Trace/Debug:** -Tracing and debugging in processors often involve hardware debugging facilities that allow running instructions step by step, typically executing one instruction at a time. One common method involves generating an exception after each instruction, directing control to a special handler. In this handler, the user can interact with the debugger, inspecting memory contents, register values, and other relevant information. Once the user wishes to resume program execution, they return to execute the next instruction, triggering another exception, and thus continuing the debugging process. This iterative approach ensures that only one instruction is executed within the user program before control is returned to the exception handler, facilitating effective debugging.
 
+# How exceptions are handled
+
+![Exceptions](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/bf887b93-eada-4bd0-8979-2d3aeebe178a)
+
+To understand the general approach to handling exceptions, let's visualize a timeline horizontally, representing the sequence of instructions being executed. In the first block, normal program execution is depicted. At the end of this block(in first line), an event or exception is identified. The response to this exception can take different paths.
+
+In the second block(in second line), control is transferred to another activity, represented in green, which addresses the exception. This activity could involve interrupting and halting the processor temporarily. Alternatively, after handling the exception, the program can resume its previous operation.
+
+In the third line(in figure) , various choices exist depending on the type of exception encountered. For interrupt and resume exceptions, two main alternatives are considered. The first is a vectored interrupt, where control transfer is accompanied by identifying the cause of the exception and directing control to specific addresses dedicated to handling different types of exceptions. Each address hosts a piece of code known as an interrupt service routine or handler, responsible for taking appropriate action based on the exception.
+
+The second alternative, depicted in the fourth line(in figure), involves non-vectored interrupt handling. Here, control is transferred to a specific address regardless of the exception's cause. Following this, a few instructions are executed to determine the exception's cause, followed by branching off to the appropriate handler. While the vectored approach is faster since it directly links the next address to the exception's cause, the non-vectored approach requires additional time to identify the cause before proceeding, albeit with fewer hardware requirements.
 
 # New control states
 
