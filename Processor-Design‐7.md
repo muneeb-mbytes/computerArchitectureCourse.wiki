@@ -32,6 +32,19 @@ Handling exceptions in programming means dealing with unexpected problems that m
 # Exception VS Interrupt
 yet to be completed
 
+# Examples of exceptions
+![exception_example](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126596915/1f5cf234-e656-4ef1-a52e-53a3f88adbac)
+
+* **Access to Privileged Instructions:** Instructions are often divided into two types: privileged and general. Privileged instructions are special instructions reserved for the operating system's use. They are used for overall resource management. User programs can't run privileged instructions, and hardware checks prevent them from doing so. If a user program tries to run a privileged instruction, it's not allowed to execute.
+
+* **Overflow/Underflow Instruction** - The occurrence of underflow or overflow conditions during arithmetic operations is unintentional, resulting from the result of an operation exceeding the prescribed limits of a certain word size. Without prior checks, the result may exceed the expected range. When faced with such a situation, the response depends on the programmer's intention. 
+
+What do you do when it happens?
+
+Some programmer may choose to continue with the remaining calculations, while others may perceive it as an unintended error, and abort the execution and stop there. Given its internal and synchronous nature, underflow or overflow is predictable within the program's execution cycle. During an arithmetic instruction, when conducting arithmetic operations within a specific cycle, you would be aware of whether the outcome is as expected or deviates from the anticipated result.
+
+* **Undefined instruction** -  Suppose there is 6-bit opcode, which means there's 2^6=64 possible patterns of opcode. It's possible that not all patterns are defined within the instruction set architecture. Encountering an instruction with an undefined opcode during program execution raises questions about how the hardware should respond. Even with a limited instruction set, such as the nine instructions previously discussed, there remain many undefined opcodes. As a result, the hardware must be prepared to handle such occurrences by responding in a meaningful manner to execute any unexpected instruction encountered in the code. This situation is unintentional, internal, and occurs synchronously. 
+
 # New control states
 
 ![new control state](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/118187955/888952c5-b87c-4c1c-92f0-f8a304b299ca)
