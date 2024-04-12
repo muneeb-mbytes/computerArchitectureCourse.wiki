@@ -70,7 +70,7 @@
 
 * [12. Processor-Design-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905)
 
-* [13. Processor-Design-6]()
+* [13. Processor-Design-6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%906)
 
 * [14. Processor-Design-7](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design%E2%80%907)
 
