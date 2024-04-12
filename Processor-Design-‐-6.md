@@ -1,0 +1,6 @@
+# Implementation of the controller
+The controller can be implemented using either a PLA or a ROM. This page will cover implementation using PLAs. And it takes place in two parts(and hence two PLAs are required):
+## PLA 1. Generation of control signals for datapath
+![PLA1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/c573c711-92ed-4dba-918d-2a62e99d98ad)
+The tables for micro operations are linked to the groups of the same, i.e., [PCgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---pc-group), [MEMgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group), [RFgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group) and [ALUgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#alu-group).
+## PLA 2. Generation of next control state
