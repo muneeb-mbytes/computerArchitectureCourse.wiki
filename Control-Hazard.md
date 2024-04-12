@@ -15,7 +15,10 @@ If not, then the next  instruction is executed.
 
 Considering the false condition in the given instruction:
 
-![Control HAZARDS Normal drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/4680f687-2c0d-46df-a391-d5bc8682ea24)
+
+
+![Control HAZARDS 11 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/39a2e20b-c143-4fa9-9e41-314d5e55bf14)
+
 
 
 
@@ -23,7 +26,10 @@ Considering the false condition in the given instruction:
 There will be parallel execution, thus if the register contents are not equal, the next instruction is performed, and there is no risk of a flush, resulting in no control hazards.
 
 Now Considering the true Condition for the above case.
-![Control HAZARDS 11 drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/39a2e20b-c143-4fa9-9e41-314d5e55bf14)
+
+
+![Control HAZARDS Normal drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/4680f687-2c0d-46df-a391-d5bc8682ea24)
+
 
 
 
