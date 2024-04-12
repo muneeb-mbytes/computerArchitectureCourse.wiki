@@ -3,7 +3,11 @@
 Control hazards refer to delays in instruction execution caused by the pipeline structure of a processor encountering branches or other control flow instructions whose outcomes are not immediately known. These hazards occur because the decision on which instruction to execute next depends on the outcome of the control instruction, which is typically resolved in a later pipeline stage. Control hazards can lead to pipeline stalls or bubbles where the processor waits for the control instruction's outcome before proceeding with the correct sequence of instructions.
 
 Let's look at an example from the Branch If Equal instruction.
+
+
 ![code drawio](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/116264695/f17325e6-fe69-4659-b31c-6037bbadae81)
+
+
 
 
 The instruction "beq" means to compare the values of two registers $t1 and $t2; if the values in both registers are equal, it jumps to the instruction with the label L. 
