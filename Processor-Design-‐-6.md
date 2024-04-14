@@ -49,4 +49,11 @@ We connect the two PLAs and use a 4-bit state register to hold the control state
 ![PLA Controller](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/3a847f70-7587-483e-9cc1-c4388dc96ade)
 
 # ROM: A suitable alternative to PLA?
-A ROM is a general purpose component that can take n inputs (corresponding to $2^n$ rows) as an address to generate m outputs.
+
+## Size of a ROM
+A ROM(Read Only Memory) is a general purpose component that can take n inputs (corresponding to $2^n$ rows) as an address to generate m outputs.
+![ROM truth table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/ab3e7ad0-7c7a-41a5-91cb-bae028e184ea)<br>
+**The number of words a ROM can hold is $2^n$.**
+
+![PLA Size](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/9affeadc-0638-4365-8f86-347608b1f280)<br>
+**The number of terms a PLA can hold is k(in the form of a compact truth table).**
