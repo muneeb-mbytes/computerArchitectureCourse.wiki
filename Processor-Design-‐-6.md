@@ -103,3 +103,20 @@ In reference to the first diagram on this page, there are 2 instances where bran
 The output to the micro PC is either PC+1, reset, dispatch 1 or dispatch 2. The dispatches generate the necessary address when branching takes place.
 
 # Microprogram
+Take the example of the following micro program:
+
+first: fetch, PCinc, seq, rs2A, rt2B, Paddr, dispatch1
+1a: arith, seq, res2rd, reset
+1b: Maddr, dispatch2
+2a: m_wr, reset
+2b: m_rd, seq, mem2rt, reset
+1c: branch, reset
+1d: jump, reset
+
+The first instruction is universal. the 1 in 1a is the dispatch number, and a in 1a is the branch. Micro programs are written in symbolic form. Micro assemblers can translate this into contents that will go into the control store of the micro program memory. There are 2 styles in which micro programs can be written:
+## Horizontal microprogramming
+The previously written micro program follows this style. In this style, micro operations can be performed concurrently within the same instructions. It generally performs better but at the cost of minimal encoding.
+## Vertical microprogramming
+This style of programming supports lower concurrency of micro operations and has lower memory requirements(maximal encoding) but at the cost of performance.
+# Microcode: Trade-offs
+Microcode in general is easier to design and write. Implementation requires an off-chip ROM. It is easier to change the values since they are in memory and it can emulate other architectures and make use of internal registers. But the disadvantage is that since the ROM will be off-chip, it will be slower.
