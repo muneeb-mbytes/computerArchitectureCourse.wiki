@@ -48,4 +48,5 @@ From the above table we can infer that for cs0 regardless of the instruction gro
 We connect the two PLAs and use a 4-bit state register to hold the control state value and change values every clock cycle. The state register contains the present control state and drives both the PLAs.
 ![PLA Controller](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/3a847f70-7587-483e-9cc1-c4388dc96ade)
 
-
+# ROM: A suitable alternative to PLA?
+A ROM is a general purpose component that can take n inputs (corresponding to $2^n$ rows) as an address to generate m outputs.
