@@ -44,4 +44,8 @@ The below table describes the next state given the present state and instruction
 | cs9 | x       | cs0 |
 
 From the above table we can infer that for cs0 regardless of the instruction group, the next state must be cs1. After cs1 the next state depends on the instruction group. The first two columns will serve as inputs to PLA2 to generate the required next state.
-![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/d917f931-3686-4a21-8120-be7836cdbcf1)
+![PLA2](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/d917f931-3686-4a21-8120-be7836cdbcf1)<br>
+We connect the two PLAs and use a 4-bit state register to hold the control state value and change values every clock cycle. The state register contains the present control state and drives both the PLAs.
+![PLA Controller](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/3a847f70-7587-483e-9cc1-c4388dc96ade)
+
+
