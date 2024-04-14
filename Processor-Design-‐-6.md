@@ -1,6 +1,47 @@
 # Implementation of the controller
 The controller can be implemented using either a PLA or a ROM. Implementation via PLA takes place in two parts:
 ## PLA 1. Generation of control signals for datapath
-![PLA1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/c573c711-92ed-4dba-918d-2a62e99d98ad)
-The tables for micro operations are linked to the groups of the same, i.e., [PCgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---pc-group), [MEMgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group), [RFgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group) and [ALUgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#alu-group).
+The tables for micro operations are linked to the groups of the same, i.e., [PCgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---pc-group), [MEMgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group), [RFgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#multicycle-operations-and-control-signals---mem-group) and [ALUgrp](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Processor-Design-%E2%80%905#alu-group). There are a total of 10 control states required(cs0 to cs9) for all the necessary micro operations given in the below transition diagram:<br>
+![cs transition diagram](https://private-user-images.githubusercontent.com/109354926/315327708-862f56bd-0720-4c85-ae6b-c3dfc0e16191.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTMxMDEyMTcsIm5iZiI6MTcxMzEwMDkxNywicGF0aCI6Ii8xMDkzNTQ5MjYvMzE1MzI3NzA4LTg2MmY1NmJkLTA3MjAtNGM4NS1hZTZiLWMzZGZjMGUxNjE5MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQxNFQxMzIxNTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05M2M5NjQ1NDhjOTA3MGE3OGYxMzRhYWJmMTNjYWVhMzM0ZTA0NmQxMWNkODk5NjQ4NjJkZDUzMDBiM2JiM2ExJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.Au9tmNEAzU5BXgbe4Dci2EWtTp9q8HUZYXex2abfBqU)<br>
+The below table shows the relationship between control states and control signals:<br>
+![cs table](https://private-user-images.githubusercontent.com/126649753/315347389-09934994-1053-4418-b677-9db48db6288f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTMxMDEyMTcsIm5iZiI6MTcxMzEwMDkxNywicGF0aCI6Ii8xMjY2NDk3NTMvMzE1MzQ3Mzg5LTA5OTM0OTk0LTEwNTMtNDQxOC1iNjc3LTlkYjQ4ZGI2Mjg4Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQxNFQxMzIxNTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMmM4ZDEyYjNkMTBkNGYzZjUwY2UyNTkxYTRjMDBkNGQwMTQyZDU2YmFjZWIwZTNmMmVmZTkwMzllY2FjMDFiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.wtNCRUzSDSMahAV6drQJvBP6l0mBmbNWl7mf5W3P80A)
+<br>**To represent 10 control states, 4 bits are required, and hence the input to PLA1 is 4 bit.**
+![PLA1](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/c573c711-92ed-4dba-918d-2a62e99d98ad)<br>
+The output signals are grouped, 4, 4, 5 and 6 for PCgrp, Memgrp, RFgrp and ALUgrp respectively for their respective micro operations.
+
 ## PLA 2. Generation of next control state
+The below table describes the next state given the present state and instruction groups:
+|     | R-class | sw  | lw  | beq | j   |
+| --- | ------- | --- | --- | --- | --- |
+| cs0 | cs1     | cs1 | cs1 | cs1 | cs1 |
+| cs1 | cs2     | cs4 | cs4 | cs8 | cs9 |
+| cs2 | cs3     | x   | x   | x   | x   |
+| cs3 | cs0     | x   | x   | x   | x   |
+| cs4 | x       | cs5 | cs6 | x   | x   |
+| cs5 | x       | cs0 | x   | x   | x   |
+| cs6 | x       | x   | cs7 | x   | x   |
+| cs7 | x       | x   | cs0 | x   | x   |
+| cs8 | x       | x   | x   | cs0 | x   |
+| cs9 | x       | x   | x   | x   | cs0 |
+
+**Note:** _X represents don't cares._
+<br>We can have a more compact representation of the above table where we can represent this as a 1D table instead of a 2D one by listing input combinations vertically.
+| Present state | Instruction group | Next State |
+| --- | ------- | --- |
+| cs0 | x       | cs1 |
+| cs1 | R-class | cs2 |
+| cs1 | sw/lw   | cs4 |
+| cs1 | beq     | cs8 |
+| cs1 | j       | cs9 |
+| cs2 | x       | cs3 |
+| cs3 | x       | cs0 |
+| cs4 | sw      | cs5 |
+| cs4 | lw      | cs6 |
+| cs5 | x       | cs0 |
+| cs6 | x       | cs7 |
+| cs7 | x       | cs0 |
+| cs8 | x       | cs0 |
+| cs9 | x       | cs0 |
+
+From the above table we can infer that for cs0 regardless of the instruction group, the next state must be cs1. After cs1 the next state depends on the instruction group. The first two columns will serve as inputs to PLA2 to generate the required next state.
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/d917f931-3686-4a21-8120-be7836cdbcf1)
