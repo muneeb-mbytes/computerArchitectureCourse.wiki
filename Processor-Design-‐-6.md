@@ -48,12 +48,48 @@ From the above table we can infer that for cs0 regardless of the instruction gro
 We connect the two PLAs and use a 4-bit state register to hold the control state value and change values every clock cycle. The state register contains the present control state and drives both the PLAs.
 ![PLA Controller](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/3a847f70-7587-483e-9cc1-c4388dc96ade)
 
-# ROM: A suitable alternative to PLA?
+## ROM: A suitable alternative to PLA?
 
-## Size of a ROM
-A ROM(Read Only Memory) is a general purpose component that can take n inputs (corresponding to $2^n$ rows) as an address to generate m outputs.
+### Size of a ROM
+A ROM(Read Only Memory) is a general purpose component that can take n inputs (corresponding to $2^n$ rows) as an address to generate m outputs. **The number of words a ROM can hold is $2^n$.** This is because a ROM holds all possible minterms.
 ![ROM truth table](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/ab3e7ad0-7c7a-41a5-91cb-bae028e184ea)<br>
-**The number of words a ROM can hold is $2^n$.**
 
+### Size of a PLA
+**The number of terms a PLA can hold is k(in the form of a compact truth table).** This is because a PLA holds only the required number of minterms to form a canonical representation of the required logical function.
 ![PLA Size](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/9affeadc-0638-4365-8f86-347608b1f280)<br>
-**The number of terms a PLA can hold is k(in the form of a compact truth table).**
+
+### Comparison
+Since PLAs only hold the required number of minterms, they will **always** consume lesser size than a ROM. Take the following example:
+<br>For a PLA:
+| inputs | outputs |
+| ------ | ------- |
+| 0X110X | 1010 |
+
+For a ROM:
+| inputs | outputs |
+| ------ | ------- |
+| 001100 | 1010 |
+| 001101 | 1010 |
+| 011100 | 1010 |
+| 001101 | 1010 |
+
+Control state transitions:
+
+| Present State | Opcode | Next State |
+| ------------- | ----------- | ---------- |
+| 0000          | XXXXXX      | 0001       |
+| 0001          | 000000      | 0010       |
+| 0001          | 10X011      | 0100       |
+| 0001          | 000100      | 1000       |
+| 0010          | 000010      | 1001       |
+| 0011          | XXXXXX      | 0011       |
+| 0100          | XXXXXX      | 0000       |
+| 0100          | 101011      | 0101       |
+| 0101          | 100011      | 0110       |
+| 0110          | XXXXXX      | 0000       |
+| 0111          | XXXXXX      | 0111       |
+| 1000          | XXXXXX      | 0000       |
+| 1001          | XXXXXX      | 0000       |
+| 1001          | XXXXXX      | 0000       |
+
+For a ROM, a total of 10 inputs will be required, 4 for the present state and 6 for opcode. The memory needs to hold $2^10$ words, i.e., 1024 words. Also, for example, to generate next state 0100, two terms must generate the same output, i.e., opcode input 100011 and 101011 should generate 0100. In comparison, A PLA only needs to hold k = 14 terms, which is significantly smaller in comparison. Hence, a PLA would be far more compact in comparison to ROM.
