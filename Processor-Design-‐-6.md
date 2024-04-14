@@ -99,3 +99,7 @@ In this style of design, the controller is considered to be a small computer wit
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/35645988-ff6d-4642-a637-f72f346fe7e3)
 
 In reference to the first diagram on this page, there are 2 instances where branching takes place, cs1 to cs2, cs4, cs8 or cs9 and cs4 to cs5 and cs6. In micro programming, a multi-way branch is called a dispatch. Our instance has 2 dispatches.
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/67193041/dc1c0471-9ae7-49bc-ab09-51d557352d66)<br>
+The output to the micro PC is either PC+1, reset, dispatch 1 or dispatch 2. The dispatches generate the necessary address when branching takes place.
+
+# Microprogram
