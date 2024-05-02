@@ -96,3 +96,4 @@
   * [why write strobe and no read strobe](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Exact-use-of-Write-strobe-and-absence-of-Read-strobe-in-AXI4)
   * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
 
+* [Team Projects](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#team-project--designing-a-simple-riscv-processor)
