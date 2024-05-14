@@ -22,7 +22,7 @@ Welcome to the computerArchitectureCourse wiki!
 | 18 | [Memory Hierarchy-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/cache-memory) | [Lecture 29](https://www.youtube.com/watch?v=6F6NP1lrRpc&list=PL59E5B57A04EAE09C&index=29) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM) 
 | 19 | [Memory Hierarchy-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CACHE-HIT-AND-MISS) |  [Lecture 30](https://www.youtube.com/watch?v=dBeyFiabVIk&list=PL59E5B57A04EAE09C&index=30) | [1328](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM)
 | 20 | [Memory Hierarchy-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-hierarchy-%E2%80%904) |  [Lecture 31](https://www.youtube.com/watch?v=cIlKSD8ptAk&list=PL59E5B57A04EAE09C&index=31) | [819 - 839](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM)
-| 21 | [Memory Hierarchy-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-hierarchy-%E2%80%90-5) |  [Lecture 32](https://www.youtube.com/watch?v=U3SsebOrIKs&list=PL59E5B57A04EAE09C&index=32) | [](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM)
+| 21 | [Memory Hierarchy-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-hierarchy-%E2%80%90-5) |  [Lecture 32](https://www.youtube.com/watch?v=U3SsebOrIKs&list=PL59E5B57A04EAE09C&index=32) | [850](https://youtu.be/wj6HoSvFszU?si=oNpZjFJcubJ2Z4qM)
 
 
 
