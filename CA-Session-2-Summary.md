@@ -32,12 +32,14 @@ as low-level language.
 ### Encryption and Decryption:
 * Abstraction simplifies complex concepts by focusing on essential elements and hiding technical complexities. 
 * **Encoding** changes data into a different format to make it easier to send and use. 
-* **Decoding** changes the encoded data back to its original form so it can be understood and used again. (If we assume 1010 – Z ,1011 – M, 1100 – C ,1101 – Y ,1110 – P ,1111-K
+* **Decoding** changes the encoded data back to its original form so it can be understood and used again. (If we assume 1010 – Z ,1011 – M, 1100 – C ,1101 – Y ,1110 – P ,1111-K)
 
 <p align="center"><img src="https://github.com/kavanachidananda/GIT/assets/126802143/8314e559-1091-4e5d-b205-ad5434939e4b">
 
 ### Instruction Set Architecture:
 <p align="center"><img src="https://github.com/RakshithaRShettigar/HEXACUBE_6/assets/109401667/b5334ea9-24d4-42bb-87db-32c09cbb6ecd" width="40%" height="40%">
+
+Computer architecture gives a blueprint to run programs on hardware by providing ISA (Instruction Set Architecture) it will act as a bridge between hardware and software.
 
 ### Types of ISA : 
 * CISC ->example: -8086 Intel architecture.
