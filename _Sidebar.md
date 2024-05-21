@@ -97,4 +97,5 @@
   * [Power down Techniques](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Power-down-techniques)
 
 * [Team Projects](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#team-project--designing-a-simple-riscv-processor)
-* [Summary]()
+* [Summary](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#batch-9-ca-summaries)
+ *[Session 2]()
