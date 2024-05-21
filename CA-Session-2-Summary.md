@@ -27,15 +27,17 @@ as low-level language.
 * Hardware is made up of transistors and they work by giving either logic 0 and 1 to the input of transistor hence we require binary language
 * Instructions are executed in the hardware using the binary language
 
-![image](https://github.com/kavanachidananda/GIT/assets/126802143/255054c9-88f6-4f3e-8d76-04cff37c51e2)
+<p align="center"><img src="https://github.com/kavanachidananda/GIT/assets/126802143/255054c9-88f6-4f3e-8d76-04cff37c51e2">
 
 ### Encryption and Decryption:
 * Abstraction simplifies complex concepts by focusing on essential elements and hiding technical complexities. 
 * **Encoding** changes data into a different format to make it easier to send and use. 
 * **Decoding** changes the encoded data back to its original form so it can be understood and used again. (If we assume 1010 – Z ,1011 – M, 1100 – C ,1101 – Y ,1110 – P ,1111-K
 
-![image](https://github.com/kavanachidananda/GIT/assets/126802143/8314e559-1091-4e5d-b205-ad5434939e4b)
+<p align="center"><img src="https://github.com/kavanachidananda/GIT/assets/126802143/8314e559-1091-4e5d-b205-ad5434939e4b">
 
+### Instruction Set Architecture:
+<p align="center"><img src="https://github.com/RakshithaRShettigar/HEXACUBE_6/assets/109401667/b5334ea9-24d4-42bb-87db-32c09cbb6ecd" width="40%" height="40%">
 
 ### Types of ISA : 
 * CISC ->example: -8086 Intel architecture.
