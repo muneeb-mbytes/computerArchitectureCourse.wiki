@@ -37,3 +37,7 @@ as low-level language.
 ![image](https://github.com/kavanachidananda/GIT/assets/126802143/8314e559-1091-4e5d-b205-ad5434939e4b)
 
 
+### Types of ISA : 
+* CISC ->example: -8086 Intel architecture.
+* RISC ->ARM, RISC-V architecture.
+
