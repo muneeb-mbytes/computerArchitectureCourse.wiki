@@ -48,3 +48,11 @@ Welcome to the computerArchitectureCourse wiki!
 | 1 | https://github.com/rakshitharnayak/RISC--V-Processor | https://github.com/rakshitharnayak/RISC--V-Processor/wiki |
 | 2 | https://github.com/dhanasekarp03/RISCV | https://github.com/dhanasekarp03/RISCV/wiki |
 | 3 | [Github code link](https://github.com/sumanthbs17/RISC-V_Processor)| [Github wiki link](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Team%E2%80%903-wiki) |
+
+# Batch 9 CA Summaries
+
+| **Sr.no** | **TOPICS** |
+|:---------:|:-----------|
+| 1 | [Session 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
+| 2 | []()
+| 3 | []()
