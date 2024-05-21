@@ -53,6 +53,6 @@ Welcome to the computerArchitectureCourse wiki!
 
 | **Sr.no** | **TOPICS** |
 |:---------:|:-----------|
-| 1 | [Session 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
+| 1 | [Session 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-2-Summary)
 | 2 | []()
 | 3 | []()
