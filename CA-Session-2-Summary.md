@@ -22,3 +22,9 @@ as low-level language.
 * Linker links all the files mentioned as #include in the case of C
 * Different hardware will have developed different tool chain
 <p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/4b144850-65e6-48ef-9bc2-0d48b3f93dce" width="50%" height="50%">
+
+### Transistor:
+* Hardware is made up of transistors and they work by giving either logic 0 and 1 to the input of transistor hence we require binary language
+* Instructions are executed in the hardware using the binary language
+
+![image](https://github.com/kavanachidananda/GIT/assets/126802143/255054c9-88f6-4f3e-8d76-04cff37c51e2)
