@@ -25,6 +25,7 @@
 
  * [05. Instruction Set Architecture 3 & Recursive programs ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-5-&-6)
    * [Introduction](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction)
+   * [Program Counter](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Procedural-Abstraction#program-counter)
    * [Page Numbers & Videos Referred for Videos 5&6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Page-Numbers-&-Videos-Referred-for-Videos-5&6) 
 
 * [RISC-V Simulator Installation guide](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC%E2%80%90V-SIMULATOR-INSTALLATION)
