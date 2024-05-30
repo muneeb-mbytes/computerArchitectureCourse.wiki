@@ -1,4 +1,6 @@
 ## Software Vs Application installation:
+The installation process for PC software and mobile apps involves downloading the installer or app, granting necessary permissions, and completing the setup. On a PC, you first search for the desired software on a browser. The software we download in a computer should be specific 
+to the operating system and the specifications of the system (32-bit or 64-bit system). Then you run the installer by double clicking the executable file(.exe), agree to terms, choose settings, and click "Install," while on a mobile device, you find the app in the app store, tap "Install," and accept permissions. After installation, you launch the application, complete any initial setup tasks, and check for updates.
 ### Software installation steps:
 <p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/e693bb0b-70bc-4258-bfb4-eec7688bd54d" width="50%" height="50%">
 
