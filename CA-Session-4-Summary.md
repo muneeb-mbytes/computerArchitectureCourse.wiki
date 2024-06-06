@@ -209,13 +209,13 @@ word. These formats are of 4 types:
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/23be5f07-fe83-439b-b8bf-6ed4ae6f2413)
 
-● R type refers to register type, utilized in arithmetic and logical operations.
-● It includes a 7-bit opcode that determines the specific operation.
-● The destination register (rd) is a 5-bit field that indicates the result location.
-● Funct3 is a 3-bit field providing additional information.
-● This type involves 3 register operands: 2 source registers (rs1 and rs2) indicating
+* R type refers to register type, utilized in arithmetic and logical operations.
+* It includes a 7-bit opcode that determines the specific operation.
+* The destination register (rd) is a 5-bit field that indicates the result location.
+* Funct3 is a 3-bit field providing additional information.
+* This type involves 3 register operands: 2 source registers (rs1 and rs2) indicating
 the input sources.
-● Funct7 is a 7-bit field offering further details.
+* Funct7 is a 7-bit field offering further details.
 Example: ADD rd, rs1, rs2
 This instruction adds the contents of rs1 and rs2 registers and stores the result in the rd
 register.
@@ -224,12 +224,12 @@ register.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/c6ce30d7-7a54-48d9-ada2-d8b816982c21)
 
-● I type, or immediate type, is used for operations involving immediate values.
-● It has a 7-bit opcode to define the operation.
-● The 5-bit rd field specifies the destination register.
-● Funct3 is a 3-bit field that gives extra operation details.
-● Rs1 is a 5-bit field that identifies the source register.
-● The imm[11:0] field is 12 bits and holds the immediate value.
+* I type, or immediate type, is used for operations involving immediate values.
+* It has a 7-bit opcode to define the operation.
+* The 5-bit rd field specifies the destination register.
+* Funct3 is a 3-bit field that gives extra operation details.
+* Rs1 is a 5-bit field that identifies the source register.
+* The imm[11:0] field is 12 bits and holds the immediate value.
 Example: ADDI rd, rs1, imm12
 This instruction adds the sign-extended immediate value (imm12) to the contents of
 register rs1 and stores the result in register rd.
@@ -238,12 +238,11 @@ register rs1 and stores the result in register rd.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/d644c02d-64fa-4e94-84f1-9c6c38ac7b23)
 
-● S in S-type stands for Store instructions, specifically used for storing data.
-● The opcode, stored in a 7-bit field, defines the operation.
-● The immediate (imm) field is split into two parts: imm[11:5] (bits 31 to 25) and
-imm[4:0] (bits 11 to 7).
-● Funct3 is a 3-bit field that holds additional information.
-● Rs1 and Rs2 are 5-bit fields, with Rs1 being the base address register and Rs2
+* S in S-type stands for Store instructions, specifically used for storing data.
+* The opcode, stored in a 7-bit field, defines the operation.
+* The immediate (imm) field is split into two parts: imm[11:5] (bits 31 to 25) and imm[4:0] (bits 11 to 7).
+* Funct3 is a 3-bit field that holds additional information.
+* Rs1 and Rs2 are 5-bit fields, with Rs1 being the base address register and Rs2
 being the source register.
 Example: SW X14, 8(X2)
 This instruction stores the contents of register X14 into memory at the address formed by
@@ -254,12 +253,11 @@ S-Type format, where 8 is the immediate offset.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/6c375e35-182f-4f80-b392-8ddfe04d8224)
 
-● U-type stands for Upper Immediate instruction set, used for instructions with a
-20-bit immediate value.
-● The opcode, in a 7-bit field, specifies the type of operation.
-● Rd is a 5-bit field for the destination register.
-● Imm is a 20-bit field for the immediate value.
-● U-type instructions are used when immediate values are larger than 12 bits and
+* U-type stands for Upper Immediate instruction set, used for instructions with a 20-bit immediate value.
+* The opcode, in a 7-bit field, specifies the type of operation.
+* Rd is a 5-bit field for the destination register.
+* Imm is a 20-bit field for the immediate value.
+* U-type instructions are used when immediate values are larger than 12 bits and
 I-type can't accommodate them.
 Example: LUI rd, imm20.This instruction loads the 20-bit immediate value (imm20) into
 the upper 20 bits of register rd, filling the lower 12 bits with zeros.
