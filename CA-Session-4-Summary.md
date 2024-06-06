@@ -104,3 +104,53 @@ Sw $t0 4($s1)
 
 ## 2. J format:
 ● Have an address (part of one, actually) in the instruction.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/b6e299a3-d183-4abf-9bfe-d4ed561c732d)
+
+The J format is used for jump or branch instructions, which involve changing the program counter to
+jump to a different instruction
+Pointer points where to go next
+The address in J format is larger than the I-format
+The address is 26 bits
+Range is
+-2(^25) to 2^(25)-1
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/3e09e851-3942-4e9c-af63-d5f29dd31930)
+
+### Steps to represent the address in J format and the reconstruction:
+
+Consider the example : J 400
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/8d70b484-978d-4e4a-a2a5-d3e027aaca61)
+
+### Reason behind reducing the last two binary digits :
+
+Since the last two bits are always 00, they do not need to be stored in the instruction. This reduces the memory space from 32 bits to 30 bits.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/6ddea7ef-742e-4b9b-bb23-6d667f7b098c)
+
+Example 2: J 2000
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/1c3dd288-1132-4b24-8628-618c2af2ae34)
+
+To represent an address in J format, follow these steps:
+Convert the address to an 8-digit hex value.
+
+Drop the first hex digit.
+Convert to binary.
+Drop the last 2 binary digits.
+For address 2000:
+Convert to hex: 0000_07D0
+Drop the first digit: 00007D0
+Convert to binary: 0000_0000_0000_0000_0111_1101_0000
+Drop the last 2 bits: 00000000000000000111110100
+This results in 26 bits: 00000000000000000111110100 = 500 in decimal.
+Alternatively, divide the address by 4: 2000 / 4 = 500.
+To form the 32-bit jump target:
+Append two zeros to get a 28-bit address: 500>>2=4000
+Add the first 4 bits of the PC to the beginning
+Or simply multiply by 4.
+J format supports 2^(26+2) = 268435456 = 256MB range of addresses.
+26 bit signed integer value should fall within range of:
+-2^(25) to 2^(25)-1 = -33554432 to +33554431.
+
