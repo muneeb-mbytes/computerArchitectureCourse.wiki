@@ -19,4 +19,23 @@ Today, we can see computers everywhere and the world is connected through it for
 * We will get to know about the advancement in technology which will open opportunities for research and innovation.
 * Having a deep knowledge in CA is a valuable skill which will offering the opportunities in both hardware and software related roles like designers 
 The following are the benefits of studying CA:
-![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/498d7531-1aec-4791-a62f-9177dd1ce0fe)
+
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/498d7531-1aec-4791-a62f-9177dd1ce0fe" width="60%" height="60%">
+
+### Instruction Set Architecture :
+* An Instruction Set Architecture (ISA) defines the interface between software and hardware
+* In simple words an Instruction Set Architecture (ISA) defines the communication rules between the hardware and software of the computer
+
+**Types of ISA:**
+* RISC (Reduced Instruction Set Computers): MIPS, RISC V, ARM, AVR, PA - RISC, PIC, SUN SPARC
+* CISC (Complex Instruction Set Computers): Intel x86, AMD, MOTOROLA 68000, VAX, PDP -11, IBM 370 
+
+**Difference between CISC and RISC**
+
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/bfd8c89c-b777-4464-ae6f-dae37d124c7f" width="60%" height="60%">
+
+## Toolchains for RISC –V architecture:
+Toolchain consists of all the systems necessary for translation of high level to low level language like compiler, assembler, linker.<br>
+Below are the different toolchains of RISC -V Architecture:
+
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/3cf1d254-1c92-43c7-8fee-a041655ee1a9" width="60%" height="60%">
