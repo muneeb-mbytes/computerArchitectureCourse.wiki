@@ -26,5 +26,33 @@ MIPS Register Set consists of 32 general purpose registers($0-$31). The width of
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/77803e9d-f67a-43da-95ef-941f6dbf7ef1)
 
+### Why MIPS has 32 registers?
+In MIPS instructions, three registers (two sources and one destination) are specified within the 32-bit instruction length.
+MIPS architecture allocates 5 bits per register, allowing a maximum of 32 registers (2^5=32).
+If 32 registers require 5 bits, it consumes 15 bits of the 32-bit MIPS instruction (when using 3 registers).
+Opting for 6 bits per register would allow up to 64 registers, but it would impact space for other constants or opcodes in instructions
+
+### Why MIPS instructions are 32-bit wide?
+
+*  **Speed of operation:** Smaller registers were faster and easier to access at the time of MIPS development
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/577393a2-e644-4cfb-b13c-91b55a306981)
+
+*** Instruction Length:** The 32-bit register size aligns with MIPS instruction length, limiting the number of
+registers that can be accessed in a single instruction.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/a2614efe-1415-4c75-a897-c83734d4c45e)
+
+* **Efficient Data Access:** The 32-bit register size facilitates efficient and fast access to registers, contributing to
+overall processor performance.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/c9f98205-e364-459f-ba70-0fd30b425641)
+
+* **Compatibility and Design Simplicity:** The consistent 32-bit register size across different MIPS architecture versions contributes
+to compatibility and design simplicity.
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/5aecc1de-2f16-48b7-b0de-647364d8454b)
+
+
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/1a0b9bf1-b9fc-4bdd-8e75-f319eb936cbc)
 
