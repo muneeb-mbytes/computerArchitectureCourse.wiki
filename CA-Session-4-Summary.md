@@ -64,7 +64,43 @@ Have 2 registers and a constant value immediately present in the instruction.
 * rt: destination register (5 bits)
 * immediate value (16 bits)
 
+Range of the n bit integer:
+-2^(n-1) to 2^(n-1)-1
+For 16 bit signed integer range is: -2^(15) to 2^(15)-1
+-322768 to 32767
+
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/40ef1161-1386-4fad-a718-abf2e562390b)
+
+**Case (1)**
+Adding the content of register with constant value and put into a temporary register:
+Eg: addi $21,$22,50
+Opcode=8
+rs=s3(register contain operand)
+rt=t0(target register )
+immediate=50
+similarly:
+opcode=addi;
+rs=s3=10
+Immediate =124
+rt=t2=134
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/27c203f5-1637-4310-9c33-8a633edec4d0)
+
+**Case (2)**
+For load operation :
+Lw $10
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/287e7216-bf46-431d-9f73-e182d27f3859)
+
+**Case (3)**
+To store the values
+Sw $t0 4($s1)
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/d8a5e8ac-12ae-40fa-a5a6-b6857fa31919)
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/9d69eaf7-40a9-4fcf-a876-89f2bfe104e6)
+
+
 
 ## 2. J format:
 ● Have an address (part of one, actually) in the instruction.
