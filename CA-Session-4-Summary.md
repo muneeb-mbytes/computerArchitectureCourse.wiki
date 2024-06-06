@@ -154,3 +154,17 @@ J format supports 2^(26+2) = 268435456 = 256MB range of addresses.
 26 bit signed integer value should fall within range of:
 -2^(25) to 2^(25)-1 = -33554432 to +33554431.
 
+## 3. R – format
+
+* The R format instruction is used when the input values to the ALU comes fromtwo
+registers.
+* 3 register operands are used (2 source registers rs1,rs2 , 1 destination
+register rd).
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/e5d99655-57de-4280-bbdf-2789c884961c)
+
+* rs: 1st register operand (register source) (5 bits).
+* rt: 2nd register operand (5 bits).
+* rd: register destination (5 bits).
+* shamt: shift amount (0 when not applicable) (5 bits).
+* funct: function code (identifies the specific R-format instruction) (6 bits).
