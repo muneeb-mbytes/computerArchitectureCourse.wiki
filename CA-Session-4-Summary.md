@@ -56,3 +56,15 @@ to compatibility and design simplicity.
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/1a0b9bf1-b9fc-4bdd-8e75-f319eb936cbc)
 
+## 1. I format:
+
+Have 2 registers and a constant value immediately present in the instruction.
+* opcode (6 bits)
+* rs: source register (5 bits)
+* rt: destination register (5 bits)
+* immediate value (16 bits)
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/40ef1161-1386-4fad-a718-abf2e562390b)
+
+## 2. J format:
+● Have an address (part of one, actually) in the instruction.
