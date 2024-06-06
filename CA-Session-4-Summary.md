@@ -22,6 +22,9 @@ MIPS Register Set consists of 32 general purpose registers($0-$31). The width of
 
 **Optimization and pipelining:** MIPS architecture supports instruction pipelining which is dividing an instruction into many stages. The data flow during these stages are effectively managed by these registers. The design of these registers helps complier to automatically create an optimised code and enhance the overall performance.
 
-![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/1a0b9bf1-b9fc-4bdd-8e75-f319eb936cbc)
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/04c77948-1b6b-48b8-b27f-9237b0fa7394)
 
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/77803e9d-f67a-43da-95ef-941f6dbf7ef1)
+
+![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126483491/1a0b9bf1-b9fc-4bdd-8e75-f319eb936cbc)
 
