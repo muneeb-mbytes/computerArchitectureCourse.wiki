@@ -100,3 +100,5 @@
 * [Team Projects](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#team-project--designing-a-simple-riscv-processor)
 * [Summary](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#batch-9-ca-summaries)
   * [Session 2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-2-Summary)
+  * [Session 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-3-Summary)
+  * [Session 4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-4-Summary)
