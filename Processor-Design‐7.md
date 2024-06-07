@@ -1,4 +1,4 @@
-# What are Exceptions?
+
 An exception is an unexpected event from within the processor. EXCEPTION refers to **unusual events** or happenings that deviate from the expected flow of execution. These exceptions can originate from internal sources within the processor or from external factors. They can also be classified based on whether they occur synchronously or asynchronously.
 
 ![image](https://github.com/rakshitharnayak/check/assets/73732585/62faad38-61af-4432-8171-e459507ec28d)
