@@ -19,6 +19,7 @@ Operations are fundamental components of any instruction set architecture (ISA),
 
 ### Addition (add)
 Add contents of 2 registers. 
+
 Instruction: add rd, rs1, rs2
 Example: add x5, x1, x2 - Sets x5 to the result of x1 + x2.
 
