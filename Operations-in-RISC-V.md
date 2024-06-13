@@ -12,3 +12,110 @@ Logical Operations in RISC V are as follows.
 | Bitwise NOT | xori |
 
 Note: To implement NOT use XOR with one operand being all ones.
+
+Operations are fundamental components of any instruction set architecture (ISA), including RISC-V, because they define the set of actions that the processor can perform
+
+## Arithmetic Operations
+
+### Addition (add)
+Add contents of 2 registers.
+ 
+Instruction: add rd, rs1, rs2
+Example: add x5, x1, x2 - Sets x5 to the result of x1 + x2.
+Addition with Immediate (addi)
+ 
+Instruction: addi rd, rs1, imm
+Example: addi x5, x1, 10 - Sets x5 to the result of x1 + 10.
+Subtraction (sub)
+ 
+Instruction: sub rd, rs1, rs2
+Example: sub x5, x1, x2 - Sets x5 to the result of x1 - x2.
+Multiplication (mul) (part of the M extension)
+ 
+Instruction: mul rd, rs1, rs2
+Example: mul x5, x1, x2 - Sets x5 to the result of x1 * x2.
+Logical Operations
+Bitwise AND (and)
+ 
+Instruction: and rd, rs1, rs2
+Example: and x5, x1, x2 - Sets x5 to the result of x1 & x2.
+Bitwise OR (or)
+ 
+Instruction: or rd, rs1, rs2
+Example: or x5, x1, x2 - Sets x5 to the result of x1 | x2.
+Bitwise XOR (xor)
+ 
+Instruction: xor rd, rs1, rs2
+Example: xor x5, x1, x2 - Sets x5 to the result of x1 ^ x2.
+Bitwise NOT (xori)
+ 
+Instruction: xori rd, rs1, -1
+Example: xori x5, x1, -1 - Sets x5 to the result of ~x1 (bitwise NOT of x1).
+Shift Operations
+Shift Left Logical (sll)
+ 
+Instruction: sll rd, rs1, rs2
+Example: sll x5, x1, x2 - Shifts x1 left by the number of positions specified in the least significant 5 bits of x2 and stores the result in x5.
+Shift Left Logical Immediate (slli)
+ 
+Instruction: slli rd, rs1, shamt
+Example: slli x5, x1, 3 - Shifts x1 left by 3 positions and stores the result in x5.
+Shift Right Logical (srl)
+ 
+Instruction: srl rd, rs1, rs2
+Example: srl x5, x1, x2 - Shifts x1 right by the number of positions specified in the least significant 5 bits of x2 and stores the result in x5.
+Shift Right Logical Immediate (srli)
+ 
+Instruction: srli rd, rs1, shamt
+Example: srli x5, x1, 3 - Shifts x1 right by 3 positions and stores the result in x5.
+Shift Right Arithmetic (sra)
+ 
+Instruction: sra rd, rs1, rs2
+Example: sra x5, x1, x2 - Shifts x1 right arithmetically by the number of positions specified in the least significant 5 bits of x2 and stores the result in x5.
+Shift Right Arithmetic Immediate (srai)
+ 
+Instruction: srai rd, rs1, shamt
+Example: srai x5, x1, 3 - Shifts x1 right arithmetically by 3 positions and stores the result in x5.
+Comparison Operations
+Set Less Than (slt)
+ 
+Instruction: slt rd, rs1, rs2
+Example: slt x5, x1, x2 - Sets x5 to 1 if x1 is less than x2, otherwise sets x5 to 0.
+Set Less Than Immediate (slti)
+ 
+Instruction: slti rd, rs1, imm
+Example: slti x5, x1, 10 - Sets x5 to 1 if x1 is less than 10, otherwise sets x5 to 0.
+Set Less Than Unsigned (sltu)
+ 
+Instruction: sltu rd, rs1, rs2
+Example: sltu x5, x1, x2 - Sets x5 to 1 if x1 is less than x2 (unsigned), otherwise sets x5 to 0.
+Set Less Than Unsigned Immediate (sltiu)
+ 
+Instruction: sltiu rd, rs1, imm
+Example: sltiu x5, x1, 10 - Sets x5 to 1 if x1 is less than 10 (unsigned), otherwise sets x5 to 0.
+Load and Store Operations
+Load Word (lw)
+ 
+Instruction: lw rd, offset(rs1)
+Example: lw x5, 0(x1) - Loads the 32-bit value from the memory address x1 + 0 into x5.
+Store Word (sw)
+ 
+Instruction: sw rs2, offset(rs1)
+Example: sw x5, 0(x1) - Stores the 32-bit value from x5 into the memory address x1 + 0.
+Branch Operations
+Branch if Equal (beq)
+ 
+Instruction: beq rs1, rs2, offset
+Example: beq x1, x2, label - Branches to the address label if x1 is equal to x2.
+Branch if Not Equal (bne)
+ 
+Instruction: bne rs1, rs2, offset
+Example: bne x1, x2, label - Branches to the address label if x1 is not equal to x2.
+Branch if Less Than (blt)
+ 
+Instruction: blt rs1, rs2, offset
+Example: blt x1, x2, label - Branches to the address label if x1 is less than x2.
+Branch if Greater Than or Equal (bge)
+ 
+Instruction: bge rs1, rs2, offset
+Example: bge x1, x2, label - Branches to the address label if x1 is greater than or equal to x2.
