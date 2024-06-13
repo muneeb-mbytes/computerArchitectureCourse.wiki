@@ -18,37 +18,40 @@ Operations are fundamental components of any instruction set architecture (ISA),
 ## Arithmetic Operations
 
 ### Addition (add)
-Add contents of 2 registers.
- 
+Add contents of 2 registers. 
 Instruction: add rd, rs1, rs2
 Example: add x5, x1, x2 - Sets x5 to the result of x1 + x2.
-Addition with Immediate (addi)
- 
+
+### Addition with Immediate (addi)
+Add immediate value to the register.
 Instruction: addi rd, rs1, imm
 Example: addi x5, x1, 10 - Sets x5 to the result of x1 + 10.
-Subtraction (sub)
- 
+
+### Subtraction (sub)
+Subtract second register from first. 
 Instruction: sub rd, rs1, rs2
 Example: sub x5, x1, x2 - Sets x5 to the result of x1 - x2.
-Multiplication (mul) (part of the M extension)
+
+### Multiplication (mul) (part of the M extension)
  
 Instruction: mul rd, rs1, rs2
 Example: mul x5, x1, x2 - Sets x5 to the result of x1 * x2.
-Logical Operations
-Bitwise AND (and)
+
+## Logical Operations
+### Bitwise AND (and)
  
 Instruction: and rd, rs1, rs2
 Example: and x5, x1, x2 - Sets x5 to the result of x1 & x2.
-Bitwise OR (or)
- 
+
+### Bitwise OR (or) 
 Instruction: or rd, rs1, rs2
 Example: or x5, x1, x2 - Sets x5 to the result of x1 | x2.
-Bitwise XOR (xor)
- 
+
+### Bitwise XOR (xor) 
 Instruction: xor rd, rs1, rs2
 Example: xor x5, x1, x2 - Sets x5 to the result of x1 ^ x2.
-Bitwise NOT (xori)
- 
+
+### Bitwise NOT (xori)
 Instruction: xori rd, rs1, -1
 Example: xori x5, x1, -1 - Sets x5 to the result of ~x1 (bitwise NOT of x1).
 Shift Operations
