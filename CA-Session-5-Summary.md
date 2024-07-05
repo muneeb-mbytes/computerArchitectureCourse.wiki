@@ -59,4 +59,4 @@ It is a method for producing computer-generated random numbers that are identica
 * **Examples** Pseudo instructions include "LOAD," "STORE,"
 "MOVE," and "JUMP," which represent common
 memory access and control flow operations.
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/16ff62e5-9041-4db0-81fb-7a28d37bb85a" width="50%" height="50%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/16ff62e5-9041-4db0-81fb-7a28d37bb85a" width="60%" height="60%">
