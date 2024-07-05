@@ -1,7 +1,7 @@
 ## System Call
 A system call is a way for programs to interact with the operating system. A computer program makes a system call when it makes a request to the operating system's kernel. System call provides the services of the operating system to the user programs via Application Program Interface(API)
 
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/e240a096-7f60-471d-89ba-afb365728b0d" width="50%" height="50%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/e240a096-7f60-471d-89ba-afb365728b0d" width="60%" height="60%">
 
 ### Why System Call
 1. While CPUs can handle basic tasks like arithmetic and memory access, more sophisticated functions like printing or reading keyboard inputs require additional software, including libraries and the operating system. 
@@ -13,10 +13,10 @@ A system call is a way for programs to interact with the operating system. A com
 7. If you want to access hardware devices, including a printer, scanner, you need a system call
 8. System calls are used to create and manage new processes.
 
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/70d46ea6-50c3-4e69-bac0-b96799389972" width="50%" height="50%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/70d46ea6-50c3-4e69-bac0-b96799389972" width="60%" height="60%">
 
 ### Following are some of the available System Calls
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/92071b03-27bf-4d8f-a7b3-334a3fd56436" width="40%" height="40%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/92071b03-27bf-4d8f-a7b3-334a3fd56436" width="50%" height="50%">
 
 ## Pseudorandomization:
 It is a method for producing computer-generated random numbers that are identical to real random numbers. 
@@ -33,7 +33,7 @@ It is a method for producing computer-generated random numbers that are identica
 
 ### Difference between the random and pseudorandom numbers:
 
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/45b447c5-a03a-4aec-b35d-eddeeae997c5" width="50%" height="50%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/45b447c5-a03a-4aec-b35d-eddeeae997c5" width="60%" height="60%">
 
 ### Types of pseudorandomization:
 * $urandom() generates a 32-bit unsigned pseudorandom number each time it is called
@@ -42,7 +42,7 @@ It is a method for producing computer-generated random numbers that are identica
 * std::randomize() allows for the randomization of multiple variables that are not class members within a specified scope
 
 ## Pseudo Instructions:
-<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/6870c541-2238-4db3-acbc-b78fd63c60d3" width="50%" height="50%">
+<p align="center"> <img src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/6870c541-2238-4db3-acbc-b78fd63c60d3" width="60%" height="60%">
 
 * Pseudo-instructions are not real instructions which means that returns to make our life easy
 * Every pseudo instruction translate into real instructions
