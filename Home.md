@@ -57,4 +57,4 @@ Welcome to the computerArchitectureCourse wiki!
 | 2 | [Session 3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-3-Summary)
 | 3 | [Session 4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-4-Summary)
 | 4 | [Session 5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-5-Summary)
-| 5 | [Session 6]()
+| 5 | [Session 6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-6-Summary)
