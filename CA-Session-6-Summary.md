@@ -6,6 +6,13 @@
 * The first operand is generally the destination, which contains data in a register or memory location and the second operand is the source
 * Source contains either the data to be delivered (immediate addressing) or theaddress (in register or memory) of the data. Generally, the source data remains unaltered after the operation
 
+**The MOV instruction may have one of the following five forms :**
+* MOV register, register
+* MOV register, immediate
+* MOV memory, immediate
+* MOV register, memory
+* MOV memory, register
+
 ### MIPS Move Instruction:
 **SYNTAX:**
 
