@@ -31,3 +31,23 @@
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/0e6f907d-98c0-4298-85c6-50271eca4779)
 
+## BRANCH Instruction
+
+A branch instruction in a computer program makes the CPU switch to a different set of instructions, instead of just following the usual order. This is crucial for creating loops and conditionals, letting the program decide what to do based on certain conditions.
+In computer architecture, a branch instruction changes the flow of the program by altering where the CPU should go next. This is important for making loops, if-else conditions, and function calls work properly.
+
+### PSEUDO Instructions:
+Pseudo instructions are simplified commands in assembly language that aren't real machine instructions. They make programming easier, and the assembler converts them into actual machine instructions.
+
+### Branch if less than (blt):
+
+The `blt` (Branch if Less Than) pseudo instruction in assembly language makes the program jump to a different part if one number is less than another. It's not a real machine instruction, so the assembler changes it into real instructions that the computer can run.<br><br>
+**Example:**<br>
+**In MIPS Assembly: (Pseudo Instruction)**<br>
+blt $t0, $t1, label (branch to label if $t0 < $t1)<br>
+**This could be translated into: (Real Instruction)**<br>
+slt $at, $t0, $t1 (Set on Less Than: Set $at to 1 if $t0 < $t1).<br>
+bne $at, $zero, label (Branch if Not Equal: Branch to label if $at is not zero).<br><br>
+**Explanation:**<br>
+slt $at, $t0, $t1: This instruction sets the temporary register $at (which stands for "assembler temporary") to 1 if the value in register $t0 is less than the value in register $t1. Otherwise, it sets $at to 0. (Checks if $t0 is less than $t1 and sets $at to 1 if it is).
+bne $at, $zero, label: If $at is not zero (meaning $t0 is less than $t1), it jumps to label.
