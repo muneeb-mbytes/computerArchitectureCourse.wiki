@@ -65,3 +65,21 @@ bne $at, $zero, label: If $at is not zero (meaning $t0 is less than $t1), it jum
 ## Sum of Array code in C, MIPS and RISCV 
 
 ![image](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109401667/90ed1bd2-3ebd-4625-95b2-a0725fc2c4cf)
+
+### Pictorial respresentation of C code:
+
+![image](https://github.com/user-attachments/assets/48bc712e-b908-4e8d-b8ca-0bbd81782531)
+
+This code calculates the sum of the elements in an array named Array_a. It starts by setting a sum variable to 0 and a count variable to 0. Then, it goes through each element in the array, adding them to the sum until it has processed all the elements in the array (up to n elements). The loop continues because of an if statement and a goto statement, which sends the program back to the  label Label_L as long as the condition (count < n) is true.
+
+### Pictorial representation of MIPS Instructions:
+
+![image](https://github.com/user-attachments/assets/085a219f-4017-4037-8fa9-0a3ca52b093e)
+
+The code initializes a sum variable $s0 to 0 and a counter variable $tO to 0. It then enters a loop  labeled 'L'. Inside the loop, it multiplies the counter by 4, adds the result to the base address of array A ($s1), loads the value at that address into $t2, and adds this value to the sum. After that, the counter is incremented by 1. The loop continues as long as the counter remains less than n ($s2).
+
+### Pictorial representation of RISCV Instructions:
+
+![image](https://github.com/user-attachments/assets/a289e3ef-ca9a-41ce-b18c-e0340481a612)
+
+The code initializes the sum ($s0) and iterator ($t0) to 0, and sets the count ($t1) to 0. Then, it enters a loop where it adds the result to the base address of array A ($s1), loads the value at that address into $t2, and adds it to the sum ($s0). The counter is incremented, and the loop continues until the counter is no longer less than n ($s2).
