@@ -83,3 +83,50 @@ The code initializes a sum variable $s0 to 0 and a counter variable $tO to 0. It
 ![image](https://github.com/user-attachments/assets/a289e3ef-ca9a-41ce-b18c-e0340481a612)
 
 The code initializes the sum ($s0) and iterator ($t0) to 0, and sets the count ($t1) to 0. Then, it enters a loop where it adds the result to the base address of array A ($s1), loads the value at that address into $t2, and adds it to the sum ($s0). The counter is incremented, and the loop continues until the counter is no longer less than n ($s2).
+
+## Pointer VS Index
+In computer architecture, especially within Reduced Instruction Set Computer (RISC) architectures like MIPS (Microprocessor without Interlocked Pipeline Stages), the concepts of pointers and indices are crucial for understanding how memory addressing works. Both pointers and indices are used to access elements in memory, but they have different roles and uses.
+
+### Pointers
+**Definition:** A pointer is a variable that stores the address of another variable or memory location.<br>
+**Use Case:** Pointers are used for dynamic memory allocation, accessing arrays, and for passing large structures or arrays to functions without copying the entire data.<br>
+**Memory Addressing:** In MIPS, pointers are typically stored in registers and can be used directly to access memory locations. For example, using load (lw) and store (sw) instructions.<br><br>
+**Example for MIPS:**<br>
+#Assume $t0 holds the address of the array<br>
+lw $t1, 0($t0) #Load the word at address in $t0 into $t1<br>
+
+### Indices:
+**Definition:** An index is an integer value used to calculate the offset within an array.<br>
+**Use Case:** Indices are commonly used to access elements in an array. The index specifies the position relative to the start of the array.<br>
+**Memory Addressing:** Indices need to be multiplied by the size of the elements (e.g., 4 bytes for a 32-bit integer) to calculate the correct memory address. In MIPS, this often involves arithmetic operations to compute the address.<br><br>
+**Example:**<br>
+#Assume $t0 holds the base address of the array and $t1 holds the index<br>
+sll $t2, $t1, 2 # Multiply index by 4 (shift left logical)<br>
+add $t3, $t0, $t2 # Add base address to the offset<br>
+lw $t4, 0($t3) # Load the word at the calculated address into $t4.<br>
+
+### Comparison and Usage in MIPS
+**Direct Access (Pointers):**<br>
+**Advantages:** Fast access to memory locations, especially useful for linked data structures (e.g., linked lists, trees).<br>
+**Example:** Using pointers to traverse a linked list.<br><br>
+**Indexed Access (Indices):**<br>
+**Advantages:** Simple and intuitive way to access elements in an array, allows easy iteration.<br>
+**Example:** Accessing elements in an array with a loop<br>
+
+## JUMP Instructions:
+
+There are 2 types of jump instructions in RISC V<br>
+* Jump and link 
+* Jump and link register
+
+### Jump and link (jal):
+Jump-and-link instructions allow the program to jump to a function located anywhere in the address space. This instruction jumps to a specified address and stores the return address in the register $ra.<br>
+$ra is the return address register<br><br>
+**Syntax for calling the function:**<br>
+jal function_label<br>
+
+### Jump and link register (jalr):
+
+The jump and link register instruction comes with I-format. The immediate instruction will be of 12 bits. The jalr instruction is an MIPS instruction which is used to jump to an address stored in a register and also save the return address in another register <br><br>
+**Syntax:**<br>
+jalr $t1, $t2 // Jump to the address contained in register $t2 and store the return address in register $t1
