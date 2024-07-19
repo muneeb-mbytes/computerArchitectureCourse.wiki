@@ -110,3 +110,4 @@ Jalr instruction works similar to jal instruction but the only difference would 
 |   Multiplication by 2 (logical shift)     |     No logical shift    |
 
 
+## Jump Instructions In ARM
