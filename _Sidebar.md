@@ -34,7 +34,8 @@
 
 
  * [06. Architecture Space ](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Lecture-7)
-   * [Registers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Registers)
+   * [RISCV Registers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Registers)
+   * [ARM Registers](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Registers)
    * [RISC V Addressing](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/RISC-V-Addressing)
    * [MIPS vs RISC](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MIPS-vs-RISC)
    * [Decoding](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language)
