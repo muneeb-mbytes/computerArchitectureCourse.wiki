@@ -31,4 +31,4 @@ Note : Register $0 always contains the value 0.
 ``` C                                           
     blt s0, zero               # Checks if s0 is less than zero
 ```
-## RISC-V Branch Instructions
+## ARM Branch Instructions
