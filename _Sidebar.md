@@ -39,7 +39,7 @@
    * [MIPS vs RISC](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/MIPS-vs-RISC)
    * [Decoding](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Decoding-machine-Language)
    * [Operatios in RISC V](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
-   * [Operatios in ARMv8-M](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-RISC-V)
+   * [Operatios in ARMv8-M](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Operations-in-ARMv8%E2%80%90M)
 
 * [07. Architecture Examples](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Architecture-Examples)
    * [PowerPC Architecture](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/PowePC-Architecture)
