@@ -31,3 +31,9 @@ Note : Register $0 always contains the value 0.
 ``` C                                           
     blt s0, zero               # Checks if s0 is less than zero
 ```
+
+## ARM CODE 
+``` C  
+    CMP X0, XZR    # Compare X0 with zero (XZR is the zero register)
+    BLT L                  # Branch to L if X0 is less than zero
+```
