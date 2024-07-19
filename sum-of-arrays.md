@@ -51,4 +51,19 @@ L:add t1,t1,t0      # adding t0 4 times to t1
 
 ****Figure by considering &A[0] = 64'h0,A[0] = 2 and A[1]=3****
 
+# ARM code for sum of array
 
+```C
+// Initialize sum and counter to 0
+MOV X0, #0                 #  X0   sum = 0
+MOV X1, #0                 #  X1  counter = 0
+L:
+    LSL X5, X1, #2         #  X5 = X1 * 4 (left shift by 2 is equivalent to multiplying by 4)
+    ADD X5, X2, X5         #  X5 = base address + offset (Array_a + counter * 4)
+    LDR X3, [X5]           #  X3 = Array_a[counter]
+    ADD X0, X0, X3         #  sum += Array_a[counter]
+    ADD X1, X1, #1         #  counter++
+    CMP X1, X4             #  Compare counter with n
+    BLT L                  #  If counter < n, go back to label L
+```
+It initializes a sum (Register X0), count (X1 to 0), and enters a loop, adds the result to the base address of array A (X2), loads the value at that address into X3, and adds it to the sum (X0). The counter is then incremented, and the loop continues until the counter is no longer less than n (X4).
