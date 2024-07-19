@@ -39,11 +39,4 @@ The above code is converted to real code instruction as `ADD X0, X1, #0`
 
 There are several MOV instruction available in ARMv8 that performs different functions
 
-MOV | MOV<c>{<q>} <Rd>, #<imm8> | Move (immediate). Move (immediate) writes an immediate value to the destination register
--- | -- | --
-MOV{<c>}{<q>} <Rd>, <Rm> | Move (register). Move (register) copies a value from a register to the destination register.
-MOVS | MOV<c>{<q>} <Rdm>, <Rdm>, ASR <Rs> | Arithmetic shift right variant
-MOV<c>{<q>} <Rdm>, <Rdm>, LSL <Rs> | Logical shift left variant
-MOV<c>{<q>} <Rdm>, <Rdm>, LSR <Rs> | Logical shift right variant
-MOV<c>{<q>} <Rdm>, <Rdm>, ROR <Rs> | Rotate right variant
-MOVT | MOVT{<c>}{<q>} <Rd>, #<imm16> | Move Top. Move Top writes an immediate value to the top halfword of the destination register.
+![image](https://github.com/user-attachments/assets/672325e9-52bc-43b5-b6a1-effb627b44ea)
