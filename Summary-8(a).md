@@ -66,3 +66,43 @@ Data Memory in a computer system is used for storing and retrieving data. It wor
 * In a basic computer, each instruction cycle consists of the following phases:
 
 ![image](https://github.com/user-attachments/assets/017d7336-ffd6-4338-8f95-07ab34d732c1)
+
+## Addressing Register File
+
+![image](https://github.com/user-attachments/assets/862a398e-c927-4703-bbd0-2df082609474)
+
+* In computer architecture, accessing and modifying the CPU's registers is known as addressing the register file.
+* The CPU keeps data necessary for computation and instruction execution in registers, which are gathered into a register file. An outline of how addressing functions using the register file is provided below:
+
+**Passing Operands to ALU, Incrementing PC:**
+
+![image](https://github.com/user-attachments/assets/09968d30-d7c8-470a-b70c-0f9f2323d0d4)
+
+**Function of the ALU:**
+
+* The CPU's essential ALU (Arithmetic Logic Unit) carries out arithmetic (such as addition and subtraction) and logic (such as AND and OR) operations on data.
+
+**Operands:** 
+* The data values that the ALU employs in its operations are known as operands. Registers and memory are usually where these values are read from.
+
+**Method:**
+
+**Operand Fetching:** 
+* The operands are held in which registers or memory locations, as indicated by the instruction. 
+* These operands are retrieved from memory or the register file.
+
+**ALU Input:**
+
+* The ALU receives the operands that have been fetched. These operands are used by the ALU to carry out the designated operation (such as addition).
+
+**Handling of Results:** 
+
+* Depending on the Instruction, the result of an operation performed by the ALU is either transferred to memory or saved back into a register.
+
+**Incrementing the PC:**
+
+* Incrementing the PC involves updating the Program Counter to point to the address of the next instruction to ensure sequential execution.
+
+
+
+
