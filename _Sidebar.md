@@ -109,3 +109,4 @@
   * [Session 5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-5-Summary)
   * [Session 6](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-6-Summary)
   * [Session 8](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Summary-8(a))
+  * [Session 8](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CA-Session-7-Summary)
