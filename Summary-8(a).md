@@ -103,6 +103,40 @@ Data Memory in a computer system is used for storing and retrieving data. It wor
 
 * Incrementing the PC involves updating the Program Counter to point to the address of the next instruction to ensure sequential execution.
 
+![image](https://github.com/user-attachments/assets/0f760c42-b59f-4128-9c97-99b576b64c8a)
 
+**Incrementing Process:**
+
+**Sequential Execution:** After obtaining an instruction, the PC is usually incremented to point to the location of the next instruction in memory. This ensures that commands are executed in the appropriate 
+sequence.
+
+**Address calculation:** The increment procedure usually involves multiplying the current value on the PC by the size of the instruction (four bytes, for example). The PC is updated to 
+the location of the next instruction by performing this.
+
+**Branching:** When a branch or jump instruction alters the sequence of execution, the PC may be configured to a different address supplied by the instruction, overriding the customary increment.
+
+**Adding Load and Store Instruction**
+
+**Load Instruction:**
+
+* Load instruction loads the data stored at a specific memory address specified by the instruction into a register.
+
+Example: lw $t0, 4($s0) which means load the word (4 bytes) at the address stored in register $s0 plus 4 and store it in register $t0.
+* The PC provides the address to the instruction memory, which fetches the lw instruction.
+* The registers file is accessed to read the base address and prepare for writing the loaded data.
+* The ALU calculates the effective address by adding the base and offset addresses.
+* This address is sent to the data memory, which reads the data and sends it back.
+* The data is finally written into the specified register, completing the lw instruction cycle.
+
+**Store Instruction:**
+
+* Store instruction stores the data at a specific memory address specified by the instruction.
+
+Example: sw $t0, 4($s0), which means store the word (4 bytes) in register $t0 to the address stored in register $s0 plus 4.
+* The PC provides the address to the instruction memory, which fetches the sw instruction.
+* The registers file is accessed to read the base address (from Read register 1) and the data to be stored (from Read register 2).
+* The ALU calculates the effective address by adding the base address and the offset (from Sign Extension).
+* This address and the data from Read Data 2 are sent to the data memory.
+* The data memory writes the data to the calculated address, completing the sw instruction cycle.
 
 
