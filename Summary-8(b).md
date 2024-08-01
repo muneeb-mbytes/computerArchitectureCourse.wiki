@@ -60,3 +60,221 @@ The simplified form of the above is
 
 ![image](https://github.com/user-attachments/assets/d8e83802-74df-488d-9129-68c02d2b6400)
 
+# Analysing Performance
+
+The clock period has to be large enough to accommodate component delays for all possible operations.
+Let’s analyse the component delays possible,
+
+• Register file (dr): delay associated with array with collection of of resisters where according to the address one of them is selected
+• Program memory (dp): delay associated with instruction fetch from Program memory
+• Data memory (dd): delay associated with accessing data memory
+• ALU delay (da)
+• Interconnecting wire also has delay
+
+Let’s analyse the delays of instructions,
+
+1. ADD, SUB, AND, OR instruction: dp + dr + da + dr
+2. SW (Store) instruction: dp + dr + da + dd
+3. LW (load) instruction: dp + dr + da + dd + dr
+4. Beq (branch) instructions: dp + dr + da
+5. (jump) instruction: dp + da
+
+### Component delay and impact on clock period:
+
+In a computer system, various components contribute to the overall delay, which affects the clock period.
+
+**PC Register Delay:** The Program Counter (PC) is a register with a delay of 0. This means it
+introduces no delay on its own.
+
+**Adder Delay:** This is the delay of the adder that calculates PC + 4 and PC + 4 + offset.
+
+**ALU Delay:** The ALU (Arithmetic Logic Unit) delay is denoted as tAt_AtA, which includes
+a base delay ttt plus additional delay from the ALU operations.
+
+**MUX Delay:** The delay of the multiplexer (MUX) is 0, indicating it introduces no additional
+delay.
+
+**Register File Delay:** The register file delay, denoted as tRt_RtR, is the time it takes to access
+a register from a collection of registers.
+
+**Program Memory Delay:** Denoted as tit_iti, this is the delay for accessing instructions from
+the program memory.
+
+**Data Memory Delay:** Denoted as tMt_MtM, this is the delay for accessing data from the
+data memory.
+
+So in order to calculate the impact on clock period we need to consider each instructions or group of instructions separately.
+
+**1) Computing the Sum, Difference, AND, OR:**
+
+• The instruction goes through the instruction memory (tit_iti), register file (tRt_RtR),
+ALU (tAt_AtA), and back to the register file (tRt_RtR).
+
+• Total delay: ti+tR+tA+tRt_i + t_R + t_A + t_Rti+tR+tA+tR
+
+**2) Computing PC + 4:**
+
+The delay for this path involves the adder delay, which is accounted for separately.
+Delays for different instructions:
+
+1) Instructions {add, sub, AND, OR}:
+
+These instructions involve:
+
+• fetching from instruction memory
+• reading from the register file
+• executing in the ALU.
+• writing back to the register file.
+
+Clock Period: Maximum of (ti+tR+tA+tR)(t_i + t_R + t_A + t_R)(ti+tR+tA+tR) or
+t+t+t+ (the ALU delay, which is very quick).
+
+![image](https://github.com/user-attachments/assets/08bb3c3b-125c-4ee7-8c95-c9f032c15a42)
+
+
+2) Instruction {sw} (store word):
+
+The store word instruction involves
+
+• fetching from instruction memory.
+• reading from the register file,
+• executing in the ALU,
+• writing to data memory.
+
+Clock Period: Maximum of (t+)(t+)(t+) or (ti+tR+tA+tM)(t_i + t_R + t_A + t_M)(ti+tR
++tA+tM).
+
+![image](https://github.com/user-attachments/assets/63878feb-23d2-49a1-9cf0-9855b8a3da43)
+
+
+3) Instruction {lw} (load word):
+
+The store word instruction involves:
+
+• fetching from instruction memory,
+• reading from the register file,
+• executing in the ALU,
+• reading from data memory,
+• writing back to the register file.
+
+Clock Period: Maximum of (t+)(t+)(t+) or (ti+tR+tA+tM+tR)(t_i + t_R + t_A + t_M +
+t_R)(ti+tR+tA+tM+tR).
+
+![image](https://github.com/user-attachments/assets/78915892-1eec-44e0-a834-ac3bd0f6a82f)
+
+
+4) Instruction {beq} (branch if equal):
+
+The branch if equal instruction involves three paths:
+
+One path goes through both adders, with a delay of t+t+t+ and t+t+t+.
+Another path involves fetching from instruction memoryfrom where we are picking the offset and then adding it to PC + 4 so it is ti + t+
+for the third one the way the comparison being done is ti + tR + tA
+
+Clock Period: Maximum value of the three paths.
+
+![image](https://github.com/user-attachments/assets/f4bb7053-37e0-4aa5-a0d0-1c35b0cad445)
+
+
+5) Instruction {j} (jump):
+
+The jump instruction involves fetching from instruction memory and jumping to the
+target address.
+
+Clock Period: maximum value of { (t+) , (ti) }
+
+![image](https://github.com/user-attachments/assets/6884f558-6871-4088-affa-2dbf140308a9)
+
+
+**Component Delays**
+
+● PC Register has 0 delay and Mux has 0 delay.
+● ALU delay tA = t + delay
+● Interconnecting Wires have some delay which is negligible if gates are fast.
+● Clock Period Calculation is calculated separately for each instruction or group of instructions.
+
+**Delays for different instructions/Instruction Path Delays**
+
+1. Delays for Add, Sub, AND, OR:
+
+● Adder to compute PC + 4
+● Clock Period: ti(Program memory) + tR(Register file) + tA(ALU delay) + tR(Register file)
+
+2. Delay for Store (sw):
+
+● This is used to store the data from registers to the memory.
+● Clock Period: max(t+, ti + tR + tA + tM)
+
+3. Delay for Load (lw):
+
+● This is used to load the data from memory to the registers.
+● Clock Period: max(t+, ti + tR + tA + tM + tR)
+
+4. Delay for Branch if Equal (beq):
+
+● In this beq instruction we have to consider three paths.
+▪ Two adders
+▪ Instruction memory → Adder
+▪ Instruction memory → Register file → ALU Delay is the maximum of all the above three paths.
+
+Clock Period: max(t+ + t+, ti + t+, ti + tR + tA)
+
+5. Delay for Jump (j):
+
+● Clock period will be high at max(t+, ti)
+
+Instruction Delays Summary
+
+1. Add, Sub, AND, OR Instructions:
+
+Clock period: max(ti + tR + tA + tR, t+)
+
+ALU delay is very quick.
+
+2. Store (sw) Instruction:
+
+Clock period: max(t+, ti + tR + tA + tM)
+
+● Assumes same time for reading/writing in memory and register file.
+● Delay includes data memory access.
+
+3. Load (lw) Instruction:
+
+Clock period: max(t+, ti + tR + tA + tM + tR)
+
+Path: Instruction memory → Register file → ALU → Data memory → Register file
+
+Includes additional delay for accessing data memory and storing back to register.
+
+4. Branch if Equal (beq) Instruction:
+
+beq instruction has three paths and the delay is maximum of all three paths.
+
+Clock period: max(t+ + t+, ti + t+, ti + tR + tA)
+
+▪ Path 1: Two adders.
+▪ Path 2: Instruction memory → Adder.
+▪ Path 3: Instruction memory → Register file → ALU.
+
+5. Jump (j) Instruction:
+
+Clock period: max(t+, ti)
+
+Path: Mainly through instruction memory
+
+**Analysing Delays in computer architecture**
+
+In computer architecture, different instructions take different amounts of time to execute due to variations in complexity, required resources, and the specific hardware implementations. Here’s a breakdown of typical instruction delays.
+
+1. ADD, SUB, AND, OR: These are simple arithmetic and logical operations that are typically executed by the Arithmetic Logic Unit (ALU).
+Eg: ADD R1, R2, R3 //Adds the contents of registers R2 and R3 and stores the result in R1
+
+2. Store Word (sw): This instruction stores a word from a register to memory. Eg: SW R1, 0(R2) //Stores the word in R1 to the address in R2.
+
+3. Load Word (lw): This instruction loads a word from memory into a register. Eg: LW R1, 0(R2) //Loads the word from the address in R2 into R1.
+
+4. Branch if Equal (beq): This instruction compares two registers and branches if they are equal.
+Eg: BEQ R1, R2, target //Compares R1 and R2; if they are equal, branches to ‘target’.
+
+5.Jump (j): This instruction performs an unconditional jump to a specified address.
+Eg: J target //Unconditionally jumps to the instruction at targe
