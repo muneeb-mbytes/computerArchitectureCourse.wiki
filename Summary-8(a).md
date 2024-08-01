@@ -44,3 +44,15 @@ edge
 * Although memories are typically sequential elements, program memory behaves like a combinational circuit in this context. This is because its contents are fixed and not altered, allowing it to respond instantly to input without changing state
 * The program memory receives an address as an input and outputs the instruction stored at that address. This process is like how a combinational circuit works, providing an immediate response based on the input.
 * Program memory stores the instructions for a program and provides these instructions based on the given address.
+
+## Data Memory
+
+![image](https://github.com/user-attachments/assets/5a7eb49f-f7c7-4299-8ae2-f1f5b089fe90)
+
+Data Memory in a computer system is used for storing and retrieving data. It works with two types of instructions:
+1. Load Instruction: This reads data from the memory and transfers it to the processor.
+2. Store Instruction: This writes data from the processor into the memory
+
+* Data memory uses a single address input for both reading (load) and writing (store) operations. This means that you specify the location in memory where data should be read from or written to
+* Load and store operations cannot happen at the same time; only one can be performed at any given moment.
+* External inputs, or control signals, determine whether the operation will be a read (load) or a write (store). These signals specify the type of operation to be performed on the data memory.
