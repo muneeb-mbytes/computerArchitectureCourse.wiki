@@ -408,6 +408,25 @@ Instruction Fetch, Jump Execution
 
 Efficiency: Each instruction takes only the cycles it needs
 
+![image](https://github.com/user-attachments/assets/b573cdda-62e7-4b28-b2ba-c75b89f95594)
+
+To balance delays in a multi-cycle processor design, we can use two methods:
+
+1. Multiple Actions in One Period:
+
+If two actions take very little time, they can be done in the same clock cycle. For example, if
+reading the instruction (ti) and reading the registers (tR) are both quick, they can be combined
+into one period. This reduces the total number of cycles needed for instructions.
+
+2. Multiple Periods for One Action:
+
+For actions that take longer, we can set the clock period so that time isn't wasted. For
+example, if memory access (tM) takes longer, the clock period can be adjusted to match this
+duration, ensuring no time is wasted.
+These methods help make the processor more efficient by reducing the total time needed to
+execute instructions. The image shows how different instruction types (R class, lw, sw, beq,
+j) are broken down over several cycles, emphasizing the need to balance the clock periods.
+
 ### PROBLEMS WITH SINGLE CYCLE DESIGN:
 
 ![image](https://github.com/user-attachments/assets/48c890a9-f15c-4c2e-ad03-17974babf9b9)
