@@ -120,8 +120,7 @@ the location of the next instruction by performing this.
 **Load Instruction:**
 
 * Load instruction loads the data stored at a specific memory address specified by the instruction into a register.
-
-Example: lw $t0, 4($s0) which means load the word (4 bytes) at the address stored in register $s0 plus 4 and store it in register $t0.
+* Example: lw $t0, 4($s0) which means load the word (4 bytes) at the address stored in register $s0 plus 4 and store it in register $t0.
 * The PC provides the address to the instruction memory, which fetches the lw instruction.
 * The registers file is accessed to read the base address and prepare for writing the loaded data.
 * The ALU calculates the effective address by adding the base and offset addresses.
@@ -131,12 +130,115 @@ Example: lw $t0, 4($s0) which means load the word (4 bytes) at the address store
 **Store Instruction:**
 
 * Store instruction stores the data at a specific memory address specified by the instruction.
-
-Example: sw $t0, 4($s0), which means store the word (4 bytes) in register $t0 to the address stored in register $s0 plus 4.
+* Example: sw $t0, 4($s0), which means store the word (4 bytes) in register $t0 to the address stored in register $s0 plus 4.
 * The PC provides the address to the instruction memory, which fetches the sw instruction.
 * The registers file is accessed to read the base address (from Read register 1) and the data to be stored (from Read register 2).
 * The ALU calculates the effective address by adding the base address and the offset (from Sign Extension).
 * This address and the data from Read Data 2 are sent to the data memory.
 * The data memory writes the data to the calculated address, completing the sw instruction cycle.
 
+**Adding beq and j instruction:**
+Format of “beq” instruction: I-format:
 
+![image](https://github.com/user-attachments/assets/227b3408-bbcb-47c6-900d-4f37859138bd)
+
+* The branch instruction uses an I-format opcode like load/store instructions. It compares two registers, rs and rt, and adds a word offset to the PC. 
+* Normally, PC + 4 is used to keep things consistent. Instead of sending PC + 4 back directly to the PC, we can add an offset to it, 
+allowing for more flexible branching.
+
+**Adding “j” instruction:**
+
+* The instruction has a 6-bit opcode and a 26-bit target address
+* We can't specify a full 32-bit address, so we retain some bits from the PC
+* Branching uses an offset in words
+* Left-shift the 26-bit target address by 2 to make 28 bits
+* Take the top 4 bits from PC+4 (bits 28-31)
+* Combine these 4 bits with the 28-bit target address
+* This forms a 32-bit jump address
+* The program counter uses this 32-bit jump address
+
+## Datapath and Control 
+
+**Datapath:**
+The datapath in a computer system is the part that handles the actual movement and processing of data. A data path is a collection of functional units such as arithmetic logic units or multipliers that perform data processing operations, registers, and buses. Along
+with the control unit, it composes the central processing unit (CPU).
+
+**Control Signal:**
+Control is the hardware that tells the datapath what to do, in terms of switching, operation selection, data movement between ALU components, etc.
+
+![image](https://github.com/user-attachments/assets/0c23f1b8-58db-4c65-8f5a-715096ebc8fc)
+
+* The Program Counter (PC) provides an address to the Instruction Memory to fetch the current instruction.
+* The instruction is decoded to determine the necessary actions.
+* Data is fetched from registers or extended from immediate values within the instruction.
+* A control signal called "Rdsd" selects the destination register, choosing the address from two possible parts of the instruction.
+* The Register File receives a control signal (RW) to decide whether it should write data, as not all instructions require writing. Only specific instructions, such as the first five and the load instruction, write data.
+* The ALU source control signal determines whether the ALU is used for address calculations or regular operations.
+* The ALU's status output 'z' indicates whether two values are equal, which is useful for instructions like beq (branch if equal). This status aids in control decisions.
+* The ALU uses a control signal called “op" to determine the operation it should perform, such as arithmetic or logical functions.
+* The result from the ALU can be stored in registers or Data Memory.
+* For instructions that change the program flow, such as branches or jumps, the next PC address is calculated based on the current instruction and specific conditions.
+
+**Control Inputs For Different Instructions**
+
+**1. Branch-if-equal Instruction Type**
+
+![image](https://github.com/user-attachments/assets/871dd944-d956-46a6-bd49-c4ec29f7cca6)
+
+* Branching is a mechanism to alter the normal sequential execution of instructions.
+* A branch instruction causes a jump to a different part of the code.
+* The Program Counter (PC) holds the address of the next instruction to be executed.
+* Branch-if-Equal (BEQ) is a type of branch instruction.
+* It checks if two values are equal.
+* If the condition is true (values are equal), the program jumps to a specified address.
+* If the condition is false (values are not equal), the program continues to the next instruction.
+* The offset to the jump target is typically encoded within the instruction itself.
+* The PC is modified by adding the offset to determine the new address.
+* Control logic determines whether to take the branch based on the comparison result.
+
+**2. R Instruction Type** 
+
+![image](https://github.com/user-attachments/assets/92b70621-4c49-4fc6-b065-1830cb767be8)
+
+R-type instruction "add x1, x2, x3" involves four key steps:
+* Instruction Fetch and PC Incrementation:
+* Processor retrieves the instruction from memory.
+* Program Counter (PC) holds the address of the next instruction and is incremented after the fetch.
+
+ **Register Read:** 
+* Values of source registers (x2, x3) are read from the register file. 
+* Main control unit generates control signals for reading the registers.
+
+**ALU Operation:**
+* ALU performs addition on the values from registers x2 and x3.
+* Control signals specify the ALU operation.
+
+**Register Write:**
+* Result of the addition is written to the destination register (x1).
+* Control unit generates signals for the write operation.
+* Each step occurs within a single clock cycle, allowing efficient pipelined instruction processing, characteristic of RISC architectures.
+
+**Load Instruction Type**
+
+![image](https://github.com/user-attachments/assets/b8ab632b-ca0e-4a46-8377-b6d75b311878)
+
+Load Instruction Type "ld x1, offset(x2)" involves four key steps:
+* Instruction Fetch and PC Incrementation:
+* Instruction fetched from memory using the Program Counter (PC).
+* PC incremented to prepare for the next instruction.
+
+ **Register Read:**
+* Value of base register (x2) read from the register file.
+* Control signals generated for reading the register.
+
+ **ALU Computation:**
+* ALU calculates the effective memory address by adding the sign-extended 12-bit offset to the value from register x2.
+* Sign extension ensures correct interpretation of the offset as a signed value.
+
+ **Memory Access:**
+* Processor accesses data memory using the effective memory address.
+* Control signals activate the memory read operation.
+
+ **Register Write:**
+* Data from memory written into the destination register (x1).
+* Control signals generated for the write operation.
