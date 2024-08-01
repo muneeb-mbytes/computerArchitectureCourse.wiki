@@ -323,6 +323,26 @@ lw $t0, –4($sp) needs 8ns, assuming the delays shown here. reading the instruc
 reading the base register $sp 1ns computing memory address $sp-4 2ns reading the data memory 2ns storing data back to $t0 1ns
 Total 8ns: If we make the cycle time 8ns then every instruction will take 8ns, even if they don’t need that much time.
 
+**How to improve the resource utilization:**
+● ALU which will do all arthemitic and logic operations
+● For improvisation the 2 memory blocks will be clubbed (IM-instruction memory
+and DM-data memory)
+● The single memory will store program as well as data
+● The two adders are removed and connections are rearranged
+● Registers are introduced
+
+![image](https://github.com/user-attachments/assets/7c14e3b5-ce02-4198-b30d-394fd36257b0)
+
+ALU which will do all arthemitic and logic operations
+● For improvisation the 2 memory blocks will be clubbed (IM-instruction memory
+and DM-data memory)
+● The single memory will store program as well as data
+● The two adders are removed and connections are rearranged
+● Registers are introduced
+
+![image](https://github.com/user-attachments/assets/c7a1d63e-6ca1-4c42-ba57-84aed5ced7e6)
+
+
 ## Multi-cycle datapath
 
 A multi-cycle datapath is a CPU architecture where each instruction is executed over multiple clock cycles, with each cycle completing a specific stage of the instruction. This design breaks down the execution process into smaller steps, allowing for more efficient use of hardware and shorter clock cycles compared to a single-cycle datapath.
@@ -356,6 +376,37 @@ Write-Back (WB):
 ● The result from the ALU or data memory is written back into the appropriate register.
 
 ![image](https://github.com/user-attachments/assets/56e55cfe-6329-4945-bb44-fa65428bb652)
+
+Breaks down instruction execution into multiple cycles. Determined by the longest stage among instruction fetch, memory access, etc.
+Breakdown by Instruction Type:
+
+![image](https://github.com/user-attachments/assets/bb9fab4d-5cef-41be-9d21-ad46c34c3d3f)
+
+R-Class (Register-Register) Instructions:
+
+•Total Cycles: 4
+Instruction Fetch, Instruction Decode/Register Fetch, Execution, Register Write Back
+
+lw (Load Word) Instruction:
+
+Total Cycles: 5
+Instruction Fetch, Instruction Decode/Register Fetch, Effective Address Calculation, Memory Access (Read), Register Write Back
+sw (Store Word) Instruction:
+
+•Total Cycles: 4
+Instruction Fetch, Instruction Decode/Register Fetch, Effective Address Calculation, Memory Access (Write)
+
+beq (Branch if Equal) Instruction:
+
+•Total Cycles: 3
+Instruction Fetch, Instruction Decode/Register Fetch, Branch Decision
+
+j (Jump) Instruction:
+
+•Total Cycles: 2
+Instruction Fetch, Jump Execution
+
+Efficiency: Each instruction takes only the cycles it needs
 
 ### PROBLEMS WITH SINGLE CYCLE DESIGN:
 
@@ -405,3 +456,4 @@ The single-cycle design, while straightforward and easy to implement for simple 
 ●Hardware resources are inefficiently utilized.
 ●Certain complex instructions cannot be executed within a single cycle, limiting the design's applicability.
 As computer architectures evolved, more advanced designs like multi-cycle and pipelined architectures were developed to overcome these limitations, improving overall performance and resource utilization.
+
