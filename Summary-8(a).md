@@ -13,5 +13,5 @@
 * One Write Register, 5 bits
 * One Write Data, 32 bits
 
-** Output:**
+**Output:**
 * Two Read Data values, each 32 bits
