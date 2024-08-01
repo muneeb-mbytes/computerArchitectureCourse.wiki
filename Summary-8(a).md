@@ -34,3 +34,13 @@ Outputs:
 * All inputs related to writing must be valid at the clock 
 edge
 * An Arithmetic Logic Unit operates on the values read from the registers
+
+## Program Memory
+
+![image](https://github.com/user-attachments/assets/cc737626-45bd-42cd-832c-1f2f9184f93f)
+
+* Program Memory is a special type of memory used in a computer system to store the instructions of a program
+* This memory is read-only, meaning we can only retrieve instructions from it, not modify or write new instructions to it
+* Although memories are typically sequential elements, program memory behaves like a combinational circuit in this context. This is because its contents are fixed and not altered, allowing it to respond instantly to input without changing state
+* The program memory receives an address as an input and outputs the instruction stored at that address. This process is like how a combinational circuit works, providing an immediate response based on the input.
+* Program memory stores the instructions for a program and provides these instructions based on the given address.
