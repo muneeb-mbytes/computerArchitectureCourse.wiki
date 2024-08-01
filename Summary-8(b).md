@@ -278,3 +278,130 @@ Eg: BEQ R1, R2, target //Compares R1 and R2; if they are equal, branches to ‘t
 
 5.Jump (j): This instruction performs an unconditional jump to a specified address.
 Eg: J target //Unconditionally jumps to the instruction at targe
+
+
+# Single Cycle Design and Multi Cycle Design
+
+
+![image](https://github.com/user-attachments/assets/78347fac-31f5-411c-8b75-8ed0ed83b461)
+
+## Single cycle datapath :
+
+A single cycle datapath is a type of CPU architecture where each instruction is executed in one clock cycle. Whereas in multi-cycle datapath, an instruction is broken down into multiple stages, each completed in a separate clock cycle.
+The single-cycle design simplifies control logic, as every instruction must complete all its stages (fetch, decode, execute, memory access, and write-back) within one cycle.
+
+![image](https://github.com/user-attachments/assets/597fc2d6-0d25-4e07-ae65-a75eba811403)
+
+Stages of Execution in a Single Cycle Datapath Instruction Fetch (IF):
+
+● The PC provides the address to the instruction memory.
+● The instruction at that address is fetched and placed into the instruction register.
+
+Instruction Decode (ID):
+
+● The instruction is decoded to determine the operation and the operands.
+
+● The control unit generates the necessary control signals based on the instruction.
+
+Execute (EX):
+
+● The ALU performs the required operation (addition, subtraction, logical operations, etc.) using the operands from the registers or immediate values.
+
+Memory Access (MEM):
+
+● If the instruction involves accessing data memory (e.g., load or store instructions), the data memory is accessed.
+
+Write-Back (WB):
+
+● The result from the ALU or data memory is written back into the appropriate register.
+
+![image](https://github.com/user-attachments/assets/20682f7e-50da-43bf-b383-c8372e1dd52d)
+
+Example:
+
+lw $t0, –4($sp) needs 8ns, assuming the delays shown here. reading the instruction memory 2ns
+reading the base register $sp 1ns computing memory address $sp-4 2ns reading the data memory 2ns storing data back to $t0 1ns
+Total 8ns: If we make the cycle time 8ns then every instruction will take 8ns, even if they don’t need that much time.
+
+## Multi-cycle datapath
+
+A multi-cycle datapath is a CPU architecture where each instruction is executed over multiple clock cycles, with each cycle completing a specific stage of the instruction. This design breaks down the execution process into smaller steps, allowing for more efficient use of hardware and shorter clock cycles compared to a single-cycle datapath.
+
+![image](https://github.com/user-attachments/assets/4a952eac-50b7-45f6-861b-967d7faf39a2)
+
+Stages of Execution in a Multi-Cycle Datapath
+
+Instruction Fetch (IF):
+
+● The PC provides the address to the instruction memory.
+● The instruction at that address is fetched and placed into the instruction register (IR).
+● The PC is incremented to point to the next instruction.
+Instruction Decode/Register Fetch (ID):
+● The instruction is decoded to determine the operation and the operands.
+● The control unit generates the necessary control signals based on the instruction.
+● The source registers are read, and their values are stored in intermediate registers (A and B).
+
+Execution/Effective Address Calculation (EX):
+
+● The ALU performs the required operation (addition, subtraction, logical operations) using the operands from the intermediate registers or immediate values.
+● For load/store instructions, the effective address is calculated.
+
+Memory Access/Branch Completion (MEM):
+
+● If the instruction involves accessing data memory, the data memory is accessed.
+● For branch instructions, the branch target address is calculated, and the PC is updated if the branch is taken.
+
+Write-Back (WB):
+
+● The result from the ALU or data memory is written back into the appropriate register.
+
+![image](https://github.com/user-attachments/assets/56e55cfe-6329-4945-bb44-fa65428bb652)
+
+### PROBLEMS WITH SINGLE CYCLE DESIGN:
+
+![image](https://github.com/user-attachments/assets/48c890a9-f15c-4c2e-ad03-17974babf9b9)
+
+1. Slowest Instruction Determines Clock Frequency
+In a single-cycle design, every instruction is designed to be executed within one clock cycle. Consequently, the duration of the clock cycle is dictated by the slowest instruction, which sets the upper limit for the cycle time. Typically, this slowest instruction is a load instruction, which involves multiple steps:
+
+1. Instruction Memory: Fetch the instruction from memory.
+2. Register File: Read the source register(s).
+3. ALU (Arithmetic Logic Unit): Perform the required arithmetic or logic operation.
+4. Data Memory: Access data memory for load or store operations.
+5. Register File: Write the result back to the destination register.
+
+Since all these steps must be completed within one cycle, the clock cycle time is quite long. Although the Clock Per Instruction (CPI) is one, the overall performance suffers due to the lengthy clock cycle required to accommodate the slowest instruction.
+
+![image](https://github.com/user-attachments/assets/a1e756c2-dfcc-494a-972c-591bbe642fef)
+
+2. Poor Resource Utilization
+
+In a single-cycle design, hardware resources are underutilized because many parts of the hardware remain idle during parts of the cycle. For instance, when the ALU is performing its task, other units like the instruction memory and data memory might be idle. This inefficiency leads to poor resource utilization.
+
+
+![image](https://github.com/user-attachments/assets/bb17a9a4-c6c2-4f8e-9106-018490beebb1)
+
+3. Some Instructions Cannot be Implemented in a Single Cycle
+Certain instructions inherently require multiple steps that cannot be completed within a single clock cycle. 
+
+For example:
+
+●Read-Operate-Write Sequence: An instruction that reads from one address, performs an operation, and writes to another address requires multiple steps.
+●Data Movement: Moving a block of data from one memory area to another involves several read and write operations.
+These multi-step instructions cannot fit into the fixed clock cycle of a single-cycle design. While early, simple computers with straightforward instruction sets used this method, it becomes impractical for more complex instruction sets or when incorporating advanced features like floating-point units.
+
+**CPI (Clocks Per Instruction)**
+
+![image](https://github.com/user-attachments/assets/e25b6929-5d81-48a2-b998-f2584b11d017)
+
+CPI, or Clocks Per Instruction, measures the average number of clock cycles needed to execute each instruction in a program. It is a critical performance metric:
+●Lower CPI: Indicates better performance, as instructions are executed more efficiently.
+●Higher CPI: Implies less efficiency, with more clock cycles needed per instruction.
+
+**Conclusion**
+
+The single-cycle design, while straightforward and easy to implement for simple instruction sets, has significant drawbacks:
+●The clock cycle is determined by the slowest instruction, resulting in a long cycle time.
+●Hardware resources are inefficiently utilized.
+●Certain complex instructions cannot be executed within a single cycle, limiting the design's applicability.
+As computer architectures evolved, more advanced designs like multi-cycle and pipelined architectures were developed to overcome these limitations, improving overall performance and resource utilization.
