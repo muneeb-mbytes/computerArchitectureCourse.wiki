@@ -162,7 +162,7 @@ Sequential circuits are digital circuits that store and use the previous state i
 <img src="https://github.com/user-attachments/assets/b1e0a91e-3bb9-49cb-bdfb-a29174fd6bee" width="50%" height="50%">
 
 ### Clocked vs Unclocked Sequential Circuits:
-**Synchronous(Clocked) circuits:**
+**Synchronous(Clocked) circuits:**<br>
 * Digital circuits that use clock signals to determine operation timing.
 * State changes only on the rising or falling edge of the clock signal.
 * Output determined by current inputs and previous state stored in flip-flops.
@@ -175,5 +175,54 @@ providing stable and predictable operation. It is commonly used in digital syste
 
 <img src="https://github.com/user-attachments/assets/9d451a60-24d0-4e93-8e61-e43901a9ff5f" width="40%" height="40%">
 
-![image](https://github.com/user-attachments/assets/6e02fc5c-d36f-4e31-987f-442ac4226f06)
+<img src="https://github.com/user-attachments/assets/6e02fc5c-d36f-4e31-987f-442ac4226f06" width="40%" height="40%">
 
+**Asynchronous(Unclocked) circuits:**<br>
+
+Asynchronous circuits, also known as un-clocked circuits, are digital circuits that do not depend on a clock signal to coordinate or synchronize the timing of their operations.
+
+* An asynchronous D flip-flop can change its state anytime, not just with the clock signal. It has additional inputs like preset (PRE) and clear (CLR) to set or reset the output (Q) immediately.
+* This is useful for instant responses, such as resetting a circuit, because it can change unpredictably, it requires careful design to avoid timing issues.
+
+<img src="https://github.com/user-attachments/assets/fbec74a9-04c5-4cad-8ef3-5f55773d9f30" width="40%" height="40%">
+
+<img src="https://github.com/user-attachments/assets/afaa7fad-7c95-44b7-b43b-9f811bfccea0" width="40%" height="40%">
+
+### Clock and Timings 
+Consider two flip flops connected in series. There is combinational logic between two flip flops, which is consisting of some delay. Ideally data is read by first flipflop at first positive edge, then transferred to second at second edge. Now depending upon what delay the combinational circuit have the output at the second edge is determined. So, depending upon the delay we can have faster clock or slower clock or given a clock we can have a constraint on combinational circuit delay. Therefore, this is the clock and timing relationship
+
+![image](https://github.com/user-attachments/assets/6adadbbb-2bb9-46d2-bd66-ea29e73451ef)
+
+<img src="https://github.com/user-attachments/assets/0bc1a0ca-cd59-41f0-94ca-18cf1bfafef1" width="40%" height="40%">
+
+
+* D signal should be stable some time before active edge of the clock this time is called the set up time .
+* D signal should be stable some time after active edge of the clock this time is called the hold time .
+* If this requirement are violated it can take previous or next value this may lead to metastablity condition.
+
+## Components in Processor Design:
+
+![image](https://github.com/user-attachments/assets/20843bba-ef73-4124-874f-1146bd338694)
+
+
+### Program Counter (PC):
+* **Role:** The Program Counter keeps track of the address of the next instruction tobe executed.
+* **Action:** It sends the address to the Instruction Memory.
+
+### Instruction Memory:
+* **Role:** This memory holds the instructions that the CPU needs to execute.
+* **Action:** Once it receives the address from the Program Counter, it fetches the instruction stored at that address and sends it to the Register (Reg).
+
+### Reg (Registers):
+* **Role:** Registers are small storage locations within the CPU used to quickly access data and instructions.
+* **Action:** It receives the instruction from the Instruction Memory. Depending on the instruction, it either sends data to the Arithmetic Logic Unit (ALU) or directly to the Data Memory.
+
+### ALU (Arithmetic Logic Unit):
+* **Role:** The ALU performs arithmetic and logical operations.
+* **Action:** When it receives data from the Registers, it processes the data (e.g.,performs a calculation) and then sends the result back to the Registers.
+
+### Data Memory:
+* **Role:** This memory holds the data that the CPU needs to process or has processed.
+* **Action:** Data can be sent to and from the Registers. For example, an instructionmight tell the CPU to load data from Data Memory to a Register or store data from a Register into Data Memory
+
+![image](https://github.com/user-attachments/assets/ade129b4-14c3-4712-ba1d-a3c84c5904c9)
