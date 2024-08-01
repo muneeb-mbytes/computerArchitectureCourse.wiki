@@ -50,8 +50,8 @@ edge
 ![image](https://github.com/user-attachments/assets/5a7eb49f-f7c7-4299-8ae2-f1f5b089fe90)
 
 Data Memory in a computer system is used for storing and retrieving data. It works with two types of instructions:
-1. Load Instruction: This reads data from the memory and transfers it to the processor.
-2. Store Instruction: This writes data from the processor into the memory
+**1. Load Instruction:** This reads data from the memory and transfers it to the processor.
+**2. Store Instruction:** This writes data from the processor into the memory
 
 * Data memory uses a single address input for both reading (load) and writing (store) operations. This means that you specify the location in memory where data should be read from or written to
 * Load and store operations cannot happen at the same time; only one can be performed at any given moment.
