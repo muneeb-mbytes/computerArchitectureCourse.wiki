@@ -91,6 +91,12 @@
 
 * [18. Memory Hierarchy-2](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/cache-memory)
 
+* [19. Memory Hierarchy-3](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/CACHE-HIT-AND-MISS)
+
+* [20. Memory Hierarchy-4](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-hierarchy-%E2%80%904)
+
+* [21. Memory Hierarchy-5](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Memory-hierarchy-%E2%80%90-5)
+
 * [Additional Concepts](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki#additional-sv-concepts)
   * [Difference between import and `include](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-import-and-%60include)
   * [Difference between class and structure](https://github.com/muneeb-mbytes/computerArchitectureCourse/wiki/Difference-between-class-and-structure)
